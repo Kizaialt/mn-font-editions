@@ -6,13 +6,13 @@
   "out_dir": "build/YujiSyukuMN",
   "family_name": "Yuji Syuku",
   "new_family_name": "Yuji Syuku MN",
-  "version_suffix": "MN 0.1",
+  "version_suffix": "MN 0.2",
   "copyright_append": "Mongolian additions ({added}) 2026, Font Shuugch project.",
   "license_note": "No Reserved Font Name; the edition is still named 'Yuji Syuku MN' so it never clashes with the original.",
   "statics": false,
   "fonts": [
     {
-      "source": "sources/yujisyuku/YujiSyuku-Regular.ttf",
+      "source": "sources/yujisyuku/YujiSyuku-Regular-prop.ttf",
       "out_file": "YujiSyukuMN-Regular.ttf"
     }
   ],
@@ -43,7 +43,34 @@
       },
       "otl_base": "@У",
       "anchor_base": "@Y",
-      "advance_like": "@У"
+      "kern_lookalike": {
+        "latin_twin": "@Y",
+        "mode": "auto",
+        "map": {
+          "А": "A",
+          "О": "O",
+          "Ө": "O",
+          "С": "C",
+          "а": "a",
+          "е": "e",
+          "о": "o",
+          "ө": "o",
+          "с": "c",
+          "р": "p",
+          "х": "x",
+          "ү": "v",
+          "н": "n",
+          "г": "r",
+          "й": "u",
+          "и": "u",
+          "«": "«",
+          "»": "»",
+          "-": "-",
+          ".": ".",
+          ",": ","
+        }
+      },
+      "side_gap": 30
     },
     "uni04AF": {
       "unicode": "04AF",
@@ -56,7 +83,7 @@
       },
       "otl_base": "@у",
       "anchor_base": "@v",
-      "advance_like": "@у"
+      "side_gap": 40
     },
     "uni20AE": {
       "unicode": "20AE",
@@ -106,5 +133,7 @@
       }
     }
   },
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "source_original": "sources/yujisyuku/YujiSyuku-Regular.ttf",
+  "spacing_note": "The original sets every Cyrillic letter one em wide, so Mongolian words fell apart. The Cyrillic letters now have proportional widths, with the side gaps of the font's own Latin. Their outlines are unchanged, only moved; all other characters are untouched."
 }

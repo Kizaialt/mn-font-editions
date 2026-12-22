@@ -1,22 +1,20 @@
-source: sources/kaiseidecol/KaiseiDecol-Regular.ttf (v5.003, 9237 glyphs, static)
+source: sources/kaiseidecol/KaiseiDecol-Regular-prop.ttf (v5.003, 9237 glyphs, static)
 masters (normalized): default
 uni04E8 (U+04E8): candidate Theta rejected: Theta extent differs from Ocy at default
-uni04E8 (U+04E8): 'Ocy' + bar from Ency crossbar: thickness 46.0, centre y=368.0, x 190..806 (default)
-    uni04E8 @ default: {'bar_thickness': 46.0, 'bar_center': 368.0, 'bar_x': (190, 806)}
-uni04E9 (U+04E9): 'ocy' + bar from ency crossbar: thickness 32.0, centre y=267.5, x 282..715 (default)
-    uni04E9 @ default: {'bar_thickness': 32.0, 'bar_center': 267.5, 'bar_x': (282, 715)}
+uni04E8 (U+04E8): 'Ocy' + bar from Ency crossbar: thickness 46.0, centre y=368.0, x 107..723 (default)
+    uni04E8 @ default: {'bar_thickness': 46.0, 'bar_center': 368.0, 'bar_x': (107, 723)}
+uni04E9 (U+04E9): 'ocy' + bar from ency crossbar: thickness 32.0, centre y=267.5, x 95..528 (default)
+    uni04E9 @ default: {'bar_thickness': 32.0, 'bar_center': 267.5, 'bar_x': (95, 528)}
 uni04AE (U+04AE): composite of 'Y' (offset 0,0)
-uni04AE (U+04AE): advance of 'Ucy' (1000), centred: outline moved +154
 uni04AF (U+04AF): 'v' merged with a straight stem (union) from ercy: width 92, x=296, down to y=-120
-uni04AF (U+04AF): advance of 'ucy' (1000), centred: outline moved +213
     uni04AF @ default: {'stem_width': 91.5, 'stem_x': 295.7, 'descender': -120}
 uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 20.0 (= 0.77 x crossbar 26), angle 20 deg, x 137..555 (62% of the crossbar), centre lines cross the stem axis at y=211.2 and y=436.7; white gaps baseline/between/crossbar = (127.6, 204.2, 178.7) (default)
     uni20AE @ default: {'mode': 'solver', 'T_stem': (292, 400), 'T_crossbar': (702, 728), 'stroke_thickness': 20.0, 'thickness_ratio': 0.78, 'stroke_vertical': 21.3, 'rise': 151.9, 'angle': 20, 'stroke_x': (137, 555), 'protrusion': 154.9, 'lower_centre_y': 211.2, 'upper_centre_y': 436.7, 'gaps': (127.6, 204.2, 178.7)}
 no GPOS table in the source: GPOS kerning and mark anchors are not copied
 name 0: 'Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)' -> 'Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
 name 1: 'Kaisei Decol' -> 'Kaisei Decol MN'
-name 3: '5.003;FKAI;KaiseiDecol-Regular' -> '5.003;MN0.1;FKAI;KaiseiDecolMN-Regular'
+name 3: '5.003;FKAI;KaiseiDecol-Regular' -> '5.003;MN0.2;FKAI;KaiseiDecolMN-Regular'
 name 4: 'Kaisei Decol Regular' -> 'Kaisei Decol MN Regular'
-name 5: 'Version 5.003' -> 'Version 5.003;MN 0.1'
+name 5: 'Version 5.003' -> 'Version 5.003;MN 0.2'
 name 6: 'KaiseiDecol-Regular' -> 'KaiseiDecolMN-Regular'
 saved build\KaiseiDecolMN\KaiseiDecolMN-Regular.ttf

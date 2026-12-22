@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "StickMN-Regular.ttf",
-   "source": "sources/stick/Stick-Regular.ttf",
+   "source": "sources/stick/Stick-Regular-prop.ttf",
    "variable": false,
    "slant": 0.0,
    "masters": [
@@ -65,8 +65,8 @@
        "bar_thickness": 85.4,
        "bar_center": 341.5,
        "bar_x": [
-        269,
-        721
+        152,
+        604
        ]
       }
      }
@@ -129,15 +129,15 @@
        "bar_thickness": 82.9,
        "bar_center": 241.0,
        "bar_x": [
-        343,
-        644
+        126,
+        427
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "uni0423",
+     "metrics_base": "Y",
      "components": [
       "Y"
      ],
@@ -146,9 +146,33 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "uni0443",
+     "metrics_base": "v",
      "components": [],
-     "tracks": null,
+     "tracks": [
+      "v",
+      [
+       [
+        6,
+        0
+       ],
+       [
+        7,
+        1
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        9,
+        3
+       ],
+       [
+        10,
+        4
+       ]
+      ]
+     ],
      "measurements": {
       "default": {
        "mode": "edges",
@@ -251,9 +275,35 @@
      "lookalike": null
     },
     "uni04AE": {
-     "mode": "clone",
+     "mode": "lookalike",
      "base": "uni0423",
-     "lookalike": null
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
     },
     "uni04AF": {
      "mode": "clone",

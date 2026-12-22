@@ -206,6 +206,17 @@ def build_font(cfg, log):
                 b.components = [(n, x + dx, y) for n, x, y in b.components]
             b.notes.append(f"advance of '{tgt}' ({font['hmtx'][tgt][0]}), centred: outline moved {dx:+d}")
             b.metrics_base, b.tracks = tgt, None
+        if g.get("side_gap") is not None:       # the Latin base is spaced for another width: set the gaps directly
+            ink = [bounds(b.shapes[()])] if b.kind == "simple" else [
+                (q[0] + x, 0, q[2] + x, 0) for n, x, y in b.components for q in [bounds(gs.shape(n, {}))]]
+            x0, x1 = min(q[0] for q in ink), max(q[2] for q in ink)
+            dx = round(g["side_gap"] - x0)
+            if b.kind == "simple":
+                b.shapes = {k: [[(x + dx, y, on) for x, y, on in c] for c in sh] for k, sh in b.shapes.items()}
+            else:
+                b.components = [(n, x + dx, y) for n, x, y in b.components]
+            b.advance, b.tracks = round(x1 - x0 + 2 * g["side_gap"]), None
+            b.notes.append(f"side gaps {g['side_gap']:g}: outline moved {dx:+d}, advance {b.advance}")
         built[gname] = b
         for n in b.notes:
             log.append(f"{gname} (U+{g['unicode']}): {n}")
@@ -361,6 +372,7 @@ def build_font(cfg, log):
                 masters=[dict(m) for m in masters], added=added,
                 glyphs={n: dict(kind=b.kind, metrics_base=b.metrics_base,
                                 components=[c[0] for c in b.components],
+                                **({} if b.advance is None else {"advance": b.advance}),
                                 tracks=getattr(b, "tracks", None),
                                 measurements={",".join(f"{a}={v:+g}" for a, v in k) or "default": m
                                               for k, m in b.measurements.items()})
@@ -516,7 +528,7 @@ def write_fontlog(cfg, out_dir, orig_version, todo, built, statics, extra_alts=(
         f"### {today} - {cfg['version_suffix']} - Font Shuugch project",
         "",
         "Added the letters Mongolian Cyrillic needs that the original lacks. "
-        "No existing glyph was altered.",
+        + (cfg.get("spacing_note") or "No existing glyph was altered."),
         "",
     ]
     lines += _locl_lines(info, True) + _locl_lines(info)
@@ -567,14 +579,14 @@ def write_fontlog_multi(cfg, out_dir, results):
         lines += [cfg["license_note"], ""]
     lines += ["## Changelog", "", f"### {today} - {cfg['version_suffix']} - Font Shuugch project", "",
               "Added the letters Mongolian Cyrillic needs that the original lacks. "
-              "No existing glyph was altered.", ""]
+              + (cfg.get("spacing_note") or "No existing glyph was altered."), ""]
     if any(r["info"].get("default_locl") for r in results):
         lines += _locl_lines(results[0]["info"], True)
     for n in cfg.get("release_notes", []):
         lines.append(f"- {n}")
     for r in results:
         info = r["info"]
-        lines += ["", f"#### `{info['file']}` (from `{os.path.basename(info['source'])}`)", ""]
+        lines += ["", f"#### `{info['file']}` (from `{os.path.basename(cfg.get('source_original') or info['source'])}`)", ""]
         lines += _locl_lines(info)
         if info.get("normalized_direction"):
             lines.append("Contour direction: the original's outlines of " + ", ".join(

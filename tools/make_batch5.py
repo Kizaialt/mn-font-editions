@@ -10,6 +10,7 @@ sys.path.append(site.getusersitepackages())
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fontTools.ttLib import TTFont
 from make_batch4 import otf_to_ttf
+import tighten
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CAND = pathlib.Path("D:/Claude/font-packs/sweep2/mn-candidates2")
@@ -98,14 +99,6 @@ def is_fullwidth(font):
     return w == {upm} and h[cm[ord("Y")]][0] < upm
 
 
-def widen(spec):
-    """Ү ү as wide as У у, spaced like them (full-width Cyrillic is not kerned like Latin)."""
-    for u, like in (("uni04AE", "@У"), ("uni04AF", "@у")):
-        if u in spec["glyphs"]:
-            spec["glyphs"][u]["advance_like"] = like
-            spec["glyphs"][u].pop("kern_lookalike", None)
-
-
 def main(only=()):
     for fid, (fam, new, rfn, upstream, src, lic, builds, opts) in FAMS.items():
         if only and fid not in only:
@@ -185,10 +178,10 @@ def main(only=()):
                 g["kern_lookalike"]["latin_twin"] = "@V"
         full = is_fullwidth(f)
         if full:
-            widen(spec)
+            tighten.apply(spec, fid)    # proportional Cyrillic, see tools/tighten.py
         path = ROOT / "tools/families" / f"{fid}.json"
         path.write_text(json.dumps(spec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
-        print(fid, "->", new, "| adds", " ".join(chr(int(g["unicode"], 16)) for g in spec["glyphs"].values()), "| full-width" if full else "")
+        print(fid, "->", new, "| adds", " ".join(chr(int(g["unicode"], 16)) for g in spec["glyphs"].values()), "| was full-width" if full else "")
 
 
 if __name__ == "__main__":

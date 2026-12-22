@@ -37,6 +37,7 @@ class Built:
     notes: list = field(default_factory=list)
     measurements: dict = field(default_factory=dict)  # loc_key -> {label: value}
     tracks: list = None           # [base glyph, [[new point index, base point index], ...]] for verification
+    advance: int = None           # static fonts: explicit advance instead of the metrics base's
 
 
 def _fmt_loc(loc):

@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "YujiBokuMN-Regular.ttf",
-   "source": "sources/yujiboku/YujiBoku-Regular.ttf",
+   "source": "sources/yujiboku/YujiBoku-Regular-prop.ttf",
    "variable": false,
    "slant": 0.23569088863011456,
    "masters": [
@@ -329,8 +329,8 @@
        "bar_thickness": 52.0,
        "bar_center": 349.5,
        "bar_x": [
-        259,
-        725
+        102,
+        568
        ]
       }
      }
@@ -581,25 +581,27 @@
        "bar_thickness": 41.3,
        "bar_center": 260.4,
        "bar_x": [
-        338,
-        664
+        110,
+        436
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "Ucy",
+     "metrics_base": "Y",
      "components": [
       "Y"
      ],
+     "advance": 775,
      "tracks": null,
      "measurements": {}
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "ucy",
+     "metrics_base": "v",
      "components": [],
+     "advance": 665,
      "tracks": null,
      "measurements": {
       "default": {

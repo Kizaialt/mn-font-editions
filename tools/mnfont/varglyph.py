@@ -26,7 +26,7 @@ def _simple_glyph(shape, overlap):
     return g
 
 
-def _composite_glyph(font, components, metrics_base):
+def _composite_glyph(font, components, metrics_base=None):
     g = Glyph()
     g.numberOfContours = -1
     g.components = []
@@ -53,12 +53,14 @@ def add_glyph(font, built, masters, axis_order):
     if name in order:
         raise ValueError(f"glyph {name} already exists")
     base = built.metrics_base
-    adv = hmtx[base][0]
+    adv = hmtx[base][0] if built.advance is None else built.advance
+    if built.advance is not None and "gvar" in font:
+        raise NotImplementedError("explicit advance in a variable font")
 
     if built.kind == "simple":
         glyph = _simple_glyph(built.shapes[()], built.overlap)
     else:
-        glyph = _composite_glyph(font, built.components, base)
+        glyph = _composite_glyph(font, built.components, base if built.advance is None else None)
 
     new_order = order + [name]
     font.setGlyphOrder(new_order)

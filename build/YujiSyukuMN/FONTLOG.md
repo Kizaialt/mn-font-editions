@@ -6,16 +6,16 @@ No Reserved Font Name; the edition is still named 'Yuji Syuku MN' so it never cl
 
 ## Changelog
 
-### 2026-12-22 - MN 0.1 - Font Shuugch project
+### 2026-12-22 - MN 0.2 - Font Shuugch project
 
-Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
+Added the letters Mongolian Cyrillic needs that the original lacks. The original sets every Cyrillic letter one em wide, so Mongolian words fell apart. The Cyrillic letters now have proportional widths, with the side gaps of the font's own Latin. Their outlines are unchanged, only moved; all other characters are untouched.
 
 
 #### `YujiSyukuMN-Regular.ttf` (from `YujiSyuku-Regular.ttf`)
 
-- U+04E8 Ө `uni04E8`: 'Ocy' + bar from Ency crossbar: thickness 51.8, centre y=349.5, x 259..725 (default); kerning from `Ocy`; mark anchors from `Ocy`.
-- U+04E9 ө `uni04E9`: 'ocy' + bar from ency crossbar: thickness 41.3, centre y=260.4, x 338..664 (default); kerning from `ocy`; mark anchors from `ocy`.
-- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning from `Ucy`; mark anchors from `Y`.
+- U+04E8 Ө `uni04E8`: 'Ocy' + bar from Ency crossbar: thickness 51.8, centre y=349.5, x 102..568 (default); kerning from `Ocy`; mark anchors from `Ocy`.
+- U+04E9 ө `uni04E9`: 'ocy' + bar from ency crossbar: thickness 41.3, centre y=260.4, x 110..436 (default); kerning from `ocy`; mark anchors from `ocy`.
+- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning: Latin `Y`'s values via the Latin look-alike of each partner, other partners from `Ucy`; mark anchors from `Y`.
 - U+04AF ү `uni04AF`: 'v' merged with a straight stem (union) from ercy: width 66, x=327, down to y=-190; kerning from `ucy`; mark anchors from `v`.
 - U+20AE ₮ `uni20AE`: 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 43.0 (= 0.78 x crossbar 55), angle 20 deg, x 174..524 (62% of the crossbar), centre lines cross the stem axis at y=182.9 and y=378.0; white gaps baseline/between/crossbar = (93.3, 149.3, 130.7) (default); kerning: `T`'s values against digits and punctuation only (capped: four).
 

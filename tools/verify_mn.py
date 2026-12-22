@@ -115,10 +115,40 @@ def main(cfg_path, baseline=None):
     return nfail
 
 
+def verify_respaced(cfg, tag, new, orig):
+    """Proportional Cyrillic: same outlines as the original, only moved sideways; nothing else touched."""
+    cyr = {g for c, g in orig.getBestCmap().items() if 0x400 <= c <= 0x52F}
+    order = orig.getGlyphOrder()
+    check(new.getGlyphOrder()[:len(order)] == order, f"{tag}: glyph order of the original kept")
+    shape, wide, other, gaps = [], [], [], []
+    for g in order:
+        ca, ea, fa = orig["glyf"][g].getCoordinates(orig["glyf"])
+        cb, eb, fb = new["glyf"][g].getCoordinates(new["glyf"])
+        d = {(q[0] - p[0], q[1] - p[1]) for p, q in zip(ca, cb)}
+        same = list(ea) == list(eb) and list(fa) == list(fb) and len(ca) == len(cb) and orig["glyf"][g].isComposite() == new["glyf"][g].isComposite()
+        if g in cyr:
+            if not (same and len(d) <= 1 and all(y == 0 for _, y in d)):
+                shape.append(g)
+            t = new["glyf"][g]
+            if new["hmtx"][g][0] == orig["hmtx"][g][0] and t.xMax - t.xMin < 0.8 * new["head"].unitsPerEm:
+                wide.append(g)
+            l, r = t.xMin, new["hmtx"][g][0] - t.xMax
+            if not -40 <= l <= 110 or not -40 <= r <= 110 or new["hmtx"][g][1] != l:
+                gaps.append((g, l, r))
+        elif not (same and d <= {(0, 0)} and orig["hmtx"][g] == new["hmtx"][g]):
+            other.append(g)
+    check(not shape, f"{tag}: {len(cyr)} original Cyrillic outlines unchanged, only moved sideways", ",".join(shape[:8]))
+    check(not wide, f"{tag}: no Cyrillic letter still a full em wide without filling it", ",".join(wide[:8]))
+    check(not other, f"{tag}: the other {len(order) - len(cyr)} original glyphs identical, width included", ",".join(other[:8]))
+    check(not gaps, f"{tag}: side gaps of the Cyrillic letters in range", str(gaps[:6]))
+
+
 def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
     import build_mn
     tag = os.path.basename(var_path)
     files = [var_path] + statics
+    if cfg.get("source_original"):      # tools/tighten.py moved the Cyrillic letters: compare with the untouched original
+        verify_respaced(cfg, tag, TTFont(var_path), TTFont(os.path.join(ROOT, cfg["source_original"])))
     ll = cfg.get("default_locl_lang")
     bcp = LANG_BCP47[ll] if ll else None
     expect, scm0 = {}, {}
@@ -229,8 +259,9 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
             check(("GDEF" in out) == ("GDEF" in src) and not (cd and n in cd.classDefs),
                   f"{n}: source has no GDEF glyph classes, none added")
         mb = gi["metrics_base"]
-        bad = [w for w, s in ugs.items() if abs(s[n].width - s[mb].width) > 0.01]
-        check(not bad, f"{n} advance == {mb} at every weight step", str(bad))
+        want = gi.get("advance")
+        bad = [w for w, s in ugs.items() if abs(s[n].width - (s[mb].width if want is None else want)) > 0.01]
+        check(not bad, f"{n} advance == {mb if want is None else want} at every weight step", str(bad))
         if gi.get("tracks"):
             base, pairs = gi["tracks"]
             worst = 0.0

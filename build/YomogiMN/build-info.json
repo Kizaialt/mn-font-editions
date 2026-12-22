@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "YomogiMN-Regular.ttf",
-   "source": "sources/yomogi/Yomogi-Regular.ttf",
+   "source": "sources/yomogi/Yomogi-Regular-prop.ttf",
    "variable": false,
    "slant": 0.0,
    "masters": [
@@ -269,8 +269,8 @@
        "bar_thickness": 47.0,
        "bar_center": 384.5,
        "bar_x": [
-        223,
-        776
+        80,
+        633
        ]
       }
      }
@@ -525,25 +525,27 @@
        "bar_thickness": 46.0,
        "bar_center": 276.5,
        "bar_x": [
-        284,
-        715
+        73,
+        504
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "uni0423",
+     "metrics_base": "Y",
      "components": [
       "Y"
      ],
+     "advance": 486,
      "tracks": null,
      "measurements": {}
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "uni0443",
+     "metrics_base": "v",
      "components": [],
+     "advance": 448,
      "tracks": null,
      "measurements": {
       "default": {

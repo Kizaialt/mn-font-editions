@@ -107,10 +107,10 @@ Every new letter is built from the font's own shapes, never drawn in a different
 - **Ө ө**: the font's own barred O (Ɵ ɵ) where it has one, otherwise its О о with a bar matching the font's crossbar weight.
 - **Ү**: the font's Latin Y. Kerning comes from Y through look-alike Cyrillic pairs. Where a font's Y has a tail and would read as У (some script and poster fonts), Ү is built from its V with a straight stem instead.
 - **ү**: the font's v continued as a straight stem to the descender, using the font's own stem weight and descender depth. In all-caps and small-caps fonts ү takes the Ү shape at lowercase size. Pixel fonts get ү and ₮ set on their own pixel grid.
-- **Widths**: some Japanese fonts give every Cyrillic letter a full em. Ү ү are as wide as У у there, so words space evenly; with proportional metrics (`palt`) they close up together with the rest.
+- **Widths**: twelve Japanese fonts (Train One, Reggae One, DotGothic16, Stick, Hachi Maru Pop, Yuji Boku, Yuji Mai, Yuji Syuku, Kaisei Decol, Yomogi, Klee One, Kiwi Maru) set every Cyrillic letter one em wide, so words fall apart. In these editions the Cyrillic letters have proportional widths, with the side gaps of the font's own Latin (`tools/tighten.py`). The letters are only moved, not redrawn.
 - **₮**: the font's Т with two parallel strokes, angle and thickness solved per weight so heavy weights keep open gaps.
 
-Where an original's outlines run in PostScript (counter-clockwise) order, the new glyphs are still built in TrueType order; where it kerns with an old-style `kern` table, the new letters are kerned there too. Variable fonts stay variable. Existing glyphs are byte-identical to the originals, and every build passes the OpenType Sanitizer. Each family's `FONTLOG.md` records the details.
+Where an original's outlines run in PostScript (counter-clockwise) order, the new glyphs are still built in TrueType order; where it kerns with an old-style `kern` table, the new letters are kerned there too. Variable fonts stay variable. Existing glyphs are identical to the originals (only the spacing of Cyrillic differs in the twelve fonts above), and every build passes the OpenType Sanitizer. Each family's `FONTLOG.md` records the details.
 
 ## License
 

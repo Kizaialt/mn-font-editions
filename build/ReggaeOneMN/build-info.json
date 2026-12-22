@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "ReggaeOneMN-Regular.ttf",
-   "source": "sources/reggaeone/ReggaeOne-Regular.ttf",
+   "source": "sources/reggaeone/ReggaeOne-Regular-prop.ttf",
    "variable": false,
    "slant": 0.0,
    "masters": [
@@ -185,8 +185,8 @@
        "bar_thickness": 85.7,
        "bar_center": 390.5,
        "bar_x": [
-        222,
-        779
+        129,
+        686
        ]
       }
      }
@@ -349,15 +349,15 @@
        "bar_thickness": 76.9,
        "bar_center": 279.0,
        "bar_x": [
-        284,
-        714
+        116,
+        546
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "uni0423",
+     "metrics_base": "Y",
      "components": [
       "Y"
      ],
@@ -366,9 +366,33 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "uni0443",
+     "metrics_base": "v",
      "components": [],
-     "tracks": null,
+     "tracks": [
+      "v",
+      [
+       [
+        6,
+        1
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        8,
+        3
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        10,
+        5
+       ]
+      ]
+     ],
      "measurements": {
       "default": {
        "mode": "edges",
@@ -471,9 +495,35 @@
      "lookalike": null
     },
     "uni04AE": {
-     "mode": "clone",
+     "mode": "lookalike",
      "base": "uni0423",
-     "lookalike": null
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
     },
     "uni04AF": {
      "mode": "clone",

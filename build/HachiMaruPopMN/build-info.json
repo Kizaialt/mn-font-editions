@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "HachiMaruPopMN-Regular.ttf",
-   "source": "sources/hachimarupop/HachiMaruPop-Regular.ttf",
+   "source": "sources/hachimarupop/HachiMaruPop-Regular-prop.ttf",
    "variable": false,
    "slant": 0.0,
    "masters": [
@@ -145,8 +145,8 @@
        "bar_thickness": 64.0,
        "bar_center": 323.0,
        "bar_x": [
-        147,
-        852
+        72,
+        777
        ]
       }
      }
@@ -273,15 +273,15 @@
        "bar_thickness": 64.0,
        "bar_center": 224.5,
        "bar_x": [
-        229,
-        776
+        72,
+        619
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "uni0423",
+     "metrics_base": "Y",
      "components": [
       "Y"
      ],
@@ -290,7 +290,7 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "uni0443",
+     "metrics_base": "v",
      "components": [],
      "tracks": null,
      "measurements": {

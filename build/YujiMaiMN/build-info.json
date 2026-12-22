@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "YujiMaiMN-Regular.ttf",
-   "source": "sources/yujimai/YujiMai-Regular.ttf",
+   "source": "sources/yujimai/YujiMai-Regular-prop.ttf",
    "variable": false,
    "slant": 0.0,
    "masters": [
@@ -329,8 +329,8 @@
        "bar_thickness": 51.8,
        "bar_center": 349.5,
        "bar_x": [
-        259,
-        725
+        102,
+        568
        ]
       }
      }
@@ -581,25 +581,27 @@
        "bar_thickness": 41.3,
        "bar_center": 260.4,
        "bar_x": [
-        338,
-        664
+        110,
+        436
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "Ucy",
+     "metrics_base": "Y.plain",
      "components": [
       "Y.plain"
      ],
+     "advance": 686,
      "tracks": null,
      "measurements": {}
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "ucy",
+     "metrics_base": "v.plain",
      "components": [],
+     "advance": 571,
      "tracks": null,
      "measurements": {
       "default": {
@@ -926,8 +928,8 @@
       "default": {
        "mode": "solver",
        "T_stem": [
-        481,
-        549
+        269,
+        337
        ],
        "T_crossbar": [
         592,
@@ -939,8 +941,8 @@
        "rise": 115.5,
        "angle": 20,
        "stroke_x": [
-        356,
-        673
+        144,
+        461
        ],
        "protrusion": 124.8,
        "lower_centre_y": 196.4,

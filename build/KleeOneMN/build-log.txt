@@ -1,17 +1,16 @@
-source: sources/kleeone/KleeOne-Regular.ttf (v1.100, 13935 glyphs, static)
+source: sources/kleeone/KleeOne-Regular-prop.ttf (v1.100, 13935 glyphs, static)
 masters (normalized): default
-uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 49.1, centre y=347.5, x 206..785 (default)
-    uni04E8 @ default: {'bar_thickness': 49.1, 'bar_center': 347.5, 'bar_x': (206, 785)}
-uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 49.0, centre y=234.0, x 307..694 (default)
-    uni04E9 @ default: {'bar_thickness': 49.0, 'bar_center': 234.0, 'bar_x': (307, 694)}
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 49.1, centre y=347.5, x 82..661 (default)
+    uni04E8 @ default: {'bar_thickness': 49.1, 'bar_center': 347.5, 'bar_x': (82, 661)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 49.0, centre y=234.0, x 88..475 (default)
+    uni04E9 @ default: {'bar_thickness': 49.0, 'bar_center': 234.0, 'bar_x': (88, 475)}
 uni04AE (U+04AE): composite of 'Y' (offset 0,0)
-uni04AE (U+04AE): advance of 'uni0423' (1000), centred: outline moved +200
 uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 55, x=240, down to y=-171
-uni04AF (U+04AF): advance of 'uni0443' (1000), centred: outline moved +255
     uni04AF @ default: {'stem_width': 54.7, 'stem_x': 240.2, 'descender': -171}
 uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 38.3 (= 0.78 x crossbar 49), angle 20 deg, x 119..455 (62% of the crossbar), centre lines cross the stem axis at y=181.4 and y=398.0; white gaps baseline/between/crossbar = (110.0, 175.9, 153.9) (default)
     uni20AE @ default: {'mode': 'solver', 'T_stem': (258, 316), 'T_crossbar': (633, 682), 'stroke_thickness': 38.3, 'thickness_ratio': 0.78, 'stroke_vertical': 40.7, 'rise': 122.1, 'angle': 20, 'stroke_x': (119, 455), 'protrusion': 138.7, 'lower_centre_y': 181.4, 'upper_centre_y': 398.0, 'gaps': (110.0, 175.9, 153.9)}
 normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], uni041D [0], uni041E [0, 1], uni043D [0], uni043E [0, 1], uni0440 [0, 1], v [0]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/10 look-alike pairs kern alike (Y+A -30 vs Y+uni0410 0; A+Y -30 vs uni0410+Y 0; Y+O -20 vs Y+uni041E 0)); mode auto
 kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
 kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
 kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
@@ -20,6 +19,7 @@ kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
 kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
 kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
 kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 16 explicit pairs in a new first subtable of lookup 5
 kern: uni20AE digit/punctuation pairs from T: 5 explicit pairs in a new first subtable of lookup 5
 mark: uni04E8 base anchors cloned from uni041E (0 subtables)
 mark: uni04E9 base anchors cloned from uni043E (0 subtables)
@@ -27,8 +27,8 @@ mark: uni04AE base anchors cloned from Y (0 subtables)
 mark: uni04AF base anchors cloned from v (0 subtables)
 name 0: 'Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)' -> 'Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
 name 1: 'Klee One' -> 'Klee One MN'
-name 3: '1.100;FWKS;KleeOne-Regular' -> '1.100;MN0.1;FWKS;KleeOneMN-Regular'
+name 3: '1.100;FWKS;KleeOne-Regular' -> '1.100;MN0.2;FWKS;KleeOneMN-Regular'
 name 4: 'Klee One Regular' -> 'Klee One MN Regular'
-name 5: 'Version 1.100' -> 'Version 1.100;MN 0.1'
+name 5: 'Version 1.100' -> 'Version 1.100;MN 0.2'
 name 6: 'KleeOne-Regular' -> 'KleeOneMN-Regular'
 saved build\KleeOneMN\KleeOneMN-Regular.ttf

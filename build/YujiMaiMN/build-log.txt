@@ -1,21 +1,21 @@
-source: sources/yujimai/YujiMai-Regular.ttf (v3.002, 9388 glyphs, static)
+source: sources/yujimai/YujiMai-Regular-prop.ttf (v3.002, 9388 glyphs, static)
 masters (normalized): default
-uni04E8 (U+04E8): 'Ocy' + bar from Ency crossbar: thickness 51.8, centre y=349.5, x 259..725 (default)
-    uni04E8 @ default: {'bar_thickness': 51.8, 'bar_center': 349.5, 'bar_x': (259, 725)}
-uni04E9 (U+04E9): 'ocy' + bar from ency crossbar: thickness 41.3, centre y=260.4, x 338..664 (default)
-    uni04E9 @ default: {'bar_thickness': 41.3, 'bar_center': 260.4, 'bar_x': (338, 664)}
+uni04E8 (U+04E8): 'Ocy' + bar from Ency crossbar: thickness 51.8, centre y=349.5, x 102..568 (default)
+    uni04E8 @ default: {'bar_thickness': 51.8, 'bar_center': 349.5, 'bar_x': (102, 568)}
+uni04E9 (U+04E9): 'ocy' + bar from ency crossbar: thickness 41.3, centre y=260.4, x 110..436 (default)
+    uni04E9 @ default: {'bar_thickness': 41.3, 'bar_center': 260.4, 'bar_x': (110, 436)}
 uni04AE (U+04AE): composite of 'Y.plain' (offset 0,0)
-uni04AE (U+04AE): advance of 'Ucy' (1000), centred: outline moved +130
+uni04AE (U+04AE): side gaps 30: outline moved -32, advance 686
 uni04AF (U+04AF): 'v.plain' merged with a straight stem (union) from ercy: width 66, x=327, down to y=-190
-uni04AF (U+04AF): advance of 'ucy' (1000), centred: outline moved +176
+uni04AF (U+04AF): side gaps 40: outline moved -47, advance 571
     uni04AF @ default: {'stem_width': 66, 'stem_x': 326.7, 'descender': -190}
-uni20AE (U+20AE): 'Tecy' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 36.3 (= 0.79 x crossbar 46), angle 20 deg, x 356..673 (62% of the crossbar), centre lines cross the stem axis at y=196.4 and y=384.3; white gaps baseline/between/crossbar = (93.3, 149.3, 130.7) (default)
-    uni20AE @ default: {'mode': 'solver', 'T_stem': (481, 549), 'T_crossbar': (592, 638), 'stroke_thickness': 36.3, 'thickness_ratio': 0.78, 'stroke_vertical': 38.6, 'rise': 115.5, 'angle': 20, 'stroke_x': (356, 673), 'protrusion': 124.8, 'lower_centre_y': 196.4, 'upper_centre_y': 384.3, 'gaps': (93.3, 149.3, 130.7)}
+uni20AE (U+20AE): 'Tecy' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 36.3 (= 0.79 x crossbar 46), angle 20 deg, x 144..461 (62% of the crossbar), centre lines cross the stem axis at y=196.4 and y=384.3; white gaps baseline/between/crossbar = (93.3, 149.3, 130.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (269, 337), 'T_crossbar': (592, 638), 'stroke_thickness': 36.3, 'thickness_ratio': 0.78, 'stroke_vertical': 38.6, 'rise': 115.5, 'angle': 20, 'stroke_x': (144, 461), 'protrusion': 124.8, 'lower_centre_y': 196.4, 'upper_centre_y': 384.3, 'gaps': (93.3, 149.3, 130.7)}
 no GPOS table in the source: GPOS kerning and mark anchors are not copied
 name 0: 'Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)' -> 'Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
 name 1: 'Yuji Mai' -> 'Yuji Mai MN'
-name 3: '3.002;KDW;YujiMai-Regular' -> '3.002;MN0.1;KDW;YujiMaiMN-Regular'
+name 3: '3.002;KDW;YujiMai-Regular' -> '3.002;MN0.2;KDW;YujiMaiMN-Regular'
 name 4: 'Yuji Mai Regular' -> 'Yuji Mai MN Regular'
-name 5: 'Version 3.002' -> 'Version 3.002;MN 0.1'
+name 5: 'Version 3.002' -> 'Version 3.002;MN 0.2'
 name 6: 'YujiMai-Regular' -> 'YujiMaiMN-Regular'
 saved build\YujiMaiMN\YujiMaiMN-Regular.ttf

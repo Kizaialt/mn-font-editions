@@ -3,7 +3,7 @@
  "fonts": [
   {
    "file": "TrainOneMN-Regular.ttf",
-   "source": "sources/trainone/TrainOne-Regular.ttf",
+   "source": "sources/trainone/TrainOne-Regular-prop.ttf",
    "variable": false,
    "slant": 0.0,
    "masters": [
@@ -313,8 +313,8 @@
        "bar_thickness": 48.0,
        "bar_center": 391.5,
        "bar_x": [
-        163,
-        837
+        73,
+        747
        ]
       }
      }
@@ -565,15 +565,15 @@
        "bar_thickness": 48.0,
        "bar_center": 284.0,
        "bar_x": [
-        241,
-        758
+        62,
+        579
        ]
       }
      }
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "uni0423",
+     "metrics_base": "Y",
      "components": [
       "Y"
      ],
@@ -582,7 +582,7 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "uni0443",
+     "metrics_base": "v",
      "components": [],
      "tracks": null,
      "measurements": {
@@ -711,9 +711,35 @@
      "lookalike": null
     },
     "uni04AE": {
-     "mode": "clone",
+     "mode": "lookalike",
      "base": "uni0423",
-     "lookalike": null
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
     },
     "uni04AF": {
      "mode": "clone",
