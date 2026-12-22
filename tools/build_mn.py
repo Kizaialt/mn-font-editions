@@ -76,7 +76,7 @@ def resolve_ref(font, ref, required=True):
 
 def resolve_spec(font, g):
     g = copy.deepcopy(g)
-    for key in ("otl_base", "anchor_base"):
+    for key in ("otl_base", "anchor_base", "advance_like"):
         if g.get(key):
             g[key] = resolve_ref(font, g[key])
     b = g["build"]
@@ -177,6 +177,7 @@ def build_font(cfg, log):
         if slant:
             g = copy.deepcopy(g)
             g["build"]["_slant"] = slant
+            g["build"]["_italic"] = bool(k_post)     # declared, not just measured on a lopsided I
         todo[gname] = g
     if not todo:
         log.append("nothing to add")
@@ -195,6 +196,16 @@ def build_font(cfg, log):
     built = {}
     for gname, g in todo.items():
         b = build_glyph(gs, masters, gname, g["build"])
+        if g.get("advance_like"):       # e.g. Japanese fonts with full-width Cyrillic: Ү ү must be as wide as У у
+            tgt = g["advance_like"]
+            g["_prop"] = (font["hmtx"][b.metrics_base][0], font["hmtx"][tgt][0])
+            dx = round((font["hmtx"][tgt][0] - font["hmtx"][b.metrics_base][0]) / 2)
+            if b.kind == "simple":
+                b.shapes = {k: [[(x + dx, y, on) for x, y, on in c] for c in sh] for k, sh in b.shapes.items()}
+            else:
+                b.components = [(n, x + dx, y) for n, x, y in b.components]
+            b.notes.append(f"advance of '{tgt}' ({font['hmtx'][tgt][0]}), centred: outline moved {dx:+d}")
+            b.metrics_base, b.tracks = tgt, None
         built[gname] = b
         for n in b.notes:
             log.append(f"{gname} (U+{g['unicode']}): {n}")
@@ -297,6 +308,9 @@ def build_font(cfg, log):
     if has_gpos:
         otl.clone_marks(font, anchor_pairs, log)
     otl.clone_context_membership(font, pairs, log)
+    for gname, g in todo.items():
+        if g.get("_prop") and has_gpos:
+            otl.proportional_alternate(font, gname, g["otl_base"], *g["_prop"], log)
 
     # 3b. default language forms (opt-in): e.g. "default_locl_lang": "RUS" makes the
     #     Russian-style forms the default in a font whose default is Bulgarian.  After

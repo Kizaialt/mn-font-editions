@@ -7,8 +7,10 @@ uni04E8 (U+04E8): 'Ocy' + bar from Ency crossbar: thickness 52.0, centre y=349.5
 uni04E9 (U+04E9): 'ocy' + bar from ency crossbar: thickness 41.3, centre y=260.4, x 338..664 (default)
     uni04E9 @ default: {'bar_thickness': 41.3, 'bar_center': 260.4, 'bar_x': (338, 664)}
 uni04AE (U+04AE): composite of 'Y' (offset 0,0)
-uni04AF (U+04AF): 'v' merged with a straight stem (union) from ercy: width 154, x=270, down to y=-79
-    uni04AF @ default: {'stem_width': 153.7, 'stem_x': 270.4, 'descender': -79}
+uni04AE (U+04AE): advance of 'Ucy' (1000), centred: outline moved +100
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from ercy: width 84, x=270, down to y=-190
+uni04AF (U+04AF): advance of 'ucy' (1000), centred: outline moved +166
+    uni04AF @ default: {'stem_width': 84, 'stem_x': 270.4, 'descender': -190}
 uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 63.2 (= 0.78 x crossbar 81), angle 20 deg, x 60..553 (62% of the crossbar), centre lines cross the stem axis at y=183.2 and y=348.8; white gaps baseline/between/crossbar = (61.4, 98.3, 86.0) (default)
     uni20AE @ default: {'mode': 'solver', 'T_stem': (270, 343), 'T_crossbar': (558, 639), 'stroke_thickness': 63.2, 'thickness_ratio': 0.78, 'stroke_vertical': 67.3, 'rise': 179.5, 'angle': 20, 'stroke_x': (60, 553), 'protrusion': 210.4, 'lower_centre_y': 183.2, 'upper_centre_y': 348.8, 'gaps': (61.4, 98.3, 86.0)}
 no GPOS table in the source: GPOS kerning and mark anchors are not copied

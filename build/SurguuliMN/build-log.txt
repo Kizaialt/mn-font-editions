@@ -1,0 +1,36 @@
+source: sources/helvetiaverbundene/helvetia-verbundene.ttf (v2.000, 533 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' merged with a bar (union): thickness 86, centre y=734, x 83..1142
+    uni04E8 @ default: {'bar_thickness': 86, 'bar_center': 734.0, 'bar_x': (83, 1142)}
+uni04E9 (U+04E9): 'afii10080' merged with a bar (union): thickness 86, centre y=390, x -59..613
+    uni04E9 @ default: {'bar_thickness': 86, 'bar_center': 389.5, 'bar_x': (-59, 613)}
+uni04AE (U+04AE): 'V' merged with a straight stem (union) from afii10082: width 95, x=321, down to y=-640
+    uni04AE @ default: {'stem_width': 95, 'stem_x': 320.6, 'descender': -640}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 95, x=363, down to y=-640
+    uni04AF @ default: {'stem_width': 95, 'stem_x': 362.6, 'descender': -640}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 101.7 (= 0.50 x crossbar 203), angle 20 deg, x 391..1204 (62% of the crossbar), centre lines cross the stem axis at y=357.1 and y=742.5; white gaps baseline/between/crossbar = (173.2, 277.1, 242.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (737, 857), 'T_crossbar': (1187, 1390), 'stroke_thickness': 101.7, 'thickness_ratio': 0.5, 'stroke_vertical': 108.3, 'rise': 295.6, 'angle': 20, 'stroke_x': (391, 1204), 'protrusion': 346.1, 'lower_centre_y': 357.1, 'upper_centre_y': 742.5, 'gaps': (173.2, 277.1, 242.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2010 by Peter Wiegel. Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2010 by Peter Wiegel. Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Helvetia Verbundene' -> 'Surguuli MN'
+name 3: 'PeterWiegel: Helvetia Verbundene: 2010' -> 'PeterWiegel: Helvetia Verbundene: 2010;MN0.1'
+name 5: 'Version 2.000' -> 'Version 2.000;MN 0.1'
+name 6: 'HelvetiaVerbundene' -> 'SurguuliMN'
+name 7: 'Helvetia Verbundene  is a trademark of Peter Wiegel.' -> 'Surguuli MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 16: 'Helvetia Verbundene' -> 'Surguuli MN'
+name 18: 'Helvetia Verbundene' -> 'Surguuli MN'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\SurguuliMN\SurguuliMN-Regular.ttf

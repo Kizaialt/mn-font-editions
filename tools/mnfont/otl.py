@@ -766,3 +766,38 @@ def legacy_selective_kerning(font, new, spec, masters, log):
                 n += 1
     log.append(f"kern table: {new} digit/punctuation pairs from {src}: {n} pairs")
     return capped
+
+
+def proportional_alternate(font, name, base, prop_adv, full_adv, log):
+    """A glyph moved to the full-width advance gets the font's 'palt' (proportional) adjustment
+    back to its own proportional advance, wherever `base` has a 'palt' value."""
+    from fontTools.otlLib.builder import buildSinglePosSubtable
+    from fontTools.ttLib.tables import otTables as ot
+    t = font["GPOS"].table
+    dx = round((full_adv - prop_adv) / 2)
+    done = set()
+    for fr in t.FeatureList.FeatureRecord:
+        if fr.FeatureTag != "palt":
+            continue
+        for li in fr.Feature.LookupListIndex:
+            if li in done:
+                continue
+            lk = t.LookupList.Lookup[li]
+            for i, st in enumerate(lk.SubTable):
+                real = getattr(st, "ExtSubTable", st)
+                if real.LookupType != 1 or base not in real.Coverage.glyphs:
+                    continue
+                done.add(li)
+                gl = real.Coverage.glyphs
+                vals = {g: (real.Value if real.Format == 1 else real.Value[k]) for k, g in enumerate(gl)}
+                v = ot.ValueRecord()
+                v.XPlacement, v.XAdvance = -dx, prop_adv - full_adv
+                vals[name] = v
+                new = buildSinglePosSubtable(vals, font.getReverseGlyphMap(rebuild=True))
+                if hasattr(st, "ExtSubTable"):
+                    st.ExtSubTable = new
+                else:
+                    lk.SubTable[i] = new
+                break
+    if done:
+        log.append(f"palt: {name} goes back to its proportional advance {prop_adv} (lookups {sorted(done)})")

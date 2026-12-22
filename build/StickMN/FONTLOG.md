@@ -15,7 +15,7 @@ Added the letters Mongolian Cyrillic needs that the original lacks. No existing 
 
 - U+04E8 Ө `uni04E8`: 'uni041E' + bar from uni041D crossbar: thickness 85.4, centre y=341.5, x 269..721 (default); kerning from `uni041E`; mark anchors from `uni041E`.
 - U+04E9 ө `uni04E9`: 'uni043E' + bar from uni043D crossbar: thickness 82.9, centre y=241.0, x 343..644 (default); kerning from `uni043E`; mark anchors from `uni043E`.
-- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning: Latin `Y`'s values via the Latin look-alike of each partner, other partners from `uni0423`; mark anchors from `Y`.
+- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning from `uni0423`; mark anchors from `Y`.
 - U+04AF ү `uni04AF`: 'v' outline with a straight stem and 'uni0440''s terminal: stem width 86.2 ('uni0440' 87.1, deslanted), down to y=-119.0; outer arm edges extended to meet a stem of 'uni0440''s width at y=-29.8; stem widened where the join would sit deeper than 0.25 x descender; kerning from `uni0443`; mark anchors from `v`.
 - U+20AE ₮ `uni20AE`: 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 65.6 (= 0.78 x crossbar 84), angle 20 deg, x 150..535 (62% of the crossbar), centre lines cross the stem axis at y=167.8 and y=378.1; white gaps baseline/between/crossbar = (87.8, 140.5, 122.9) (default); kerning: `T`'s values against digits and punctuation only (capped: four).
 

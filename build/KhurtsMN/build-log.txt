@@ -1,0 +1,35 @@
+source: sources/sacco/Sacco-SemiBoldCondensed.ttf (v1.005, 305 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 87.0, centre y=450.5, x 54..197 (default)
+    uni04E8 @ default: {'bar_thickness': 87.0, 'bar_center': 450.5, 'bar_x': (54, 197)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 87.0, centre y=450.5, x 54..197 (default)
+    uni04E9 @ default: {'bar_thickness': 87.0, 'bar_center': 450.5, 'bar_x': (54, 197)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 99, x=153
+    uni04AE @ default: {'stem_width': 99.0, 'stem_x': 153.1, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 99, x=153
+    uni04AF @ default: {'stem_width': 99.0, 'stem_x': 153.2, 'split': 0.45}
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 70.2 (= 0.78 x crossbar 90), angle 20 deg, x 51..199 (62% of the crossbar), centre lines cross the stem axis at y=216.0 and y=533.4; white gaps baseline/between/crossbar = (151.7, 242.7, 212.3) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (76, 174), 'T_crossbar': (810, 900), 'stroke_thickness': 70.2, 'thickness_ratio': 0.78, 'stroke_vertical': 74.7, 'rise': 53.9, 'angle': 20, 'stroke_x': (51, 199), 'protrusion': 25.1, 'lower_centre_y': 216.0, 'upper_centre_y': 533.4, 'gaps': (151.7, 242.7, 212.3)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © 2016 by Chris M. Hughes. All rights reserved.' -> 'Copyright © 2016 by Chris M. Hughes. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Sacco' -> 'Khurts MN'
+name 3: '1.005;UKWN;Sacco-SemiBoldCondensed;2017;TR4-4.0.1.5099' -> '1.005;MN0.1;UKWN;KhurtsMN-SemiBoldCondensed;2017;TR4-4.0.1.5099'
+name 4: 'Sacco' -> 'Khurts MN'
+name 5: 'Version 1.005;PS 001.005;hotconv 1.0.70;makeotf.lib2.5.58329' -> 'Version 1.005;MN 0.1'
+name 6: 'Sacco-Regular' -> 'KhurtsMN-Regular'
+name 12: 'http://sacco.blueroomcollective.co.uk' -> 'http://Khurts MN.blueroomcollective.co.uk'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\KhurtsMN\KhurtsMN-Regular.ttf

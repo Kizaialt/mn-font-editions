@@ -15,7 +15,7 @@ Added the letters Mongolian Cyrillic needs that the original lacks. No existing 
 
 - U+04E8 Ө `uni04E8`: 'Ocy' + bar from Ency crossbar: thickness 46.0, centre y=368.0, x 190..806 (default); kerning from `Ocy`; mark anchors from `Ocy`.
 - U+04E9 ө `uni04E9`: 'ocy' + bar from ency crossbar: thickness 32.0, centre y=267.5, x 282..715 (default); kerning from `ocy`; mark anchors from `ocy`.
-- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning: Latin `Y`'s values via the Latin look-alike of each partner, other partners from `Ucy`; mark anchors from `Y`.
+- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning from `Ucy`; mark anchors from `Y`.
 - U+04AF ү `uni04AF`: 'v' merged with a straight stem (union) from ercy: width 92, x=296, down to y=-120; kerning from `ucy`; mark anchors from `v`.
 - U+20AE ₮ `uni20AE`: 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 20.0 (= 0.77 x crossbar 26), angle 20 deg, x 137..555 (62% of the crossbar), centre lines cross the stem axis at y=211.2 and y=436.7; white gaps baseline/between/crossbar = (127.6, 204.2, 178.7) (default); kerning: `T`'s values against digits and punctuation only (capped: four).
 

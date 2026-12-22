@@ -349,7 +349,7 @@
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "Y",
+     "metrics_base": "Ucy",
      "components": [
       "Y"
      ],
@@ -358,7 +358,7 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "v",
+     "metrics_base": "ucy",
      "components": [],
      "tracks": null,
      "measurements": {

@@ -1,0 +1,38 @@
+source: sources/indirak/Indira_K.ttf (v1.000, 603 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 51.0, centre y=348.0, x 104..718 (default)
+    uni04E8 @ default: {'bar_thickness': 51.0, 'bar_center': 348.0, 'bar_x': (104, 718)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 51.0, centre y=209.5, x 94..448 (default)
+    uni04E9 @ default: {'bar_thickness': 51.0, 'bar_center': 209.5, 'bar_x': (94, 448)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 115, x=258, down to y=-205
+    uni04AF @ default: {'stem_width': 115.3, 'stem_x': 258.4, 'descender': -205}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 43.3 (= 0.79 x crossbar 55), angle 20 deg, x 161..601 (62% of the crossbar), centre lines cross the stem axis at y=196.3 and y=400.9; white gaps baseline/between/crossbar = (99.1, 158.6, 138.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (314, 448), 'T_crossbar': (643, 698), 'stroke_thickness': 43.3, 'thickness_ratio': 0.78, 'stroke_vertical': 46.0, 'rise': 160.2, 'angle': 20, 'stroke_x': (161, 601), 'protrusion': 153.2, 'lower_centre_y': 196.3, 'upper_centre_y': 400.9, 'gaps': (99.1, 158.6, 138.8)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/6 look-alike pairs kern alike (Y+a -150 vs Y+afii10065 0; Y+c -166 vs Y+afii10083 0; Y+p -134 vs Y+afii10082 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 8 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 3 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2014 by CAT Fonts. All rights reserved.' -> 'Copyright (c) 2014 by CAT Fonts. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Indira K' -> 'Erdene MN'
+name 3: 'PYRS: Indira K: 2014' -> 'PYRS: Indira K: 2014;MN0.1'
+name 4: 'Indira K' -> 'Erdene MN'
+name 5: '1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'IndiraK' -> 'ErdeneMN'
+name 7: 'Indira K is a trademark of CAT Fonts.' -> 'Erdene MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 16: 'Indira K' -> 'Erdene MN'
+name 18: 'Indira K' -> 'Erdene MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\ErdeneMN\ErdeneMN-Regular.ttf

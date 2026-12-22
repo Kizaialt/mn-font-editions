@@ -573,7 +573,7 @@
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "Y",
+     "metrics_base": "uni0423",
      "components": [
       "Y"
      ],
@@ -582,7 +582,7 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "v",
+     "metrics_base": "uni0443",
      "components": [],
      "tracks": null,
      "measurements": {
@@ -711,35 +711,9 @@
      "lookalike": null
     },
     "uni04AE": {
-     "mode": "lookalike",
+     "mode": "clone",
      "base": "uni0423",
-     "lookalike": {
-      "latin_twin": "Y",
-      "mode": "auto",
-      "map": {
-       "А": "A",
-       "О": "O",
-       "Ө": "O",
-       "С": "C",
-       "а": "a",
-       "е": "e",
-       "о": "o",
-       "ө": "o",
-       "с": "c",
-       "р": "p",
-       "х": "x",
-       "ү": "v",
-       "н": "n",
-       "г": "r",
-       "й": "u",
-       "и": "u",
-       "«": "«",
-       "»": "»",
-       "-": "-",
-       ".": ".",
-       ",": ","
-      }
-     }
+     "lookalike": null
     },
     "uni04AF": {
      "mode": "clone",

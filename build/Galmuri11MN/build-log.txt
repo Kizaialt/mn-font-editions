@@ -1,0 +1,23 @@
+source: sources/galmuri11/Galmuri11.ttf (v2.404, 20968 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 10 rows from y=800
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 11 rows from y=1100
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/18 look-alike pairs kern alike (Y+A -100 vs Y+afii10017 0; A+Y -100 vs afii10017+Y 0; Y+a -100 vs Y+afii10065 0)); mode auto
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 25 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 34 explicit pairs in a new first subtable of lookup 0
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev)' -> 'Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev). Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Galmuri11 Regular' -> 'Galmuri11 MN Regular'
+name 3: '2.404;QPLE;Galmuri11-Regular' -> '2.404;MN0.1;QPLE;Galmuri11MN-Regular'
+name 4: 'Galmuri11 Regular' -> 'Galmuri11 MN Regular'
+name 5: 'Version 2.404;hotconv 1.1.1;makeotfexe 2.6.0 DEVELOPMENT' -> 'Version 2.404;MN 0.1'
+name 6: 'Galmuri11-Regular' -> 'Galmuri11MN-Regular'
+name 16: 'Galmuri11' -> 'Galmuri11 MN'
+name 21: 'Galmuri11' -> 'Galmuri11 MN'
+saved build\Galmuri11MN\Galmuri11MN-Regular.ttf

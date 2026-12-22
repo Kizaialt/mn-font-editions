@@ -1,0 +1,34 @@
+source: sources/fyodor/Fyodor-Bold.ttf (v1.000, 281 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 137.0, centre y=348.0, x 90..418 (default)
+    uni04E8 @ default: {'bar_thickness': 137.0, 'bar_center': 348.0, 'bar_x': (90, 418)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 137.0, centre y=348.0, x 90..418 (default)
+    uni04E9 @ default: {'bar_thickness': 137.0, 'bar_center': 348.0, 'bar_x': (90, 418)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 174, x=265
+    uni04AE @ default: {'stem_width': 173.5, 'stem_x': 265.0, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 174, x=265
+    uni04AF @ default: {'stem_width': 173.5, 'stem_x': 265.0, 'split': 0.45}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 106.1 (= 0.78 x crossbar 136), angle 20 deg, x 109..431 (62% of the crossbar), centre lines cross the stem axis at y=169.3 and y=369.0; white gaps baseline/between/crossbar = (54.3, 86.8, 76.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (183, 357), 'T_crossbar': (560, 696), 'stroke_thickness': 106.1, 'thickness_ratio': 0.78, 'stroke_vertical': 112.9, 'rise': 117.1, 'angle': 20, 'stroke_x': (109, 431), 'protrusion': 73.9, 'lower_centre_y': 169.3, 'upper_centre_y': 369.0, 'gaps': (54.3, 86.8, 76.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'SIL Open Font License' -> 'SIL Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Fyodor' -> 'Baatar MN'
+name 3: '1.000;Bird;Fyodor-Bold;2017;TR4-4.0.1.5099' -> '1.000;MN0.1;Bird;BaatarMN-Bold;2017;TR4-4.0.1.5099'
+name 4: 'Fyodor' -> 'Baatar MN'
+name 5: 'Version 1.000;PS 001.000;hotconv 1.0.70;makeotf.lib2.5.58329' -> 'Version 1.000;MN 0.1'
+name 6: 'Fyodor-Regular' -> 'BaatarMN-Regular'
+name 12: 'fyodor.blueroomcollective.co.uk' -> 'Baatar MN.blueroomcollective.co.uk'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\BaatarMN\BaatarMN-Regular.ttf

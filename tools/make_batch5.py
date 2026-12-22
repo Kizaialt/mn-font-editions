@@ -1,0 +1,197 @@
+"""Batch 5 (2026-12-22): sources/ and tools/families/*.json for 20 more display, script and Japanese fonts.
+
+Every per-family setting is in FAMS below, so running this again reproduces the same files
+(unlike make_batch4.py, whose JSONs were tuned by hand afterwards).
+
+    python -P tools/make_batch5.py [family_id ...]
+"""
+import copy, json, os, pathlib, shutil, site, sys
+sys.path.append(site.getusersitepackages())
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fontTools.ttLib import TTFont
+from make_batch4 import otf_to_ttf
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+CAND = pathlib.Path("D:/Claude/font-packs/sweep2/mn-candidates2")
+LIB = pathlib.Path("D:/Claude/font-packs/sweep/fontlibrary")
+INDIRA = pathlib.Path("D:/Claude/font-packs/sweep/usemodify/indira-k")
+TEMPLATE = json.load(open(ROOT / "tools/families/jura.json", encoding="utf-8"))
+GF = "https://fonts.google.com/specimen/"
+FL = "https://fontlibrary.org/en/font/"
+
+O_UNION = {"uni04E8": {"method": "barred_o_union", "base": "@О", "bar_ref": "@Н"},
+           "uni04E9": {"method": "barred_o_union", "base": "@о", "bar_ref": "@н"}}
+Y_FROM_V = {"uni04AE": {"method": "y_from_v_stem", "base": "@V", "stem_ref": "@I"}}
+U_FROM_V = {"uni04AF": {"method": "v_stem_union", "base": "@v", "stem_ref": "@р"}}
+CAPS_U_FROM_V = {"uni04AF": {"method": "y_from_v_stem", "base": "@v", "stem_ref": "@I"}}
+# school cursive: the cup with a straight, slanted, round-ended tail (У у have the looped one)
+CURSIVE = {"method": "v_stem_union", "stem_ref": "@р", "stem_width": 95, "stem_slant": 0.353, "round_end": True, "join_ratio": 0.03}
+YUJI_TAIL = {"stem_width": 66, "descender": -190}     # Yuji's р has almost no descender and a wide foot serif
+CAPS_U_IS_Y = {"uni04AF": {"method": "component", "base": "@Y"}}
+
+G11_U = ["#.....#", "#.....#", ".#...#.", ".#...#.", "..#.#..", "..#.#..", "...#...", "...#...", "...#...", "...#..."]
+G11_T = ["#######", "...#...", "...#.##", "..###..", "##.#.##", "..###..", "##.#...", "...#...", "...#...", "...#...", "...#..."]
+G9_U = ["#...#", "#...#", ".#.#.", ".#.#.", "..#..", "..#..", "..#.."]
+G9_T = ["#####", "..#..", "..#.#", ".###.", "#.#.#", ".###.", "#.#..", "..#..", "..#.."]
+
+
+def pix(base, rows, top):
+    return {"method": "pixel_map", "base": base, "px": 100, "top": top, "rows": rows}
+
+
+# id: family, new name, reserved name, upstream, source file, licence file, builds, opts
+FAMS = {
+    "sacco": ("Sacco", "Khurts MN", "Sacco", FL + "sacco", LIB / "sacco/Sacco-SemiBoldCondensed.ttf", LIB / "sacco/ofl.txt",
+              {**Y_FROM_V, **CAPS_U_FROM_V}, {"regular": True}),
+    "fyodor": ("Fyodor", "Baatar MN", "Fyodor", FL + "fyodor", LIB / "fyodor/Fyodor-Bold.ttf", LIB / "fyodor/ofl.txt",
+               {**Y_FROM_V, **CAPS_U_FROM_V}, {"regular": True}),
+    "triodpostnaja": ("Triod Postnaja", "Triod Postnaja MN", None, FL + "triod-postnaja", LIB / "triod-postnaja", LIB / "triod-postnaja",
+                      {**Y_FROM_V, **U_FROM_V}, {"regular": True}),   # its own names say "TriodPostnaja"
+    "marapfhont": ("Marapfhont", "Nariin MN", "Marapfhont", FL + "marapfhont", LIB / "marapfhont/Marapfhont.ttf", None,
+                   {"uni04AF": {"method": "component", "base": "@Y", "dy": -343}}, {}),     # cap height 1715 = x-height 1372 + descender 343
+    "cramaten": ("Cramaten", "Cramaten MN", None, FL + "cramaten", LIB / "cramaten", LIB / "cramaten", {**CAPS_U_IS_Y}, {}),
+    "indirak": ("Indira K", "Erdene MN", "Indira K", "http://www.peter-wiegel.de/", INDIRA / "Indira_K.ttf", INDIRA / "OFL.txt",
+                {**U_FROM_V}, {}),
+    "helvetiaverbundene": ("Helvetia Verbundene", "Surguuli MN", "Helvetia Verbundene", FL + "helvetia-verbundene",
+                           LIB / "helvetia-verbundene/helvetia-verbundene.ttf", LIB / "helvetia-verbundene/LICENSE.txt",
+                           {"uni04E8": {**O_UNION["uni04E8"], "bar_thickness": 86}, "uni04E9": {**O_UNION["uni04E9"], "bar_thickness": 86},
+                            "uni04AE": {**CURSIVE, "base": "@V", "descender": -640}, "uni04AF": {**CURSIVE, "base": "@v", "descender": -640},
+                            "uni20AE": {"thickness_ratio": 0.5, "thickness_min_ratio": 0.4}}, {}),
+    "certege": ("Certege", "Salkhi MN", "Certege", FL + "certege-italic", LIB / "certege-italic/Certege.ttf", LIB / "certege-italic/OFL.txt",
+                {**U_FROM_V}, {}),
+    "smileysans": ("Smiley Sans", "Ineemseg Sans MN", "Smiley", "https://github.com/atelier-anchor/smiley-sans",
+                   CAND / "SmileySans/x/SmileySans-Oblique.ttf", CAND / "SmileySans/OFL.txt", {}, {"regular": True}),
+    "galmuri11": ("Galmuri11", "Galmuri11 MN", None, "https://github.com/quiple/galmuri", CAND / "Galmuri/x", CAND / "Galmuri/x",
+                  {"uni04AF": pix("@v", G11_U, 800), "uni20AE": pix("@T", G11_T, 1100)}, {"file": "Galmuri11.ttf"}),
+    "galmuri9": ("Galmuri9", "Galmuri9 MN", None, "https://github.com/quiple/galmuri", CAND / "Galmuri/x", CAND / "Galmuri/x",
+                 {"uni04AF": pix("@v", G9_U, 600), "uni20AE": pix("@T", G9_T, 900)}, {"file": "Galmuri9.ttf"}),
+    "yujimai": ("Yuji Mai", "Yuji Mai MN", None, GF + "Yuji+Mai", CAND / "YujiMai/YujiMai-Regular.ttf", CAND / "YujiMai/OFL.txt",
+                {"uni04AE": {"method": "component", "base": "Y.plain"}, "uni04AF": {"method": "v_stem_union", "base": "v.plain", "stem_ref": "@р", **YUJI_TAIL},
+                 "uni20AE": {"base": "@Т"}}, {"plain_from": CAND / "YujiSyuku/YujiSyuku-Regular.ttf"}),
+    "yujisyuku": ("Yuji Syuku", "Yuji Syuku MN", None, GF + "Yuji+Syuku", CAND / "YujiSyuku/YujiSyuku-Regular.ttf", CAND / "YujiSyuku/OFL.txt",
+                  {"uni04AF": {**U_FROM_V["uni04AF"], **YUJI_TAIL}}, {}),
+    "zenantique": ("Zen Antique", "Zen Antique MN", None, GF + "Zen+Antique", CAND / "ZenAntique/ZenAntique-Regular.ttf", CAND / "ZenAntique/OFL.txt",
+                   {**U_FROM_V}, {}),
+    "zenantiquesoft": ("Zen Antique Soft", "Zen Antique Soft MN", None, GF + "Zen+Antique+Soft", CAND / "ZenAntiqueSoft/ZenAntiqueSoft-Regular.ttf",
+                       CAND / "ZenAntiqueSoft/OFL.txt", {**U_FROM_V}, {}),
+    "zenkurenaido": ("Zen Kurenaido", "Zen Kurenaido MN", None, GF + "Zen+Kurenaido", CAND / "ZenKurenaido/ZenKurenaido-Regular.ttf",
+                     CAND / "ZenKurenaido/OFL.txt", {**U_FROM_V}, {}),
+    "kleeone": ("Klee One", "Klee One MN", None, GF + "Klee+One", CAND / "KleeOne/KleeOne-Regular.ttf", CAND / "KleeOne/OFL.txt", {**U_FROM_V}, {"ccw": True}),
+    "neucha": ("Neucha", "Neucha MN", None, GF + "Neucha", CAND / "Neucha/Neucha-Regular.ttf", CAND / "Neucha/OFL.txt", {**U_FROM_V}, {}),
+    "kiwimaru": ("Kiwi Maru", "Kiwi Maru MN", None, GF + "Kiwi+Maru", CAND / "KiwiMaru/KiwiMaru-Regular.ttf", CAND / "KiwiMaru/OFL.txt", {**U_FROM_V}, {}),
+    "comforter": ("Comforter", "Comforter MN", None, GF + "Comforter", CAND / "Comforter/Comforter-Regular.ttf", CAND / "Comforter/OFL.txt",
+                  {**O_UNION, **Y_FROM_V, **U_FROM_V}, {}),
+}
+
+
+def pick(path, exts, name=None):
+    if path is None or path.is_file():
+        return path
+    c = [p for p in sorted(path.rglob("*")) if p.is_file() and p.suffix.lower() in exts and (not name or p.name == name)]
+    if ".txt" in exts:
+        c = [p for p in c if "faq" not in p.name.lower() and any(k in p.name.lower() for k in ("licen", "ofl"))]
+    return c[0]
+
+
+def is_fullwidth(font):
+    """Japanese fonts with every Cyrillic letter one em wide."""
+    cm, h, upm = font.getBestCmap(), font["hmtx"], font["head"].unitsPerEm
+    w = {h[cm[ord(c)]][0] for c in "АОНУЖШаонужш" if ord(c) in cm}
+    return w == {upm} and h[cm[ord("Y")]][0] < upm
+
+
+def widen(spec):
+    """Ү ү as wide as У у, spaced like them (full-width Cyrillic is not kerned like Latin)."""
+    for u, like in (("uni04AE", "@У"), ("uni04AF", "@у")):
+        if u in spec["glyphs"]:
+            spec["glyphs"][u]["advance_like"] = like
+            spec["glyphs"][u].pop("kern_lookalike", None)
+
+
+def main(only=()):
+    for fid, (fam, new, rfn, upstream, src, lic, builds, opts) in FAMS.items():
+        if only and fid not in only:
+            continue
+        src, lic = pick(src, (".ttf", ".otf"), opts.get("file")), pick(lic, (".txt",))
+        sdir = ROOT / "sources" / fid
+        sdir.mkdir(parents=True, exist_ok=True)
+        dst = sdir / (src.stem + ".ttf")
+        otf_to_ttf(src, dst) if src.suffix.lower() == ".otf" else shutil.copy2(src, dst)
+        if lic:
+            shutil.copy2(lic, sdir / "OFL.txt")
+        else:       # licence text only inside the font: name record 13
+            nm = TTFont(dst)["name"]
+            (sdir / "OFL.txt").write_text(nm.getDebugName(13).replace("\r\n", "\n").replace("\r", "\n") + "\n", encoding="utf-8", newline="\n")
+        f = TTFont(dst)
+        changed = False
+        if opts.get("plain_from"):      # plain Latin Y v from the sister font of the same project (Yuji Mai's own are ornate)
+            sis = TTFont(opts["plain_from"])
+            for c in "Yv":
+                g0, g1 = sis.getBestCmap()[ord(c)], c + ".plain"
+                f["glyf"].glyphs[g1] = sis["glyf"][g0]
+                f["hmtx"].metrics[g1] = sis["hmtx"][g0]
+                if "vmtx" in f:
+                    f["vmtx"].metrics[g1] = sis["vmtx"][g0]
+                f.setGlyphOrder(f.getGlyphOrder() + [g1])
+            f["glyf"].glyphOrder = f.getGlyphOrder()
+            changed = True
+        if opts.get("regular"):         # one style per family: apps should list it as Regular
+            for n in list(f["name"].names):
+                if n.nameID in (16, 17, 21, 22):
+                    f["name"].removeNames(nameID=n.nameID)
+            for n in f["name"].names:
+                if n.nameID in (1, 2, 4):
+                    n.string = {1: fam, 2: "Regular", 4: fam}[n.nameID]
+                elif n.nameID == 6:
+                    n.string = fam.replace(" ", "") + "-Regular"
+            f["OS/2"].fsSelection = (f["OS/2"].fsSelection & ~0b100001) | 0b1000000
+            f["OS/2"].usWeightClass, f["head"].macStyle = 400, 0
+            changed = True
+        if not f["name"].getDebugName(13):      # licence was only in the text file next to the font
+            f["name"].setName("This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available "
+                              "with a FAQ at: https://openfontlicense.org", 13, 3, 1, 0x409)
+            changed = True
+        if changed:
+            f.save(dst)
+            f = TTFont(dst)
+        spec = copy.deepcopy(TEMPLATE)
+        spec["_comment"] = "Batch 5 (2026-12-22). Generated by tools/make_batch5.py: change the settings there."
+        spec.update({"family_id": fid, "license": f"sources/{fid}/OFL.txt", "upstream": upstream,
+                     "out_dir": "build/" + new.replace(" ", ""), "family_name": fam, "new_family_name": new, "statics": False,
+                     "date": "2026-12-22", "fonts": [{"source": f"sources/{fid}/{dst.name}", "out_file": new.replace(" ", "") + "-Regular.ttf"}]})
+        if opts.get("ccw"):
+            spec["normalize_direction"] = True      # outlines in PostScript order
+        if rfn:
+            spec["reserved_font_name"] = rfn
+            spec["license_note"] = (f"RESERVED FONT NAME '{rfn}': released as '{new}', with every name record except the copyright "
+                                    "notice renamed (OFL requires the copyright line be kept).")
+            spec["name_overrides"] = {
+                "7": f"{new} is a modified version of an SIL Open Font License typeface; it is released under a different name because "
+                     "the original name is reserved. The original authors are credited in the copyright notice.",
+                "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ "
+                      "at: https://openfontlicense.org"}
+        else:
+            spec["license_note"] = f"No Reserved Font Name; the edition is still named '{new}' so it never clashes with the original."
+        cm = f.getBestCmap()
+        for u, g in list(spec["glyphs"].items()):
+            if int(g["unicode"], 16) in cm:
+                del spec["glyphs"][u]
+                continue
+            if u in builds:
+                g["build"] = {**(g["build"] if "method" not in builds[u] else {}), **builds[u]}
+            if g["build"].get("prefer_component") and not fid.startswith("galmuri"):
+                del g["build"]["prefer_component"]      # Greek Θ here has a floating bar, Klee's ɵ is a theta
+            if g["build"]["base"] in ("@V", "@v") and "anchor_base" in g:
+                g["anchor_base"] = g["build"]["base"]
+            if g["build"]["base"] == "@V" and "kern_lookalike" in g:
+                g["kern_lookalike"]["latin_twin"] = "@V"
+        full = is_fullwidth(f)
+        if full:
+            widen(spec)
+        path = ROOT / "tools/families" / f"{fid}.json"
+        path.write_text(json.dumps(spec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        print(fid, "->", new, "| adds", " ".join(chr(int(g["unicode"], 16)) for g in spec["glyphs"].values()), "| full-width" if full else "")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

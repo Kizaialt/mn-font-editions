@@ -108,8 +108,9 @@ def build_component(gs: GlyphSets, locs, name, spec):
     base = spec["base"]
     if base not in gs.font.getGlyphOrder():
         raise KeyError(f"{name}: component base {base} missing")
-    b = Built(name, "composite", metrics_base=base, components=[(base, 0, 0)])
-    b.notes.append(f"composite of '{base}' (offset 0,0)")
+    dy = spec.get("dy", 0)      # e.g. a very narrow font: ү = its Ү set lower, from x-height to descender
+    b = Built(name, "composite", metrics_base=base, components=[(base, 0, dy)])
+    b.notes.append(f"composite of '{base}' (offset 0,{dy})")
     return b
 
 
@@ -792,13 +793,14 @@ def build_barred_o_union(gs, locs, name, spec):
     at the bar's top, centre and bottom, then unioned into one outline."""
     _static_only(locs, name, "barred_o_union")
     base, bar_ref = spec["base"], spec.get("bar_ref")
-    shape = gs.shape(base, {})
+    k_sl = spec.get("_slant", 0.0) if spec.get("_italic") else 0.0     # upright fonts stay upright
+    shape = deslant(gs.shape(base, {}), k_sl)
     x0, y0, x1, y1 = bounds(shape)
     h = y1 - y0
     t = None
     if bar_ref:
         try:
-            lo, hi = measure_hbar(gs, bar_ref, {})
+            lo, hi = measure_hbar(gs, bar_ref, {}, k_sl)
             t = hi - lo
         except Exception:
             t = None
@@ -822,7 +824,7 @@ def build_barred_o_union(gs, locs, name, spec):
         raise ValueError(f"{name}: bar would be too short in {base}")
     merged = _union(shape, [rect(xl, yb, xr, yt)])
     b = Built(name, "simple", metrics_base=base)
-    b.shapes[()] = round_shape(merged)
+    b.shapes[()] = round_shape([reslant(c, k_sl) for c in merged])
     b.measurements[()] = dict(bar_thickness=round(t, 1), bar_center=round(cy, 1), bar_x=(round(xl), round(xr)))
     b.notes.append(f"'{base}' merged with a bar (union): thickness {round(t)}, centre y={round(cy)}, "
                    f"x {round(xl)}..{round(xr)}")
@@ -835,7 +837,8 @@ def build_v_stem_union(gs, locs, name, spec):
     v's lowest ink; it reaches join_ratio of v's height up into v so the two fuse."""
     _static_only(locs, name, "v_stem_union")
     base, stem_ref = spec["base"], spec["stem_ref"]
-    v = gs.shape(base, {})
+    k_sl = spec.get("_slant", 0.0) if spec.get("_italic") else 0.0     # upright fonts stay upright
+    v = deslant(gs.shape(base, {}), k_sl)
     vx0, vy0, vx1, vy1 = bounds(v)
     try:
         (sl, sr), dy = measure_descender_stem(gs, stem_ref, {})
@@ -849,9 +852,21 @@ def build_v_stem_union(gs, locs, name, spec):
     c = sum(nearest_interval(iv, (vx0 + vx1) / 2)) / 2 if iv else (vx0 + vx1) / 2
     c += spec.get("stem_shift", 0.0)
     top = vy0 + spec.get("join_ratio", 0.2) * (vy1 - vy0)
-    merged = _union(v, [rect(c - w / 2, dy, c + w / 2, top)])
+    ks = spec.get("stem_slant", 0.0)          # cursive fonts without an italic angle: tan of the pen slant
+    if ks or spec.get("round_end"):
+        r = w / 2 * math.cos(math.atan(ks))   # half the stroke, measured across it
+        yb = dy + r if spec.get("round_end") else dy
+        xa = lambda y: c + (y - vy0) * ks     # noqa: E731
+        parts = [[[(xa(yb) - w / 2, yb, True), (xa(top) - w / 2, top, True), (xa(top) + w / 2, top, True), (xa(yb) + w / 2, yb, True)]]]
+        if spec.get("round_end"):
+            ro = r / math.cos(math.pi / 8)
+            parts.append([[(xa(yb) + (r if i % 2 == 0 else ro) * math.cos(-i * math.pi / 8),
+                            yb + (r if i % 2 == 0 else ro) * math.sin(-i * math.pi / 8), i % 2 == 0) for i in range(16)]])
+        merged = _union(v, *parts)
+    else:
+        merged = _union(v, [rect(c - w / 2, dy, c + w / 2, top)])
     b = Built(name, "simple", metrics_base=base)
-    b.shapes[()] = round_shape(merged)
+    b.shapes[()] = round_shape([reslant(c, k_sl) for c in merged])
     b.measurements[()] = dict(stem_width=round(w, 1), stem_x=round(c, 1), descender=round(dy))
     b.notes.append(f"'{base}' merged with a straight stem (union) from {stem_ref}: width {round(w)}, "
                    f"x={round(c)}, down to y={round(dy)}")
@@ -865,7 +880,8 @@ def build_y_from_v_stem(gs, locs, name, spec):
     lowercase ү must take the Ү form.  Stem width from stem_ref (I / i) at mid-height."""
     _static_only(locs, name, "y_from_v_stem")
     base = spec["base"]
-    v = gs.shape(base, {})
+    k_sl = spec.get("_slant", 0.0) if spec.get("_italic") else 0.0     # upright fonts stay upright
+    v = deslant(gs.shape(base, {}), k_sl)
     x0, y0, x1, y1 = bounds(v)
     hgt = y1 - y0
     split = spec.get("split", 0.45)
@@ -875,7 +891,7 @@ def build_y_from_v_stem(gs, locs, name, spec):
     for ref in ([spec["stem_ref"]] if isinstance(spec.get("stem_ref"), str) else spec.get("stem_ref", [])):
         if w or ref not in gs.font.getGlyphOrder():
             continue
-        rs = gs.shape(ref, {})
+        rs = deslant(gs.shape(ref, {}), k_sl)
         rb = bounds(rs)
         iv = ink_intervals(rs, (rb[1] + rb[3]) / 2, axis=1)
         if iv:
@@ -885,14 +901,52 @@ def build_y_from_v_stem(gs, locs, name, spec):
     c = sum(nearest_interval(iv, (x0 + x1) / 2)) / 2 if iv else (x0 + x1) / 2
     merged = _union(raised, [rect(c - w / 2, y0, c + w / 2, bottom + spec.get("join_ratio", 0.12) * hgt)])
     b = Built(name, "simple", metrics_base=base)
-    b.shapes[()] = round_shape(merged)
+    b.shapes[()] = round_shape([reslant(c, k_sl) for c in merged])
     b.measurements[()] = dict(stem_width=round(w, 1), stem_x=round(c, 1), split=split)
     b.notes.append(f"'{base}' arms raised to meet at {split:.2f} of its height + straight stem to the "
                    f"baseline (union): stem width {round(w)}, x={round(c)}")
     return b
 
 
+def build_pixel_map(gs, locs, name, spec):
+    """Pixel fonts: the letter as rows of '#' on the font's own pixel grid.
+    `px` = pixel size, `top` = y of the first row's upper edge; advance from `base`."""
+    _static_only(locs, name, "pixel_map")
+    px, top, left = spec["px"], spec["top"], spec.get("left", 0)
+    on = {(x, -r) for r, row in enumerate(spec["rows"]) for x, ch in enumerate(row) if ch == "#"}
+    nxt = {}                                    # outline edges, ink on the right (TrueType direction)
+    for x, y in on:                             # cell (x, y) covers x..x+1, y-1..y
+        for (dx, dy), a, z in (((0, 1), (x, y), (x + 1, y)), ((1, 0), (x + 1, y), (x + 1, y - 1)),
+                               ((0, -1), (x + 1, y - 1), (x, y - 1)), ((-1, 0), (x, y - 1), (x, y))):
+            if (x + dx, y + dy) not in on:
+                nxt.setdefault(a, []).append(z)
+    shape = []
+    while nxt:
+        start = min(nxt)
+        cur, prev, pts = start, None, []
+        while cur in nxt:
+            outs = nxt[cur]
+            if prev is not None and len(outs) > 1:      # pixels touching at a corner: turn right, so each stays its own contour
+                d = (cur[0] - prev[0], cur[1] - prev[1])
+                outs.sort(key=lambda o: d[0] * (o[1] - cur[1]) - d[1] * (o[0] - cur[0]))
+            z = outs.pop(0)
+            if not outs:
+                del nxt[cur]
+            pts.append(cur)
+            prev, cur = cur, z
+            if cur == start:
+                break
+        n = len(pts)
+        corners = [q for k, q in enumerate(pts) if (q[0] - pts[k - 1][0], q[1] - pts[k - 1][1]) != (pts[(k + 1) % n][0] - q[0], pts[(k + 1) % n][1] - q[1])]
+        shape.append([(left + x * px, top + y * px, True) for x, y in corners])
+    b = Built(name, "simple", metrics_base=spec["base"])
+    b.shapes[()] = round_shape(shape)
+    b.notes.append(f"set on the font's pixel grid ({px} units), {len(spec['rows'])} rows from y={top}")
+    return b
+
+
 BUILDERS = {
+    "pixel_map": build_pixel_map,
     "y_from_v_stem": build_y_from_v_stem,
     "barred_o_union": build_barred_o_union,
     "v_stem_union": build_v_stem_union,

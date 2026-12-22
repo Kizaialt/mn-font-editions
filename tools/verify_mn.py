@@ -58,7 +58,9 @@ def outline_overlaps(shape):
     import pathops
     from mnfont.construct import _shape_to_path
     path = _shape_to_path(shape)
-    simple = pathops.simplify(path, fix_winding=False)
+    # fix_winding: without it contours that only touch at a corner (pixel fonts) come back
+    # with mixed directions, and their areas cancel out
+    simple = pathops.simplify(path, fix_winding=True)
     return abs(abs(path.area) - abs(simple.area))
 
 def check(ok, label, detail=""):

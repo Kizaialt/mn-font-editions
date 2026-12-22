@@ -6,11 +6,12 @@ uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 73.0, centre 
 uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 73.0, centre y=256.0, x 252..746 (default)
     uni04E9 @ default: {'bar_thickness': 73.0, 'bar_center': 256.0, 'bar_x': (252, 746)}
 uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AE (U+04AE): advance of 'uni0423' (1000), centred: outline moved +250
 uni04AF (U+04AF): 'v' outline with a straight stem and 'uni0440''s terminal: stem width 73.0 ('uni0440' 73.0, deslanted), down to y=-90.0; stem hangs straight down from the v's own bottom corners (curved arms)
+uni04AF (U+04AF): advance of 'uni0443' (1000), centred: outline moved +250
     uni04AF @ default: {'mode': 'drop', 'stem': 73.0, 'p_stem': 73.0, 'widened': False, 'stem_x': (214, 287), 'join_y': 0.0, 'descender': -90.0, 'split_y': -36.0}
 uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 56.9 (= 0.78 x crossbar 73), angle 20 deg, x 113..388 (62% of the crossbar), centre lines cross the stem axis at y=167.3 and y=411.7; white gaps baseline/between/crossbar = (114.9, 183.8, 160.9) (default)
     uni20AE @ default: {'mode': 'solver', 'T_stem': (214, 287), 'T_crossbar': (653, 726), 'stroke_thickness': 56.9, 'thickness_ratio': 0.78, 'stroke_vertical': 60.6, 'rise': 100.2, 'angle': 20, 'stroke_x': (113, 388), 'protrusion': 101.1, 'lower_centre_y': 167.3, 'upper_centre_y': 411.7, 'gaps': (114.9, 183.8, 160.9)}
-kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
 kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
 kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
 kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)

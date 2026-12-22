@@ -1,0 +1,37 @@
+source: sources/smileysans/SmileySans-Oblique.ttf (v2.000, 9497 glyphs, static)
+italic: post.italicAngle -8.0 deg -> tan 0.1405; measured on I 0.1399; using 0.1405
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 95.0, centre y=374.0, x 102..449 (default)
+    uni04E8 @ default: {'bar_thickness': 95.0, 'bar_center': 374.0, 'bar_x': (102, 449)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 91.0, centre y=275.0, x 89..364 (default)
+    uni04E9 @ default: {'bar_thickness': 91.0, 'bar_center': 275.0, 'bar_x': (89, 364)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'uni0440''s terminal: stem width 103.5 ('uni0440' 96.8, deslanted), down to y=-230.0; outer arm edges extended to meet a stem of 'uni0440''s width at y=-57.5; stem widened where the join would sit deeper than 0.25 x descender; italic slant 8.0 deg
+    uni04AF @ default: {'mode': 'edges', 'stem': 103.5, 'p_stem': 96.8, 'widened': True, 'stem_x': (114, 218), 'join_y': -57.5, 'descender': -230.0, 'split_y': -92.0}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 74.1 (= 0.78 x crossbar 95), angle 20 deg, x 47..313 (62% of the crossbar), centre lines cross the stem axis at y=172.5 and y=434.7; white gaps baseline/between/crossbar = (114.6, 183.4, 160.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (130, 230), 'T_crossbar': (683, 778), 'stroke_thickness': 74.1, 'thickness_ratio': 0.78, 'stroke_vertical': 78.9, 'rise': 96.9, 'angle': 20, 'stroke_x': (47, 313), 'protrusion': 83.1, 'lower_centre_y': 172.5, 'upper_centre_y': 434.7, 'gaps': (114.6, 183.4, 160.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (22/25 look-alike pairs kern alike (r+Y -10 vs uni0433+Y 0; Y+u -20 vs Y+uni0439 0; u+Y -40 vs uni0439+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (2 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (2 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (3 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (2 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 2 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['25:Back', '25:Look', '2:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['25:Back', '25:Look', '2:Back']
+name 0: 'Copyright © 2022–2024 atelierAnchor. All rights reserved.' -> 'Copyright © 2022–2024 atelierAnchor. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Smiley Sans' -> 'Ineemseg Sans MN'
+name 3: '2.0.1;UKWN;SmileySans-Oblique' -> '2.0.1;MN0.1;UKWN;IneemsegSansMN-Oblique'
+name 4: 'Smiley Sans' -> 'Ineemseg Sans MN'
+name 5: 'Version 2.0.1' -> 'Version 2.0;MN 0.1'
+name 6: 'SmileySans-Regular' -> 'IneemsegSansMN-Regular'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\IneemsegSansMN\IneemsegSansMN-Regular.ttf

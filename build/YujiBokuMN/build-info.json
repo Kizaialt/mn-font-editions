@@ -589,7 +589,7 @@
     },
     "uni04AE": {
      "kind": "composite",
-     "metrics_base": "Y",
+     "metrics_base": "Ucy",
      "components": [
       "Y"
      ],
@@ -598,14 +598,14 @@
     },
     "uni04AF": {
      "kind": "simple",
-     "metrics_base": "v",
+     "metrics_base": "ucy",
      "components": [],
      "tracks": null,
      "measurements": {
       "default": {
-       "stem_width": 153.7,
+       "stem_width": 84,
        "stem_x": 270.4,
-       "descender": -79
+       "descender": -190
       }
      }
     },

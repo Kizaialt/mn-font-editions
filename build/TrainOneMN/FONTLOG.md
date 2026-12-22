@@ -15,7 +15,7 @@ Added the letters Mongolian Cyrillic needs that the original lacks. No existing 
 
 - U+04E8 Ө `uni04E8`: 'uni041E' + bar from uni041D crossbar: thickness 48.0, centre y=391.5, x 163..837 (default); kerning from `uni041E`; mark anchors from `uni041E`.
 - U+04E9 ө `uni04E9`: 'uni043E' + bar from uni043D crossbar: thickness 48.0, centre y=284.0, x 241..758 (default); kerning from `uni043E`; mark anchors from `uni043E`.
-- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning: Latin `Y`'s values via the Latin look-alike of each partner, other partners from `uni0423`; mark anchors from `Y`.
+- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning from `uni0423`; mark anchors from `Y`.
 - U+04AF ү `uni04AF`: 'v' merged with a straight stem (union) from uni0440: width 48, x=288, down to y=-183; kerning from `uni0443`; mark anchors from `v`.
 - U+20AE ₮ `uni20AE`: 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 37.4 (= 0.78 x crossbar 48), angle 20 deg, x 199..571 (62% of the crossbar), centre lines cross the stem axis at y=216.9 and y=463.4; white gaps baseline/between/crossbar = (129.2, 206.7, 180.8) (default); kerning: `T`'s values against digits and punctuation only (capped: four).
 

@@ -1,0 +1,12 @@
+source: sources/cramaten/Cramaten.ttf (v1.004, 400 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright © 2020 by Denis Ignatov. All rights reserved.' -> 'Copyright © 2020 by Denis Ignatov. All rights reserved. Mongolian additions (U+04AE U+04AF) 2026, Font Shuugch project.'
+name 1: 'Cramaten' -> 'Cramaten MN'
+name 3: 'Version 1.004;MU;Cramaten;2019;FLVI-701' -> 'Version 1.004;MN0.1;MU;CramatenMN;2019;FLVI-701'
+name 4: 'Cramaten' -> 'Cramaten MN'
+name 5: 'Version 1.004' -> 'Version 1.004;MN 0.1'
+name 6: 'Cramaten' -> 'CramatenMN'
+saved build\CramatenMN\CramatenMN-Regular.ttf

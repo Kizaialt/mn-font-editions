@@ -1,0 +1,33 @@
+source: sources/galmuri9/Galmuri9.ttf (v2.404, 20714 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'uni019F': verified at every master to be 'afii10032' + a full-width bar joined to both walls
+uni04E8 (U+04E8): cross-check (generic constructor vs designer glyph, vertical ray through centre): default: designer bar [(0, 100), (400, 500), (800, 900)] vs constructed centre 450.0 thick 100.0
+uni04E9 (U+04E9): composite of 'uni0275': verified at every master to be 'afii10080' + a full-width bar joined to both walls
+uni04E9 (U+04E9): cross-check (generic constructor vs designer glyph, vertical ray through centre): default: designer bar [(0, 100), (300, 400), (500, 600)] vs constructed centre 300.0 thick 100.0
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 7 rows from y=600
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 9 rows from y=900
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/15 look-alike pairs kern alike (Y+A -100 vs Y+afii10017 0; A+Y -100 vs afii10017+Y 0; a+Y -100 vs afii10065+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 24 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 34 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev)' -> 'Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Galmuri9 Regular' -> 'Galmuri9 MN Regular'
+name 3: '2.404;QPLE;Galmuri9-Regular' -> '2.404;MN0.1;QPLE;Galmuri9MN-Regular'
+name 4: 'Galmuri9 Regular' -> 'Galmuri9 MN Regular'
+name 5: 'Version 2.404;hotconv 1.1.1;makeotfexe 2.6.0 DEVELOPMENT' -> 'Version 2.404;MN 0.1'
+name 6: 'Galmuri9-Regular' -> 'Galmuri9MN-Regular'
+name 16: 'Galmuri9' -> 'Galmuri9 MN'
+name 21: 'Galmuri9' -> 'Galmuri9 MN'
+saved build\Galmuri9MN\Galmuri9MN-Regular.ttf

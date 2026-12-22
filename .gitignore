@@ -16,3 +16,6 @@ proofs/*
 !proofs/batch4-REPORT.md
 dropped/
 logs4/
+logs5/
+!proofs/batch5-contact.png
+!proofs/batch5-REPORT.md
