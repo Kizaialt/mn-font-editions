@@ -6,7 +6,7 @@
   "out_dir": "build/BichigScriptMN",
   "family_name": "Marck Script",
   "new_family_name": "Bichig Script MN",
-  "version_suffix": "MN 0.1",
+  "version_suffix": "MN 0.2",
   "copyright_append": "Mongolian additions ({added}) 2026, Font Shuugch project.",
   "license_note": "RESERVED FONT NAME 'Marck Script': released as 'Bichig Script MN', with every name record except the copyright notice renamed (OFL requires the copyright line be kept).",
   "statics": false,

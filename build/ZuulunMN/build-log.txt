@@ -1,0 +1,35 @@
+source: sources/chillround/ChillRoundM.ttf (v1.000, 12154 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 85.0, centre y=351.0, x 89..640 (default)
+    uni04E8 @ default: {'bar_thickness': 85.0, 'bar_center': 351.0, 'bar_x': (89, 640)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 79.0, centre y=246.5, x 87..451 (default)
+    uni04E9 @ default: {'bar_thickness': 79.0, 'bar_center': 246.5, 'bar_x': (87, 451)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 90, x=250, down to y=-202
+    uni04AF @ default: {'stem_width': 90.0, 'stem_x': 250.0, 'descender': -202}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 67.1 (= 0.78 x crossbar 86), angle 20 deg, x 133..463 (62% of the crossbar), centre lines cross the stem axis at y=183.5 and y=395.4; white gaps baseline/between/crossbar = (87.9, 140.6, 123.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (252, 344), 'T_crossbar': (614, 700), 'stroke_thickness': 67.1, 'thickness_ratio': 0.78, 'stroke_vertical': 71.4, 'rise': 119.8, 'angle': 20, 'stroke_x': (133, 463), 'protrusion': 118.6, 'lower_centre_y': 183.5, 'upper_centre_y': 395.4, 'gaps': (87.9, 140.6, 123.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (19/24 look-alike pairs kern alike (e+Y -80 vs uni0435+Y 0; Y+p -60 vs Y+uni0440 0; p+Y -80 vs uni0440+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 30 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['2:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['2:Back']
+name 0: 'Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)' -> 'Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'ChillRoundM' -> 'Zuulun MN'
+name 3: '1.000;UKWN;ChillRoundM' -> '1.000;MN0.1;UKWN;ZuulunMN'
+name 4: 'ChillRoundM' -> 'Zuulun MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'ChillRoundM-Regular' -> 'ZuulunMN-Regular'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\ZuulunMN\ZuulunMN-Regular.ttf

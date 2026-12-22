@@ -1,3 +1,4 @@
+kept in place: 15 letters whose header did not match their outline (uni1EC0, uni1ED2, uni1EA7, uni1EC1, uni1ED3, uni0439, uni045D, uni045C)
 source: sources/amaticsc/AmaticSC-Regular.ttf (v2.505, 839 glyphs, static)
 italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I -0.037; using -0.0370
 masters (normalized): default
@@ -25,8 +26,8 @@ GSUB context: uni04E8 added beside uni041E in lookups ['2:Back']
 GSUB context: uni04AE added beside uni0423 in lookups ['2:Back']
 name 0: 'Copyright 2015 The Amatic SC Project Authors (https://github.com/googlefonts/AmaticSC)' -> 'Copyright 2015 The Amatic SC Project Authors (https://github.com/googlefonts/AmaticSC). Mongolian additions (Ө ө Ү ү) 2026, Font Shuugch project.'
 name 1: 'Amatic SC' -> 'Amatic SC MN'
-name 3: '2.505;NeWT;AmaticSC-Regular' -> '2.505;MN0.1;NeWT;AmaticSCMN-Regular'
+name 3: '2.505;NeWT;AmaticSC-Regular' -> '2.505;MN0.2;NeWT;AmaticSCMN-Regular'
 name 4: 'Amatic SC Regular' -> 'Amatic SC MN Regular'
-name 5: 'Version 2.505' -> 'Version 2.505;MN 0.1'
+name 5: 'Version 2.505' -> 'Version 2.505;MN 0.2'
 name 6: 'AmaticSC-Regular' -> 'AmaticSCMN-Regular'
 saved build\AmaticSCMN\AmaticSCMN-Regular.ttf

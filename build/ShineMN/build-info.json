@@ -1,0 +1,239 @@
+{
+ "family": "Shine MN",
+ "fonts": [
+  {
+   "file": "ShineMN-Regular.ttf",
+   "source": "sources/neocyr/Neocyr.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "O",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "bar_thickness": 70.0,
+       "bar_center": 749.6,
+       "bar_x": [
+        10,
+        1087
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "o",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "bar_thickness": 70.0,
+       "bar_center": 499.8,
+       "bar_x": [
+        11,
+        889
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 190.0,
+       "stem_x": 400.7,
+       "descender": -435
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        9
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        7
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        7,
+        3
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        9,
+        1
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        430,
+        620
+       ],
+       "T_crossbar": [
+        1402,
+        1500
+       ],
+       "stroke_thickness": 76.4,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 81.3,
+       "rise": 236.9,
+       "angle": 20,
+       "stroke_x": [
+        200,
+        850
+       ],
+       "protrusion": 230.5,
+       "lower_centre_y": 409.7,
+       "upper_centre_y": 892.0,
+       "gaps": [
+        250.6,
+        401.0,
+        350.9
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "O",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "o",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "U.1",
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "y",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04E8": "O",
+    "uni04E9": "o",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "normalized_direction": {
+    "H": [
+     0
+    ],
+    "O": [
+     0,
+     1
+    ],
+    "T": [
+     0
+    ],
+    "Y": [
+     0
+    ],
+    "en": [
+     0
+    ],
+    "o": [
+     0,
+     1
+    ],
+    "p": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}

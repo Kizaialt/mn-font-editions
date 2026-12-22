@@ -1,0 +1,31 @@
+source: sources/granapadano/GranaPadano.ttf (v-8747.000, 665 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 41.0, centre y=307.5, x 129..456 (default)
+    uni04E8 @ default: {'bar_thickness': 41.0, 'bar_center': 307.5, 'bar_x': (129, 456)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 41.0, centre y=235.5, x 120..428 (default)
+    uni04E9 @ default: {'bar_thickness': 41.0, 'bar_center': 235.5, 'bar_x': (120, 428)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 122, x=249, down to y=-144
+    uni04AF @ default: {'stem_width': 122.0, 'stem_x': 249.0, 'descender': -144}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 32.0 (= 0.78 x crossbar 41), angle 20 deg, x 83..438 (62% of the crossbar), centre lines cross the stem axis at y=175.6 and y=359.8; white gaps baseline/between/crossbar = (93.9, 150.2, 131.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (199, 322), 'T_crossbar': (573, 614), 'stroke_thickness': 32.0, 'thickness_ratio': 0.78, 'stroke_vertical': 34.0, 'rise': 129.5, 'angle': 20, 'stroke_x': (83, 438), 'protrusion': 116.4, 'lower_centre_y': 175.6, 'upper_centre_y': 359.8, 'gaps': (93.9, 150.2, 131.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Copyright 2009, 2010 by Daniel Johnson.' -> 'Copyright 2009, 2010 by Daniel Johnson. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'GranaPadano' -> 'Grana Padano MN'
+name 3: 'FontForge 2.0 : Grana Padano : 5-8-2011' -> 'FontForge 2.0 : Grana Padano : 5-8-2011;MN0.1'
+name 4: 'GranaPadano' -> 'Grana Padano MN'
+name 5: '20110805' -> 'Version -8747.000;MN 0.1'
+name 6: 'GranaPadano-Regular' -> 'GranaPadanoMN-Regular'
+saved build\GranaPadanoMN\GranaPadanoMN-Regular.ttf

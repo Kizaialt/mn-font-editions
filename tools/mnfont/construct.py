@@ -19,6 +19,7 @@ Methods (selected per glyph in the family JSON):
 """
 from __future__ import annotations
 
+import json
 import math
 from dataclasses import dataclass, field
 
@@ -1001,13 +1002,25 @@ def build_parts(gs, locs, name, spec):
       {"glyph": n, "fit": [x0, y0, x1, y1], "rotate": deg}   another glyph's outline stretched to
                                                             the box (null = keep that size), then turned;
                                                             "clip": [x0, y0, x1, y1] keeps only that part of it,
-                                                            "contours": [0, ...] only those outlines
+                                                            "contours": [0, ...] only those outlines,
+                                                            "dx"/"dy" move it, "knock": true first clears its
+                                                            whole silhouette from the parts before it
       {"poly": [[x, y], ...]}                               a polygon
       {"cut": [[x, y], ...]}                                a polygon taken away from the parts before it
       {"dots": ["#..#", ...], "px": p, "top": y, "left": x, "r": r}   a dot matrix
-    `holes`: polygons cut out of the result."""
+    `holes`: polygons cut out of the result.
+    `ref_x0`: the x where the base letter started when the numbers were read; they move along with it."""
     _static_only(locs, name, "parts")
     base = spec["base"]
+    if "ref_x0" in spec:
+        move = bounds(gs.shape(base, {}))[0] - spec["ref_x0"]
+        spec = json.loads(json.dumps(spec))
+        for q in spec["parts"]:
+            if "fit" in q:
+                q["fit"] = [v if v is None or i % 2 else v + move for i, v in enumerate(q["fit"])]
+            for k in ("poly", "cut"):
+                if k in q:
+                    q[k] = [[x + move, y] for x, y in q[k]]
     shapes = [gs.shape(base, {})] if spec.get("keep_base", True) else []
     for q in spec["parts"]:
         if "glyph" in q:
@@ -1029,6 +1042,13 @@ def build_parts(gs, locs, name, spec):
                 cx, cy = fx0 + w / 2, fy0 + h / 2
                 sh = [[(cx + (x - cx) * math.cos(a) - (y - cy) * math.sin(a), cy + (x - cx) * math.sin(a) + (y - cy) * math.cos(a), on)
                        for x, y, on in c] for c in sh]
+            if q.get("dx") or q.get("dy"):
+                sh = [[(x + q.get("dx", 0), y + q.get("dy", 0), on) for x, y, on in c] for c in sh]
+            if q.get("knock"):
+                import pathops
+                area = lambda c: sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))      # noqa: E731
+                full = _union(*[[c if area(c) < 0 else c[::-1]] for c in sh])
+                shapes = [_path_to_shape(pathops.op(_shape_to_path(_union(*shapes)), _shape_to_path(full), pathops.PathOp.DIFFERENCE, fix_winding=True))]
             shapes.append(sh)
         elif "cut" in q:                      # everything so far, minus this polygon
             import pathops
@@ -1043,6 +1063,7 @@ def build_parts(gs, locs, name, spec):
             shapes.append([_dot(q["left"] + (x + .5) * px, q["top"] - (y + .5) * px, r)
                            for y, row in enumerate(q["dots"]) for x, ch in enumerate(row) if ch == "#"])
     merged = _union(*shapes)
+    merged = [c for c in merged if abs(sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))) >= 40]     # slivers where rough outlines meet
     for q in spec.get("holes", []):            # white slots, cut out of the merged letter
         c = [(x, y, True) for x, y in q]
         area = sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))

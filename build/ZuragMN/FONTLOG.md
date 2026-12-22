@@ -6,7 +6,7 @@ RESERVED FONT NAME 'GOSTRUS': released as 'Zurag MN', with every name record exc
 
 ## Changelog
 
-### 2026-12-22 - MN 0.1 - Font Shuugch project
+### 2026-12-22 - MN 0.2 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
 

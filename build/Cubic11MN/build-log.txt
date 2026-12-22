@@ -1,0 +1,31 @@
+source: sources/cubic11/Cubic_11-prop.ttf (v1.451, 10363 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (100 units), 10 rows from y=900
+uni04E9 (U+04E9): set on the font's pixel grid (100 units), 8 rows from y=700
+uni04AE (U+04AE): set on the font's pixel grid (100 units), 10 rows from y=900
+uni04AE (U+04AE): side gaps 100: outline moved +0, advance 1100
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 9 rows from y=700
+uni04AF (U+04AF): side gaps 100: outline moved +0, advance 900
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 9 rows from y=800
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/3 look-alike pairs kern alike (Y+A -100 vs Y+uni0410 0; A+Y -100 vs uni0410+Y 0; Y+a -100 vs Y+uni0430 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 3 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 21 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: '[Cubic 11]\nCopyright (c) 2022-2025 ACh\nCopyright (c) 2022 Cubic 11 Project Authors\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n\r\n\r\n\r\n[JF Dot M+H 12]\r\nCopyright(c) 2005 M+ FONTS PROJECT\r\n[M+ BITMAP FONTS]\r\nCopyright (C) 2002-2004 COZ\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n\r\n' -> '[Cubic 11]\nCopyright (c) 2022-2025 ACh\nCopyright (c) 2022 Cubic 11 Project Authors\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n\r\n\r\n\r\n[JF Dot M+H 12]\r\nCopyright(c) 2005 M+ FONTS PROJECT\r\n[M+ BITMAP FONTS]\r\nCopyright (C) 2002-2004 COZ\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Cubic 11' -> 'Cubic 11 MN'
+name 3: '1.451' -> '1.451;MN0.2'
+name 4: 'Cubic 11' -> 'Cubic 11 MN'
+name 5: '1.451' -> 'Version 1.451;MN 0.2'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\Cubic11MN\Cubic11MN-Regular.ttf

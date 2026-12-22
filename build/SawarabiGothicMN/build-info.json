@@ -1,0 +1,515 @@
+{
+ "family": "Sawarabi Gothic MN",
+ "fonts": [
+  {
+   "file": "SawarabiGothicMN-Regular.ttf",
+   "source": "sources/sawarabigothic/SawarabiGothic-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "afii10032",
+     "components": [],
+     "tracks": [
+      "afii10032",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        24
+       ],
+       [
+        6,
+        23
+       ],
+       [
+        7,
+        22
+       ],
+       [
+        8,
+        21
+       ],
+       [
+        9,
+        20
+       ],
+       [
+        10,
+        19
+       ],
+       [
+        11,
+        18
+       ],
+       [
+        12,
+        17
+       ],
+       [
+        13,
+        16
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        15,
+        14
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        17,
+        12
+       ],
+       [
+        18,
+        11
+       ],
+       [
+        19,
+        10
+       ],
+       [
+        20,
+        9
+       ],
+       [
+        21,
+        8
+       ],
+       [
+        22,
+        7
+       ],
+       [
+        23,
+        6
+       ],
+       [
+        24,
+        5
+       ],
+       [
+        25,
+        4
+       ],
+       [
+        26,
+        3
+       ],
+       [
+        27,
+        2
+       ],
+       [
+        28,
+        1
+       ],
+       [
+        29,
+        25
+       ],
+       [
+        30,
+        41
+       ],
+       [
+        31,
+        40
+       ],
+       [
+        32,
+        39
+       ],
+       [
+        33,
+        38
+       ],
+       [
+        34,
+        37
+       ],
+       [
+        35,
+        36
+       ],
+       [
+        36,
+        35
+       ],
+       [
+        37,
+        34
+       ],
+       [
+        38,
+        33
+       ],
+       [
+        39,
+        32
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        41,
+        30
+       ],
+       [
+        42,
+        29
+       ],
+       [
+        43,
+        28
+       ],
+       [
+        44,
+        27
+       ],
+       [
+        45,
+        26
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 83.0,
+       "bar_center": 362.5,
+       "bar_x": [
+        89,
+        665
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "afii10080",
+     "components": [],
+     "tracks": [
+      "afii10080",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        16
+       ],
+       [
+        6,
+        15
+       ],
+       [
+        7,
+        14
+       ],
+       [
+        8,
+        13
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        12,
+        9
+       ],
+       [
+        13,
+        8
+       ],
+       [
+        14,
+        7
+       ],
+       [
+        15,
+        6
+       ],
+       [
+        16,
+        5
+       ],
+       [
+        17,
+        4
+       ],
+       [
+        18,
+        3
+       ],
+       [
+        19,
+        2
+       ],
+       [
+        20,
+        1
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        22,
+        33
+       ],
+       [
+        23,
+        32
+       ],
+       [
+        24,
+        31
+       ],
+       [
+        25,
+        30
+       ],
+       [
+        26,
+        29
+       ],
+       [
+        27,
+        28
+       ],
+       [
+        28,
+        27
+       ],
+       [
+        29,
+        26
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        32,
+        23
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        36,
+        19
+       ],
+       [
+        37,
+        18
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 82.0,
+       "bar_center": 261.0,
+       "bar_x": [
+        67,
+        469
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 94.0,
+       "stem_x": 252.0,
+       "descender": -200
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        7
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        7,
+        1
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        265,
+        361
+       ],
+       "T_crossbar": [
+        647,
+        725
+       ],
+       "stroke_thickness": 60.8,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 64.7,
+       "rise": 129.8,
+       "angle": 20,
+       "stroke_x": [
+        135,
+        491
+       ],
+       "protrusion": 130.2,
+       "lower_centre_y": 191.9,
+       "upper_centre_y": 413.0,
+       "gaps": [
+        97.7,
+        156.3,
+        136.8
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "afii10032",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "afii10080",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "clone",
+     "base": "afii10037",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "afii10085",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04E8": "afii10032",
+    "uni04E9": "afii10080",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "normalized_direction": {
+    "T": [
+     0
+    ],
+    "Y": [
+     0
+    ],
+    "afii10031": [
+     0
+    ],
+    "afii10032": [
+     0,
+     1
+    ],
+    "afii10079": [
+     0
+    ],
+    "afii10080": [
+     0,
+     1
+    ],
+    "afii10082": [
+     0,
+     1
+    ],
+    "v": [
+     0
+    ]
+   }
+  }
+ ]
+}

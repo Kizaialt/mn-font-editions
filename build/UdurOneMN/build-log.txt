@@ -1,3 +1,4 @@
+kept in place: 10 letters whose header did not match their outline (exclam, quotedbl, quotesingle, exclamdown, guillemotright, oslash, florin, afii10062)
 source: sources/daysone/DaysOne-Regular.ttf (v1.000, 353 glyphs, static)
 masters (normalized): default
 uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 283.0, centre y=716.5, x 253..1479 (default)
@@ -22,9 +23,9 @@ kern table: uni04AF as 1st glyph cloned from afii10085 (8 pairs)
 kern table: uni20AE digit/punctuation pairs from T: 9 pairs
 name 0: 'Copyright (c) 2009 by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2009 by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
 name 1: 'Days One' -> 'Udur One MN'
-name 3: 'FontForge 2.0 : Days One : 5-8-2011' -> 'FontForge 2.0 : Days One : 5-8-2011;MN0.1'
+name 3: 'FontForge 2.0 : Days One : 5-8-2011' -> 'FontForge 2.0 : Days One : 5-8-2011;MN0.2'
 name 4: 'Days One' -> 'Udur One MN'
-name 5: 'Version 1.002' -> 'Version 1.002;MN 0.1'
+name 5: 'Version 1.002' -> 'Version 1.002;MN 0.2'
 name 6: 'DaysOne-Regular' -> 'UdurOneMN-Regular'
 name 7: 'Days One is a trademark of Alexander Kalachev, Alexey Maslov, Jovanny Lemonad.' -> 'Udur One MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
 name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at:\nhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'

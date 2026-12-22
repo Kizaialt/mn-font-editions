@@ -1,0 +1,21 @@
+source: sources/luculent/luculent.ttf (v2.000, 649 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 160.0, centre y=800.0, x 241..879 (default)
+    uni04E8 @ default: {'bar_thickness': 160.0, 'bar_center': 800.0, 'bar_x': (241, 879)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 160.0, centre y=560.0, x 241..879 (default)
+    uni04E9 @ default: {'bar_thickness': 160.0, 'bar_center': 560.0, 'bar_x': (241, 879)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 160, x=560, down to y=-480
+    uni04AF @ default: {'stem_width': 160.0, 'stem_x': 560.0, 'descender': -480}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 124.8 (= 0.78 x crossbar 160), angle 20 deg, x 312..808 (62% of the crossbar), centre lines cross the stem axis at y=405.1 and y=935.5; white gaps baseline/between/crossbar = (248.5, 397.5, 347.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (480, 640), 'T_crossbar': (1440, 1600), 'stroke_thickness': 124.8, 'thickness_ratio': 0.78, 'stroke_vertical': 132.8, 'rise': 180.5, 'angle': 20, 'stroke_x': (312, 808), 'protrusion': 168.0, 'lower_centre_y': 405.1, 'upper_centre_y': 935.5, 'gaps': (248.5, 397.5, 347.8)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: "Copyright (c) 2014-2015, Andrew Kensler (http://eastfarthing.com/luculent), with Reserved Font Name 'Luculent'." -> "Copyright (c) 2014-2015, Andrew Kensler (http://eastfarthing.com/luculent), with Reserved Font Name 'Luculent'. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project."
+name 1: 'Luculent' -> 'Gerel MN'
+name 3: 'FontForge 2.0 : Luculent : 4-10-2015' -> 'FontForge 2.0 : Luculent : 4-10-2015;MN0.1'
+name 4: 'Luculent' -> 'Gerel MN'
+name 5: 'Version 2.0.0-b4b12eb282a3 ' -> 'Version 2.0;MN 0.1'
+name 6: 'Luculent-Regular' -> 'GerelMN-Regular'
+name 12: 'http://eastfarthing.com/luculent' -> 'http://eastfarthing.com/Gerel MN'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1.  This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\GerelMN\GerelMN-Regular.ttf

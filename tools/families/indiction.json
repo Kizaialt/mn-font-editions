@@ -6,7 +6,7 @@
   "out_dir": "build/IndictionMN",
   "family_name": "Indiction Unicode",
   "new_family_name": "Indiction MN",
-  "version_suffix": "MN 0.1",
+  "version_suffix": "MN 0.2",
   "copyright_append": "Mongolian additions ({added}) 2026, Font Shuugch project.",
   "license_note": "No Reserved Font Name; the edition is still named 'Indiction MN' so it never clashes with the original.",
   "statics": false,

@@ -1,0 +1,33 @@
+source: sources/zenoldmincho/ZenOldMincho-Regular.ttf (v1.500, 7866 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 36.0, centre y=363.0, x 96..621 (default)
+    uni04E8 @ default: {'bar_thickness': 36.0, 'bar_center': 363.0, 'bar_x': (96, 621)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 36.0, centre y=215.0, x 91..411 (default)
+    uni04E9 @ default: {'bar_thickness': 36.0, 'bar_center': 215.0, 'bar_x': (91, 411)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 82, x=246, down to y=-189
+    uni04AF @ default: {'stem_width': 82.0, 'stem_x': 246.2, 'descender': -189}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 32.9 (= 0.78 x crossbar 42), angle 20 deg, x 155..562 (62% of the crossbar), centre lines cross the stem axis at y=207.6 and y=428.5; white gaps baseline/between/crossbar = (116.2, 185.9, 162.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (314, 403), 'T_crossbar': (683, 725), 'stroke_thickness': 32.9, 'thickness_ratio': 0.78, 'stroke_vertical': 35.0, 'rise': 147.8, 'angle': 20, 'stroke_x': (155, 562), 'protrusion': 158.6, 'lower_centre_y': 207.6, 'upper_centre_y': 428.5, 'gaps': (116.2, 185.9, 162.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (16/25 look-alike pairs kern alike (Y+p -100 vs Y+uni0440 0; p+Y -100 vs uni0440+Y 0; Y+n -90 vs Y+uni043D 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (4 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (4 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (17 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (15 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 28 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 3 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2021 The Zen Old Mincho Project Authors (https://github.com/googlefonts/zen-oldmincho)' -> 'Copyright 2021 The Zen Old Mincho Project Authors (https://github.com/googlefonts/zen-oldmincho). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Zen Old Mincho' -> 'Zen Old Mincho MN'
+name 3: '1.500;ZEN!;ZenOldMincho-Regular' -> '1.500;MN0.1;ZEN!;ZenOldMinchoMN-Regular'
+name 4: 'Zen Old Mincho Regular' -> 'Zen Old Mincho MN Regular'
+name 5: 'Version 1.500' -> 'Version 1.500;MN 0.1'
+name 6: 'ZenOldMincho-Regular' -> 'ZenOldMinchoMN-Regular'
+saved build\ZenOldMinchoMN\ZenOldMinchoMN-Regular.ttf

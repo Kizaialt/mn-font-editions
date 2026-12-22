@@ -110,6 +110,9 @@ def main(cfg_path, baseline=None):
         statics = [os.path.join(out_dir, "static", s) for s in finfo.get("statics", [])]
         print(f"\n===== {fc['out_file']} =====")
         verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline)
+    import check_positions
+    moved, seen = check_positions.one(os.path.basename(cfg_path)[:-5])
+    check(not moved, f"all {seen} original letters are drawn where the source draws them", " ".join(moved)[:300])
     nfail = sum(1 for ok, *_ in results if not ok)
     print(f"\n{len(results) - nfail}/{len(results)} checks passed")
     return nfail
@@ -133,7 +136,8 @@ def verify_respaced(cfg, tag, new, orig):
             if new["hmtx"][g][0] == orig["hmtx"][g][0] and t.xMax - t.xMin < 0.8 * new["head"].unitsPerEm:
                 wide.append(g)
             l, r = t.xMin, new["hmtx"][g][0] - t.xMax
-            if not -40 <= l <= 110 or not -40 <= r <= 110 or new["hmtx"][g][1] != l:
+            em = new["head"].unitsPerEm / 1000
+            if not -40 * em <= l <= 110 * max(em, 1) or not -40 * em <= r <= 110 * max(em, 1) or new["hmtx"][g][1] != l:
                 gaps.append((g, l, r))
         elif not (same and d <= {(0, 0)} and orig["hmtx"][g] == new["hmtx"][g]):
             other.append(g)
@@ -189,8 +193,9 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
     sg, og = src["glyf"], out["glyf"]
     bad = [n for n in order if sg[n].compile(sg) != og[n].compile(og)]
     check(not bad, f"{tag}: glyf data of all original glyphs byte-identical", ", ".join(bad[:5]))
-    bad = [n for n in order if src["hmtx"][n] != out["hmtx"][n]]
-    check(not bad, f"{tag}: hmtx of all original glyphs identical", ", ".join(bad[:5]))
+    # where the letters are drawn (side bearing against the header) is compared by check_positions in main()
+    bad = [n for n in order if src["hmtx"][n][0] != out["hmtx"][n][0]]
+    check(not bad, f"{tag}: widths of all original glyphs identical", ", ".join(bad[:5]))
     if "gvar" in src:
         bad = [n for n in order if tv_sig(src["gvar"].variations.get(n, [])) != tv_sig(out["gvar"].variations.get(n, []))]
         check(not bad, f"{tag}: gvar of all original glyphs identical", ", ".join(bad[:5]))

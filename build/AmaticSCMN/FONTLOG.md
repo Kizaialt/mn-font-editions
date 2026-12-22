@@ -6,7 +6,7 @@ No Reserved Font Name; the edition is still named 'Amatic SC MN' so it never cla
 
 ## Changelog
 
-### 2026-10-13 - MN 0.1 - Font Shuugch project
+### 2026-10-13 - MN 0.2 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
 

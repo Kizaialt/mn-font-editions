@@ -1,0 +1,21 @@
+source: sources/uoqmunthenkhung/UoqMunThenKhung-Regular-prop.ttf (v1.197, 10465 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 52.0, centre y=379.5, x 123..752 (default)
+    uni04E8 @ default: {'bar_thickness': 52.0, 'bar_center': 379.5, 'bar_x': (123, 752)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 37.0, centre y=254.0, x 109..552 (default)
+    uni04E9 @ default: {'bar_thickness': 37.0, 'bar_center': 254.0, 'bar_x': (109, 552)}
+uni04AE (U+04AE): composite of 'uni0059' (offset 0,0)
+uni04AF (U+04AF): 'uni0076' merged with a straight stem (union) from uni0440: width 118, x=289, down to y=-168
+    uni04AF @ default: {'stem_width': 118.0, 'stem_x': 289.3, 'descender': -168}
+uni20AE (U+20AE): 'uni0054' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 24.5 (= 0.77 x crossbar 32), angle 20 deg, x 135..555 (62% of the crossbar), centre lines cross the stem axis at y=205.0 and y=430.5; white gaps baseline/between/crossbar = (124.7, 199.5, 174.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (274, 416), 'T_crossbar': (694, 726), 'stroke_thickness': 24.5, 'thickness_ratio': 0.78, 'stroke_vertical': 26.0, 'rise': 152.5, 'angle': 20, 'stroke_x': (135, 555), 'protrusion': 138.6, 'lower_centre_y': 205.0, 'upper_centre_y': 430.5, 'gaps': (124.7, 199.5, 174.5)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: uni0054 [0], uni0059 [0], uni0076 [0], uni041D [0], uni041E [0, 1], uni043D [0], uni043E [0, 1], uni0440 [0, 1]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2025 The UoqMunThenKhung Project Authors (https://github.com/MoonlitOwen/ThenKhung)' -> 'Copyright 2025 The UoqMunThenKhung Project Authors (https://github.com/MoonlitOwen/ThenKhung). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'UoqMunThenKhung' -> 'UoqMunThenKhung MN'
+name 3: '1.197;FKAI;UoqMunThenKhung-Regular' -> '1.197;MN0.2;FKAI;UoqMunThenKhungMN-Regular'
+name 4: 'UoqMunThenKhung Regular' -> 'UoqMunThenKhung MN Regular'
+name 5: 'Version 1.197' -> 'Version 1.197;MN 0.2'
+name 6: 'UoqMunThenKhung-Regular' -> 'UoqMunThenKhungMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\UoqMunThenKhungMN\UoqMunThenKhungMN-Regular.ttf

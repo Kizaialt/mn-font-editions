@@ -20,9 +20,9 @@ mark: uni04AE base anchors cloned from uni0423 (1 subtables)
 mark: uni04AF base anchors cloned from v (0 subtables)
 name 0: 'Copyright (c) Vladislav V. Dorosh, Calmius Software, 1996-98, 2002\nDistributed as Indyction UCS as part of CSLTeX, licensed under the LaTeX Project Public License.\nReencoded for Unicode and edited by Aleksandr Andreev, Slavonic Computing Initiative, 2016.\nDistributed as Indiction Unicode under the SIL Open Font License.\n' -> 'Copyright (c) Vladislav V. Dorosh, Calmius Software, 1996-98, 2002\nDistributed as Indyction UCS as part of CSLTeX, licensed under the LaTeX Project Public License.\nReencoded for Unicode and edited by Aleksandr Andreev, Slavonic Computing Initiative, 2016.\nDistributed as Indiction Unicode under the SIL Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
 name 1: 'Indiction Unicode' -> 'Indiction MN'
-name 3: 'FontForge 2.0 : Indiction Unicode TT : 31-1-2017' -> 'FontForge 2.0 : Indiction Unicode TT : 31-1-2017;MN0.1'
+name 3: 'FontForge 2.0 : Indiction Unicode TT : 31-1-2017' -> 'FontForge 2.0 : Indiction Unicode TT : 31-1-2017;MN0.2'
 name 4: 'Indiction Unicode' -> 'Indiction MN'
-name 5: 'Version 001.003 ' -> 'Version 001.003;MN 0.1'
+name 5: 'Version 001.003 ' -> 'Version 001.003;MN 0.2'
 name 6: 'IndictionUnicode-Regular' -> 'IndictionMN-Regular'
 OS/2 ulUnicodeRange bits added: [33]
 saved build\IndictionMN\IndictionMN-Regular.ttf

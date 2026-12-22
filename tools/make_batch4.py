@@ -7,6 +7,7 @@ converted to TrueType (quadratic) first, because the pipeline edits glyf/gvar fo
 import copy, json, os, pathlib, shutil, sys, site
 sys.path.append(site.getusersitepackages())
 from fontTools.ttLib import TTFont
+from mnfont.positions import keep
 from fontTools.pens.cu2quPen import Cu2QuPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
@@ -53,6 +54,7 @@ FAMS = {
 def otf_to_ttf(src, dst):
     f = TTFont(str(src))
     if "glyf" in f:
+        keep(f)
         f.save(str(dst)); return
     gs = f.getGlyphSet()
     glyf = {}

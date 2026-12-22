@@ -6,7 +6,7 @@
   "out_dir": "build/AmaticSCMN",
   "family_name": "Amatic SC",
   "new_family_name": "Amatic SC MN",
-  "version_suffix": "MN 0.1",
+  "version_suffix": "MN 0.2",
   "copyright_append": "Mongolian additions ({added}) 2026, Font Shuugch project.",
   "license_note": "No Reserved Font Name; the edition is still named 'Amatic SC MN' so it never clashes with the original.",
   "statics": false,

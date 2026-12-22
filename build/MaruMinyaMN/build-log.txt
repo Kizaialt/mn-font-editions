@@ -1,0 +1,18 @@
+source: sources/marumiya/x12y12pxMaruMinya-prop.ttf (v1.500, 7536 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (100 units), 9 rows from y=1000
+uni04E9 (U+04E9): set on the font's pixel grid (100 units), 7 rows from y=800
+uni04AE (U+04AE): set on the font's pixel grid (100 units), 9 rows from y=1000
+uni04AE (U+04AE): side gaps 100: outline moved +0, advance 1100
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 9 rows from y=800
+uni04AF (U+04AF): side gaps 100: outline moved +0, advance 1100
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 9 rows from y=1000
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2026 The x12y12pxMaruMinya Project Authors (https://github.com/hicchicc/x12y12pxMaruMinya)' -> 'Copyright 2026 The x12y12pxMaruMinya Project Authors (https://github.com/hicchicc/x12y12pxMaruMinya). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'x12y12pxMaruMinya' -> 'MaruMinya MN'
+name 3: '1.500;00FF;x12y12pxMaruMinya-Regular' -> '1.500;MN0.2;00FF;MaruMinyaMN-Regular'
+name 4: 'x12y12pxMaruMinya' -> 'MaruMinya MN'
+name 5: 'Version 1.500' -> 'Version 1.500;MN 0.2'
+name 6: 'x12y12pxMaruMinya' -> 'MaruMinyaMN'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\MaruMinyaMN\MaruMinyaMN-Regular.ttf

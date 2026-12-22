@@ -1,0 +1,30 @@
+source: sources/fedorovsk/Fedorovsk-Regular.ttf (v3.021, 543 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' merged with a bar (union): thickness 38, centre y=246, x 6..482
+    uni04E8 @ default: {'bar_thickness': 37.8, 'bar_center': 245.5, 'bar_x': (6, 482)}
+uni04E9 (U+04E9): 'uni043E' merged with a bar (union): thickness 47, centre y=197, x 6..359
+    uni04E9 @ default: {'bar_thickness': 47.3, 'bar_center': 197.0, 'bar_x': (6, 359)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts on 'uni0475'
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/26 look-alike pairs kern alike (uni0059+uni0041 -171 vs uni0059+uni0410 0; uni0041+uni0059 -187 vs uni0410+uni0059 0; uni0059+uni004F -107 vs uni0059+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from uni0059: 32 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (3 subtables)
+mark: uni04AE base anchors cloned from uni0059 (0 subtables)
+mark: uni04AF base anchors cloned from uni0076 (0 subtables)
+name 0: 'Copyright 2025 The Pochaevsk Project Authors (https://github.com/slavonic/pochaevsk).' -> 'Copyright 2025 The Pochaevsk Project Authors (https://github.com/slavonic/pochaevsk). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Fedorovsk' -> 'Fedorovsk MN'
+name 3: '3.021;PfEd;Fedorovsk-Regular' -> '3.021;MN0.1;PfEd;FedorovskMN-Regular'
+name 4: 'Fedorovsk Regular' -> 'Fedorovsk MN Regular'
+name 5: 'Version 3.021; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 3.021;MN 0.1'
+name 6: 'Fedorovsk-Regular' -> 'FedorovskMN-Regular'
+saved build\FedorovskMN\FedorovskMN-Regular.ttf

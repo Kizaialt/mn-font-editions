@@ -10,6 +10,7 @@ sys.path.append(site.getusersitepackages())
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fontTools.ttLib import TTFont
 from make_batch4 import otf_to_ttf
+from mnfont.positions import keep
 import tighten
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -148,6 +149,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             nm = TTFont(dst)["name"]
             (sdir / "OFL.txt").write_text(nm.getDebugName(13).replace("\r\n", "\n").replace("\r", "\n") + "\n", encoding="utf-8", newline="\n")
         f = TTFont(dst)
+        keep(f)
         changed = False
         if opts.get("redo"):            # the font's own letters are misdrawn: keep them unencoded, draw new ones
             f["post"], cm = f["post"], f.getBestCmap()
@@ -155,6 +157,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             order = [names.get(n, n) for n in f.getGlyphOrder()]
             f = TTFont(dst)
             f.setGlyphOrder(order)
+            keep(f)
             f["post"].extraNames, f["post"].mapping = [], {}
             for t in f["cmap"].tables:
                 for c in opts["redo"]:
@@ -171,6 +174,8 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
                 f.setGlyphOrder(f.getGlyphOrder() + [g1])
             f["glyf"].glyphOrder = f.getGlyphOrder()
             changed = True
+        if opts.get("prep"):
+            changed = opts["prep"](f) or changed
         if opts.get("fill"):
             fill_letters(f, opts["fill"], TTFont(opts["fill_from"]) if opts.get("fill_from") else None)
             if opts.get("fill_credit"):
@@ -204,13 +209,14 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             f["OS/2"].fsSelection = (f["OS/2"].fsSelection & ~0b100001) | 0b1000000
             f["OS/2"].usWeightClass, f["head"].macStyle = 400, 0
             changed = True
-        kind = next((k for k in ("CC0", "MIT") if str(opts.get("license_note", "")).startswith(k)), None)
+        kind = next((k for k in ("CC0", "MIT", "Apache") if str(opts.get("license_note", "")).startswith(k)), None)
         if kind and not (f["name"].getDebugName(0) and kind in (f["name"].getDebugName(13) or "")):
             who = opts.get("copyright") or f["name"].getDebugName(0)
             for i in (0, 13):
                 f["name"].removeNames(nameID=i)
             f["name"].setName(who or f"{fam}, dedicated to the public domain by its author", 0, 3, 1, 0x409)
             f["name"].setName({"CC0": "CC0 1.0 Universal (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/",
+                               "Apache": "Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0",
                                "MIT": "MIT License: https://opensource.org/license/mit"}[kind], 13, 3, 1, 0x409)
             changed = True
         if "Open Font License" not in (f["name"].getDebugName(13) or "") and not opts.get("license_note"):      # licence was only in the text file next to the font
@@ -265,7 +271,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
                 g["anchor_base"] = g["build"]["base"]
             if g["build"]["base"] == "@V" and "kern_lookalike" in g:
                 g["kern_lookalike"]["latin_twin"] = "@V"
-        full = is_fullwidth(f)
+        full = is_fullwidth(f) or opts.get("full_width")
         if full:
             tighten.apply(spec, fid)    # proportional Cyrillic, see tools/tighten.py
         path = ROOT / "tools/families" / f"{fid}.json"

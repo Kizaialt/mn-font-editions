@@ -72,7 +72,7 @@ FAMS = {
                              "parts": [{"glyph": "@Х", "clip": [0, 455, 737, 900]}, {"glyph": "@Т", "clip": [205, -40, 450, 462]}]}
                          for u, b in (("uni04AE", "Х"), ("uni04AF", "х"))},
                       "uni20AE": {"method": "parts", "base": "@Т", "parts": ribbon(170, 486, 262, 322, 70) + ribbon(170, 486, 142, 202, 70)}},
-                     regular=True, fill={c: {"mirror": [["Р", [-50, 330, 800, 900]], ["К", [-50, -50, 800, 335]]], "right": 720, "advance": 720} for c in "Яя"},
+                     regular=True, fill={c: {"mirror": [["Р", [-50, 330, 800, 900]], ["К", [-50, -50, 800, 335]]], "right": 720, "advance": 720} for c in "Яя"}, version="MN 0.2",
                      note="The original has no Я я, only a crossed circle in their place: they were put together from its own Р and К, mirrored.",
                      glyph_opts={u: {"anchor_base": "@У", "kern_lookalike": {"latin_twin": "@Х"}} for u in ("uni04AE",)}),
     "triodion": fam("Triodion", "Triodion MN", None, goo("Triodion"),

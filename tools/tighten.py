@@ -11,6 +11,7 @@ import copy, json, os, pathlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.ttLib import TTFont
+from mnfont.positions import keep
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BATCH4 = "trainone reggaeone dotgothic16 stick hachimarupop yujiboku kaiseidecol yomogi".split()
@@ -18,7 +19,7 @@ YUJI = {"cap": dict(s=64, r=60, d=30, t=40), "low": dict(s=78, r=68, d=40, t=45)
 # fonts whose Latin cannot serve as the model: (cap, low) gaps for straight / round / slanted / open sides
 GAPS = {"yujiboku": YUJI, "yujimai": YUJI, "yujisyuku": YUJI,
         "yomogi": {"cap": dict(s=78, r=58, d=28, t=32), "low": dict(s=76, r=52, d=28, t=32)}}      # half-width Latin
-PIXEL = {"dotgothic16": 62.5}       # pixel fonts: one pixel each side
+PIXEL = {"dotgothic16": 62.5, "marumiya": 100, "cubic11": 100}       # pixel fonts: one pixel each side
 # sides of each letter: s straight, r round, d slanted, t open (T), f foot below the line, e open like C E
 SIDES = dict(zip("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",
                  "dd sr sr st ff se se dd rr ss ss sd ds ss ss rr ss sr re tt dd rr dd sf ss ss sf tr ss sr rr sr rs".split()))
@@ -50,6 +51,7 @@ def model(font, fid):
 
 def tighten(src, dst, fid):
     f = TTFont(src, recalcTimestamp=False)
+    keep(f)
     cm, gs, h, gl = f.getBestCmap(), f.getGlyphSet(), f["hmtx"], f["glyf"]
     gaps = model(f, fid)
     cyr = {g: chr(c) for c, g in cm.items() if 0x400 <= c <= 0x52F}

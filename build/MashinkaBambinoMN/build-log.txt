@@ -1,0 +1,20 @@
+source: sources/mashinkabambino/MashinkaBambinoPrint.ttf (v1.200, 438 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+GSUB context: uni04E8 added beside uni041E in lookups ['0:Back']
+GSUB context: uni04E9 added beside uni043E in lookups ['0:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['0:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['0:Back']
+name 0: 'Copyright (c) 2026 Ivan Vukolov (https://ivuk.su/mashinka/) for the Mashinka contributions.\n\nCopyright (c) 2012-2018 Sergey Beatoff a.k.a. Sam_T, S&M(T&D)Soft (sergeybeatoff@gmail.com),\nwith Reserved Font Name Truetypewriter PolyglOTT.' -> 'Copyright (c) 2026 Ivan Vukolov (https://ivuk.su/mashinka/) for the Mashinka contributions.\n\nCopyright (c) 2012-2018 Sergey Beatoff a.k.a. Sam_T, S&M(T&D)Soft (sergeybeatoff@gmail.com),\nwith Reserved Font Name Truetypewriter PolyglOTT. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Mashinka Bambino Print' -> 'Mashinka Bambino MN'
+name 3: '1.200;IVUK;MashinkaBambinoPrint' -> '1.200;MN0.1;IVUK;MashinkaBambinoMN'
+name 4: 'Mashinka Bambino Print' -> 'Mashinka Bambino MN'
+name 5: 'Version 1.200' -> 'Version 1.200;MN 0.1'
+name 6: 'MashinkaBambinoPrint-Regular' -> 'MashinkaBambinoMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\MashinkaBambinoMN\MashinkaBambinoMN-Regular.ttf

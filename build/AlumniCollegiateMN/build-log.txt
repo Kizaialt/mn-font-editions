@@ -1,0 +1,30 @@
+source: sources/alumnicollegiate/AlumniSansCollegiateOne-Regular.ttf (v1.100, 1026 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 1 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,-97)
+uni20AE (U+20AE): put together from 2 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/11 look-alike pairs kern alike (Y+A -40 vs Y+uni0410 0; A+Y -30 vs uni0410+Y 0; Y+O -18 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 14 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['2:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['2:Back']
+name 0: 'Copyright 2014 The Alumni Sans Collegiate Project Authors (https://github.com/googlefonts/alumni-sans-collegiate)' -> 'Copyright 2014 The Alumni Sans Collegiate Project Authors (https://github.com/googlefonts/alumni-sans-collegiate). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Alumni Sans Collegiate One' -> 'Alumni Collegiate MN'
+name 3: '1.100;GOOG;AlumniSansCollegiateOne-Regular' -> '1.100;MN0.1;GOOG;AlumniCollegiateMN-Regular'
+name 4: 'Alumni Sans Collegiate One Regular' -> 'Alumni Collegiate MN Regular'
+name 5: 'Version 1.100' -> 'Version 1.100;MN 0.1'
+name 6: 'AlumniSansCollegiateOne-Regular' -> 'AlumniCollegiateMN-Regular'
+saved build\AlumniCollegiateMN\AlumniCollegiateMN-Regular.ttf

@@ -1,0 +1,21 @@
+source: sources/sawarabigothic/SawarabiGothic-Regular.ttf (v10565.000, 6945 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 83.0, centre y=362.5, x 89..665 (default)
+    uni04E8 @ default: {'bar_thickness': 83.0, 'bar_center': 362.5, 'bar_x': (89, 665)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 82.0, centre y=261.0, x 67..469 (default)
+    uni04E9 @ default: {'bar_thickness': 82.0, 'bar_center': 261.0, 'bar_x': (67, 469)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 94, x=252, down to y=-200
+    uni04AF @ default: {'stem_width': 94.0, 'stem_x': 252.0, 'descender': -200}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 60.8 (= 0.78 x crossbar 78), angle 20 deg, x 135..491 (62% of the crossbar), centre lines cross the stem axis at y=191.9 and y=413.0; white gaps baseline/between/crossbar = (97.7, 156.3, 136.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (265, 361), 'T_crossbar': (647, 725), 'stroke_thickness': 60.8, 'thickness_ratio': 0.78, 'stroke_vertical': 64.7, 'rise': 129.8, 'angle': 20, 'stroke_x': (135, 491), 'protrusion': 130.2, 'lower_centre_y': 191.9, 'upper_centre_y': 413.0, 'gaps': (97.7, 156.3, 136.8)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], afii10031 [0], afii10032 [0, 1], afii10079 [0], afii10080 [0, 1], afii10082 [0, 1], v [0]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2016 The Sawarabi Gothic Project Authors.' -> 'Copyright 2016 The Sawarabi Gothic Project Authors. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Sawarabi Gothic' -> 'Sawarabi Gothic MN'
+name 3: '1.00g;GoogleFonts;SawarabiGothic-Regular' -> '1.00g;MN0.1;GoogleFonts;SawarabiGothicMN-Regular'
+name 4: 'Sawarabi Gothic' -> 'Sawarabi Gothic MN'
+name 5: 'Version 20141215 ' -> 'Version 10565.000;MN 0.1'
+name 6: 'SawarabiGothic-Regular' -> 'SawarabiGothicMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\SawarabiGothicMN\SawarabiGothicMN-Regular.ttf

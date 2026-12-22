@@ -1,0 +1,15 @@
+source: sources/catseye/CatseyeClearCode.ttf (v1.000, 218 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (125 units), 7 rows from y=875
+uni04E9 (U+04E9): set on the font's pixel grid (125 units), 5 rows from y=625
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,-250)
+uni20AE (U+20AE): set on the font's pixel grid (125 units), 7 rows from y=875
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2019 Servail' -> 'Copyright (c) 2019 Servail. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'CatseyeClearCode' -> 'Catseye MN'
+name 3: 'Servail:CatseyeClearCode' -> 'Servail:CatseyeClearCode;MN0.1'
+name 4: 'CatseyeClearCode' -> 'Catseye MN'
+name 5: 'Version 001.000 ' -> 'Version 001.000;MN 0.1'
+name 6: 'CatseyeClearCode-Regular' -> 'CatseyeMN-Regular'
+saved build\CatseyeMN\CatseyeMN-Regular.ttf

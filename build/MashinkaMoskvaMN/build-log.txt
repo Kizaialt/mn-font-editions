@@ -1,0 +1,20 @@
+source: sources/mashinkamoskva/MashinkaMoskva8MPrint.ttf (v1.200, 802 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'uni0059' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0054'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+GSUB context: uni04E8 added beside uni041E in lookups ['0:Back']
+GSUB context: uni04E9 added beside uni043E in lookups ['0:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['0:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['0:Back']
+name 0: 'Copyright (c) 2026 Ivan Vukolov (https://ivuk.su/mashinka/) for the Mashinka contributions.\n\nCopyright (C) Authors of original metafont fonts:\nDonald Ervin Knuth (cm, concrete fonts)\n1995, 1996, 1997 J"org Knappen, 1990, 1992 Norbert Schwarz (ec fonts)\n1992-2006 A.Khodulev, O.Lapko, A.Berdnikov, V.Volovich (lh fonts)\n1997-2005 Claudio Beccari (cb greek fonts)\n2002 FUKUI Rei (tipa fonts)\n2003-2005 Han The Thanh (Vietnamese fonts)\n1996-2005 Walter Schmidt (cmbright fonts)\n\nCopyright (C) 2003-2009, Andrey V. Panov (panov@canopus.iacp.dvo.ru),\nwith Reserved Font Family Name "Computer Modern Unicode fonts".' -> 'Copyright (c) 2026 Ivan Vukolov (https://ivuk.su/mashinka/) for the Mashinka contributions.\n\nCopyright (C) Authors of original metafont fonts:\nDonald Ervin Knuth (cm, concrete fonts)\n1995, 1996, 1997 J"org Knappen, 1990, 1992 Norbert Schwarz (ec fonts)\n1992-2006 A.Khodulev, O.Lapko, A.Berdnikov, V.Volovich (lh fonts)\n1997-2005 Claudio Beccari (cb greek fonts)\n2002 FUKUI Rei (tipa fonts)\n2003-2005 Han The Thanh (Vietnamese fonts)\n1996-2005 Walter Schmidt (cmbright fonts)\n\nCopyright (C) 2003-2009, Andrey V. Panov (panov@canopus.iacp.dvo.ru),\nwith Reserved Font Family Name "Computer Modern Unicode fonts". Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Mashinka Moskva 8M Print' -> 'Mashinka Moskva MN'
+name 3: '1.200;IVUK;MashinkaMoskva8MPrint' -> '1.200;MN0.1;IVUK;MashinkaMoskvaMN'
+name 4: 'Mashinka Moskva 8M Print' -> 'Mashinka Moskva MN'
+name 5: 'Version 1.200' -> 'Version 1.200;MN 0.1'
+name 6: 'MashinkaMoskva8MPrint-Regular' -> 'MashinkaMoskvaMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\MashinkaMoskvaMN\MashinkaMoskvaMN-Regular.ttf

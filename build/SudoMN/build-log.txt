@@ -1,0 +1,56 @@
+source: sources/sudo/SudoVariable.ttf (v3.006, 1757 glyphs, variable)
+masters (normalized): default, wght=+1, wght=-1, ital=+1, wght=+1,ital=+1, wght=-1,ital=+1, YTDE=+1, YTDE=+1,ital=+1, wght=+1,YTDE=+1, wght=-1,YTDE=+1, wght=+1,YTDE=+1,ital=+1, wght=-1,YTDE=+1,ital=+1
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 64.0, centre y=320.0, x 75..373 (default)
+    uni04E8 @ default: {'bar_thickness': 64.0, 'bar_center': 320.0, 'bar_x': (75, 373)}
+    uni04E8 @ {'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 320.0, 'bar_x': (85, 363)}
+    uni04E8 @ {'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 320.0, 'bar_x': (69, 379)}
+    uni04E8 @ {'ital': 1.0}: {'bar_thickness': 64.0, 'bar_center': 320.0, 'bar_x': (94, 392)}
+    uni04E8 @ {'ital': 1.0, 'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 320.0, 'bar_x': (105, 382)}
+    uni04E8 @ {'ital': 1.0, 'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 320.0, 'bar_x': (88, 398)}
+    uni04E8 @ {'YTDE': 1.0}: {'bar_thickness': 64.0, 'bar_center': 320.0, 'bar_x': (75, 373)}
+    uni04E8 @ {'YTDE': 1.0, 'ital': 1.0}: {'bar_thickness': 64.0, 'bar_center': 320.0, 'bar_x': (94, 392)}
+    uni04E8 @ {'YTDE': 1.0, 'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 320.0, 'bar_x': (85, 363)}
+    uni04E8 @ {'YTDE': 1.0, 'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 320.0, 'bar_x': (69, 379)}
+    uni04E8 @ {'YTDE': 1.0, 'ital': 1.0, 'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 320.0, 'bar_x': (105, 382)}
+    uni04E8 @ {'YTDE': 1.0, 'ital': 1.0, 'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 320.0, 'bar_x': (88, 398)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 64.0, centre y=224.0, x 85..363 (default)
+    uni04E9 @ default: {'bar_thickness': 64.0, 'bar_center': 224.0, 'bar_x': (85, 363)}
+    uni04E9 @ {'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 224.0, 'bar_x': (94, 354)}
+    uni04E9 @ {'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 224.0, 'bar_x': (79, 369)}
+    uni04E9 @ {'ital': 1.0}: {'bar_thickness': 64.0, 'bar_center': 224.0, 'bar_x': (84, 363)}
+    uni04E9 @ {'ital': 1.0, 'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 224.0, 'bar_x': (94, 354)}
+    uni04E9 @ {'ital': 1.0, 'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 224.0, 'bar_x': (79, 369)}
+    uni04E9 @ {'YTDE': 1.0}: {'bar_thickness': 64.0, 'bar_center': 224.0, 'bar_x': (85, 363)}
+    uni04E9 @ {'YTDE': 1.0, 'ital': 1.0}: {'bar_thickness': 64.0, 'bar_center': 224.0, 'bar_x': (84, 363)}
+    uni04E9 @ {'YTDE': 1.0, 'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 224.0, 'bar_x': (94, 354)}
+    uni04E9 @ {'YTDE': 1.0, 'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 224.0, 'bar_x': (79, 369)}
+    uni04E9 @ {'YTDE': 1.0, 'ital': 1.0, 'wght': 1.0}: {'bar_thickness': 80.0, 'bar_center': 224.0, 'bar_x': (94, 354)}
+    uni04E9 @ {'YTDE': 1.0, 'ital': 1.0, 'wght': -1.0}: {'bar_thickness': 44.0, 'bar_center': 224.0, 'bar_x': (79, 369)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'gamma' (offset 0,0)
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (2 subtables)
+mark: uni04E9 base anchors cloned from uni043E (3 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['12:Back', '6:Back']
+GSUB context: uni04E9 added beside uni043E in lookups ['12:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['12:Back', '6:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['12:Back']
+name 0: 'Copyright 2009, 2025 The Sudo Project Authors (https://github.com/jenskutilek/sudo-font)' -> 'Copyright 2009, 2025 The Sudo Project Authors (https://github.com/jenskutilek/sudo-font). Mongolian additions (Ө ө Ү ү) 2026, Font Shuugch project.'
+name 1: 'Sudo Var' -> 'Sudo MN'
+name 3: '3.006;JENS;SudoVar-Regular' -> '3.006;MN0.1;JENS;SudoMN-Regular'
+name 4: 'Sudo Var' -> 'Sudo MN'
+name 5: 'Version 3.006;Glyphs 3.5 (3526)' -> 'Version 3.006;MN 0.1'
+name 6: 'SudoVar-Regular' -> 'SudoMN-Regular'
+name 16: 'Sudo Var' -> 'Sudo MN'
+name 25: 'SudoVar' -> 'SudoMN'
+saved build\SudoMN\SudoMN-Regular.ttf

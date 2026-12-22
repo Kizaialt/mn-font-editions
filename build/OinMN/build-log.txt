@@ -1,0 +1,31 @@
+source: sources/mononoki/mononoki-Regular.ttf (v1.006, 932 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 77.0, centre y=350.0, x 128..448 (default)
+    uni04E8 @ default: {'bar_thickness': 77.0, 'bar_center': 350.0, 'bar_x': (128, 448)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 77.0, centre y=250.0, x 128..447 (default)
+    uni04E9 @ default: {'bar_thickness': 77.0, 'bar_center': 250.0, 'bar_x': (128, 447)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 85, x=288, down to y=-250
+    uni04AF @ default: {'stem_width': 85.0, 'stem_x': 287.5, 'descender': -250}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 59.3 (= 0.78 x crossbar 76), angle 20 deg, x 123..452 (62% of the crossbar), centre lines cross the stem axis at y=186.0 and y=400.2; white gaps baseline/between/crossbar = (94.4, 151.1, 132.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (245, 330), 'T_crossbar': (624, 700), 'stroke_thickness': 59.3, 'thickness_ratio': 0.78, 'stroke_vertical': 63.1, 'rise': 120.1, 'angle': 20, 'stroke_x': (123, 452), 'protrusion': 122.4, 'lower_centre_y': 186.0, 'upper_centre_y': 400.2, 'gaps': (94.4, 151.1, 132.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Copyright (c) 2022, Matthias Tellen matthias.tellen@googlemail.com, with Reserved Font Name mononoki.' -> 'Copyright (c) 2022, Matthias Tellen matthias.tellen@googlemail.com, with Reserved Font Name mononoki. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'mononoki' -> 'Oin MN'
+name 3: '1.006;UKWN;mononoki-Regular' -> '1.006;MN0.1;UKWN;OinMN-Regular'
+name 4: 'mononoki' -> 'Oin MN'
+name 5: 'Version 1.006' -> 'Version 1.006;MN 0.1'
+name 6: 'mononoki-Regular' -> 'OinMN-Regular'
+saved build\OinMN\OinMN-Regular.ttf

@@ -1,3 +1,4 @@
+kept in place: 5 letters whose header did not match their outline (t, uni0163, tcaron, tbar, uni0427)
 source: sources/marckscript/MarckScript-Regular.ttf (v1.002, 445 glyphs, static)
 masters (normalized): default
 uni04E8 (U+04E8): 'uni041E' merged with a bar (union): thickness 162, centre y=325, x 127..456
@@ -27,9 +28,9 @@ mark: uni04AE base anchors cloned from V (0 subtables)
 mark: uni04AF base anchors cloned from v (0 subtables)
 name 0: 'Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, Marck Fogel, with Reserved Font Names "Marck Script".' -> 'Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, Marck Fogel, with Reserved Font Names "Marck Script". Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
 name 1: 'Marck Script' -> 'Bichig Script MN'
-name 3: 'DenisMasharov: Marck Script Regular: 2011' -> 'DenisMasharov: Marck Script Regular: 2011;MN0.1'
+name 3: 'DenisMasharov: Marck Script Regular: 2011' -> 'DenisMasharov: Marck Script Regular: 2011;MN0.2'
 name 4: 'Marck Script' -> 'Bichig Script MN'
-name 5: 'Version 1.002' -> 'Version 1.002;MN 0.1'
+name 5: 'Version 1.002' -> 'Version 1.002;MN 0.2'
 name 6: 'MarckScript-Regular' -> 'BichigScriptMN-Regular'
 name 7: 'Marck Script is a trademark of Denis Masharov & Marck Fogel' -> 'Bichig Script MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
 name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'

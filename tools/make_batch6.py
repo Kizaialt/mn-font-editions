@@ -87,7 +87,7 @@ FAMS = {
     "tt2020b": fam("TT2020 Style B", "Bichmel MN", "TT2020", (FL + "tt2020-style-b", LIB / "tt2020-style-b/TT2020StyleB-Regular.ttf", LIB / "tt2020-style-b/LICENSE.txt"),
                    {"uni04E8": bars("@О", (60, 230, 508, 320)), "uni04E9": bars("@о", (75, 165, 495, 243)), "uni04AF": fit("@у", "@Y", (24, -190, 552, 449)),
                     "uni20AE": bars("@T", (92, 105, 472, 175), (92, 255, 472, 325), rotate=20)}, regular=True, redo="Өө", note="The original's own Ө ө (ө is drawn as a tall theta) are kept unencoded as uni04E8.orig, uni04E9.orig; new ones take their place. No other glyph was altered."),
-    "gostrus": fam("GOSTRUS Type A", "Zurag MN", "GOSTRUS", (FL + "gostrus-type-a", LIB / "gostrus-type-a/GTRS_RtpA.ttf", LIB / "gostrus-type-a/GTRS_License.txt"), {**U_FROM_V}, regular=True),
+    "gostrus": fam("GOSTRUS Type A", "Zurag MN", "GOSTRUS", (FL + "gostrus-type-a", LIB / "gostrus-type-a/GTRS_RtpA.ttf", LIB / "gostrus-type-a/GTRS_License.txt"), {**U_FROM_V}, regular=True, version="MN 0.2"),
     "fivebyseven": fam("5by7", "Tsegen MN", "5by7", (FL + "5by7", LIB / "5by7/5by7.ttf", LIB / "5by7/Open Font License.txt"),
                        {"uni04E8": dots("@О", 700, [".###.", "#...#", "#...#", "#####", "#...#", "#...#", ".###."]),
                         "uni04E9": dots("@о", 500, [".###.", "#...#", "#####", "#...#", ".###."]),

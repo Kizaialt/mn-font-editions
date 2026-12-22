@@ -1,0 +1,35 @@
+source: sources/liter/Liter-Regular.ttf (v1.004, 482 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 82.0, centre y=350.0, x 88..642 (default)
+    uni04E8 @ default: {'bar_thickness': 82.0, 'bar_center': 350.0, 'bar_x': (88, 642)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 78.0, centre y=260.0, x 82..474 (default)
+    uni04E9 @ default: {'bar_thickness': 78.0, 'bar_center': 260.0, 'bar_x': (82, 474)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 84, x=253, down to y=-186
+    uni04AF @ default: {'stem_width': 84.0, 'stem_x': 253.0, 'descender': -186}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 64.0 (= 0.78 x crossbar 82), angle 20 deg, x 129..473 (62% of the crossbar), centre lines cross the stem axis at y=185.8 and y=396.6; white gaps baseline/between/crossbar = (89.2, 142.7, 124.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (257, 345), 'T_crossbar': (618, 700), 'stroke_thickness': 64.0, 'thickness_ratio': 0.78, 'stroke_vertical': 68.1, 'rise': 125.0, 'angle': 20, 'stroke_x': (129, 473), 'protrusion': 127.7, 'lower_centre_y': 185.8, 'upper_centre_y': 396.6, 'gaps': (89.2, 142.7, 124.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (14/26 look-alike pairs kern alike (Y+O -35 vs Y+uni041E -40; O+Y -20 vs uni041E+Y -30; Y+e -100 vs Y+uni0435 -80)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (14 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (6 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (4 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 30 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE+four capped: T+four -> per-master values [-40]
+kern: uni20AE+four.ss01 capped: T+four.ss01 -> per-master values [-40]
+kern: uni20AE digit/punctuation pairs from T: 53 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (2 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2023 The Liter Project Authors (https://github.com/skugiz/liter)' -> 'Copyright 2023 The Liter Project Authors (https://github.com/skugiz/liter). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Liter' -> 'Liter MN'
+name 3: '1.004;SK;Liter-Regular' -> '1.004;MN0.1;SK;LiterMN-Regular'
+name 4: 'Liter Regular' -> 'Liter MN Regular'
+name 5: 'Version 1.004; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 1.004;MN 0.1'
+name 6: 'Liter-Regular' -> 'LiterMN-Regular'
+saved build\LiterMN\LiterMN-Regular.ttf

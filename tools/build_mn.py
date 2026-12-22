@@ -156,6 +156,10 @@ def build_font(cfg, log):
     out_dir = _p(cfg["out_dir"])
     os.makedirs(out_dir, exist_ok=True)
     font = TTFont(src, recalcTimestamp=False)   # reproducible: fixed head.modified below
+    from mnfont.positions import keep
+    kept = keep(font)
+    if kept:
+        log.append(f"kept in place: {len(kept)} letters whose header did not match their outline ({', '.join(list(kept)[:8])})")
     order0 = set(font.getGlyphOrder())
     cmap = font.getBestCmap()
     orig_version = f"{font['head'].fontRevision:.3f}"
@@ -412,6 +416,8 @@ def build_font(cfg, log):
 def _cc0(cfg):
     """FONTLOG wording for originals in the public domain."""
     kind = cfg.get("license_kind")
+    if kind == "Apache":
+        return "SIL Open Font License 1.1 (see OFL.txt)", "Apache License 2.0 (see LICENSE-Apache.txt)"
     if kind == "MIT":
         return "SIL Open Font License 1.1 (see OFL.txt)", "MIT License (see LICENSE-MIT.txt)"
     return ("License 1.1 (see OFL.txt)", "License 1.1 (see OFL.txt)") if kind != "CC0" else \
