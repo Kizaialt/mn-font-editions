@@ -1,0 +1,140 @@
+{
+  "_comment": "Batch 4 (2026-12-22): avant-garde fonts. Template = jura.json glyph specs; adjust per family after review.",
+  "family_id": "ava",
+  "license": "sources/ava/LICENSE-CC0.txt",
+  "upstream": "https://github.com/ggbotnet/fonts-cc0",
+  "out_dir": "build/AVAMN",
+  "family_name": "AVA",
+  "new_family_name": "AVA MN",
+  "version_suffix": "MN 0.1",
+  "copyright_append": "Mongolian additions ({added}) 2026, Font Shuugch project.",
+  "license_note": "CC0 1.0 (public domain dedication): no conditions. Named 'AVA MN'.",
+  "statics": false,
+  "fonts": [
+    {
+      "source": "sources/ava/AVA__OpenType (.otf)__AVA.ttf",
+      "out_file": "AVAMN-Regular.ttf"
+    }
+  ],
+  "glyphs": {
+    "uni04E8": {
+      "unicode": "04E8",
+      "build": {
+        "method": "barred_o",
+        "base": "@О",
+        "bar_ref": "@Н",
+        "prefer_component": [
+          "@Ɵ",
+          "@Θ"
+        ]
+      },
+      "otl_base": "@О"
+    },
+    "uni04E9": {
+      "unicode": "04E9",
+      "build": {
+        "method": "barred_o",
+        "base": "@о",
+        "bar_ref": "@н",
+        "prefer_component": [
+          "@ɵ"
+        ]
+      },
+      "otl_base": "@о"
+    },
+    "uni04AE": {
+      "unicode": "04AE",
+      "build": {
+        "method": "y_from_v_stem",
+        "base": "@V",
+        "stem_ref": "@I"
+      },
+      "otl_base": "@У",
+      "anchor_base": "@V",
+      "kern_lookalike": {
+        "latin_twin": "@V",
+        "mode": "auto",
+        "map": {
+          "А": "A",
+          "О": "O",
+          "Ө": "O",
+          "С": "C",
+          "а": "a",
+          "е": "e",
+          "о": "o",
+          "ө": "o",
+          "с": "c",
+          "р": "p",
+          "х": "x",
+          "ү": "v",
+          "н": "n",
+          "г": "r",
+          "й": "u",
+          "и": "u",
+          "«": "«",
+          "»": "»",
+          "-": "-",
+          ".": ".",
+          ",": ","
+        }
+      }
+    },
+    "uni04AF": {
+      "unicode": "04AF",
+      "build": {
+        "method": "y_from_v_stem",
+        "base": "@v",
+        "stem_ref": "@i"
+      },
+      "otl_base": "@у",
+      "anchor_base": "@v"
+    },
+    "uni20AE": {
+      "unicode": "20AE",
+      "build": {
+        "method": "tugrik",
+        "base": "@T",
+        "angle_deg": 20,
+        "angle_min_deg": 15,
+        "span": 0.62,
+        "thickness_ratio": 0.78,
+        "thickness_min_ratio": 0.58,
+        "whitespace_ratio": 0.8,
+        "whitespace_split": [
+          0.25,
+          0.4,
+          0.35
+        ],
+        "min_protrusion": 0.55,
+        "heavy_gap_factor": 1.2,
+        "bottom_gap_ratio": 0.45,
+        "heavy_gap_refs": [
+          {
+            "glyph": "@₸",
+            "x": 0.2
+          },
+          {
+            "glyph": "@€",
+            "x": 0.1
+          },
+          {
+            "glyph": "@¥",
+            "x": 0.3
+          },
+          {
+            "glyph": "@e",
+            "x": 0.5
+          }
+        ]
+      },
+      "kern_like": {
+        "glyph": "@T",
+        "caps": {
+          "@4": {
+            "ratio": 0.5
+          }
+        }
+      }
+    }
+  }
+}

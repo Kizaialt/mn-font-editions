@@ -1,0 +1,92 @@
+{
+  "_comment": "Batch 4 (2026-12-22): avant-garde fonts. Template = jura.json glyph specs; adjust per family after review.",
+  "family_id": "amaticsc",
+  "license": "sources/amaticsc/OFL.txt",
+  "upstream": "https://fonts.google.com/specimen/Amatic+SC",
+  "out_dir": "build/AmaticSCMN",
+  "family_name": "Amatic SC",
+  "new_family_name": "Amatic SC MN",
+  "version_suffix": "MN 0.1",
+  "copyright_append": "Mongolian additions ({added}) 2026, Font Shuugch project.",
+  "license_note": "No Reserved Font Name; the edition is still named 'Amatic SC MN' so it never clashes with the original.",
+  "statics": false,
+  "fonts": [
+    {
+      "source": "sources/amaticsc/AmaticSC-Regular.ttf",
+      "out_file": "AmaticSCMN-Regular.ttf"
+    }
+  ],
+  "glyphs": {
+    "uni04E8": {
+      "unicode": "04E8",
+      "build": {
+        "method": "barred_o",
+        "base": "@О",
+        "bar_ref": "@Н",
+        "prefer_component": [
+          "@Ɵ",
+          "@Θ"
+        ]
+      },
+      "otl_base": "@О"
+    },
+    "uni04E9": {
+      "unicode": "04E9",
+      "build": {
+        "method": "barred_o",
+        "base": "@о",
+        "bar_ref": "@н",
+        "prefer_component": [
+          "@ɵ"
+        ]
+      },
+      "otl_base": "@о"
+    },
+    "uni04AE": {
+      "unicode": "04AE",
+      "build": {
+        "method": "component",
+        "base": "@Y"
+      },
+      "otl_base": "@У",
+      "anchor_base": "@Y",
+      "kern_lookalike": {
+        "latin_twin": "@Y",
+        "mode": "auto",
+        "map": {
+          "А": "A",
+          "О": "O",
+          "Ө": "O",
+          "С": "C",
+          "а": "a",
+          "е": "e",
+          "о": "o",
+          "ө": "o",
+          "с": "c",
+          "р": "p",
+          "х": "x",
+          "ү": "v",
+          "н": "n",
+          "г": "r",
+          "й": "u",
+          "и": "u",
+          "«": "«",
+          "»": "»",
+          "-": "-",
+          ".": ".",
+          ",": ","
+        }
+      }
+    },
+    "uni04AF": {
+      "unicode": "04AF",
+      "build": {
+        "method": "y_from_v_stem",
+        "base": "@v",
+        "stem_ref": "@i"
+      },
+      "otl_base": "@у",
+      "anchor_base": "@v"
+    }
+  }
+}

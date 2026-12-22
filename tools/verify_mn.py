@@ -52,6 +52,15 @@ NOCCMP = {"ccmp": False}   # SC families map Latin lowercase to .sc in ccmp; com
 results = []
 
 
+
+def outline_overlaps(shape):
+    """Area that self-overlaps: |area(simplified)| vs sum of |contour areas| with signs."""
+    import pathops
+    from mnfont.construct import _shape_to_path
+    path = _shape_to_path(shape)
+    simple = pathops.simplify(path, fix_winding=False)
+    return abs(abs(path.area) - abs(simple.area))
+
 def check(ok, label, detail=""):
     results.append((bool(ok), label, detail))
     print(("PASS " if ok else "FAIL ") + label + (f"  [{detail}]" if detail else ""))
@@ -214,7 +223,9 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
         if gdef is not None:
             check(gdef.get(n) == 1, f"{n} GDEF class 1 (base)")
         else:
-            check("GDEF" not in out, f"{n}: source has no GDEF, none added")
+            cd = out["GDEF"].table.GlyphClassDef if "GDEF" in out else None
+            check(("GDEF" in out) == ("GDEF" in src) and not (cd and n in cd.classDefs),
+                  f"{n}: source has no GDEF glyph classes, none added")
         mb = gi["metrics_base"]
         bad = [w for w, s in ugs.items() if abs(s[n].width - s[mb].width) > 0.01]
         check(not bad, f"{n} advance == {mb} at every weight step", str(bad))
@@ -240,7 +251,11 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
                 s0 = e + 1
             bad = orientation_problems(shape)
             check(not bad, f"{n}: contour directions OK (outer clockwise, ink on the right)", str(bad))
-            check(bool(flags[0] & 0x40), f"{n}: OVERLAP_SIMPLE flag set")
+            if flags[0] & 0x40:
+                check(True, f"{n}: OVERLAP_SIMPLE flag set")
+            else:   # merged (union) outlines carry no flag; then they must really have no overlaps
+                ov = outline_overlaps(shape)
+                check(ov < 1.0, f"{n}: no OVERLAP_SIMPLE flag, and the outline has no overlaps", f"overlap area {ov:.1f}")
 
     # 4. kerning ------------------------------------------------------------
     hb = HBFont(var_path)

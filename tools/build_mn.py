@@ -207,6 +207,14 @@ def build_font(cfg, log):
         log.append("normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the "
                    "new glyphs are in TrueType direction: " + (", ".join(f"{n} {v}" for n, v in rev.items()) or "none"))
 
+    # 1b. optional extra cmap entries for letters the source draws but does not map
+    #     (e.g. Pixelify Sans: Cyrillic О/П missing, the same shapes exist as Latin O / Greek Π)
+    for cp_hex, ref in cfg.get("extra_cmap", {}).items():
+        cp = int(cp_hex, 16)
+        if cp not in font.getBestCmap():
+            g = resolve_ref(font, ref)
+            map_unicode(font, g, cp)
+            log.append(f"cmap: U+{cp:04X} -> existing glyph {g} ({ref})")
     # 2. insert glyphs (+ FeatureVariations alternates of component bases)
     pairs, extra_alts, alt_parent = [], [], {}
     for gname, g in todo.items():
@@ -242,12 +250,15 @@ def build_font(cfg, log):
     cmap_now = font.getBestCmap()
     kern_pairs, anchor_pairs, lookalike = [], [], {}
     info_kern = {}
+    has_gpos = "GPOS" in font   # some static display fonts ship no GPOS: no kerning or mark anchors to copy
+    if not has_gpos:
+        log.append("no GPOS table in the source: GPOS kerning and mark anchors are not copied")
     for name, base in pairs:
         spec = todo[parent[name]]
         kb = base
         la = spec.get("kern_lookalike")
         mode_used = "clone"
-        if la and name == parent[name]:
+        if la and name == parent[name] and has_gpos:
             mode = la.get("mode", "auto")
             shared, detail = otl.kerning_shared(font, la["latin_twin"], la["map"], cmap_now,
                                                 exclude=set(parent))
@@ -264,14 +275,15 @@ def build_font(cfg, log):
     for gname, g in todo.items():
         if not g.get("otl_base") and g.get("anchor_base"):
             anchor_pairs.append((gname, g["anchor_base"]))
-    otl.clone_kerning(font, kern_pairs, log)
-    for name, la in lookalike.items():
-        otl.lookalike_kerning(font, name, la, log)
     info_kern_like = {}
-    for gname, g in todo.items():
-        if g.get("kern_like"):
-            capped = otl.selective_kerning(font, gname, g["kern_like"], masters, log)
-            info_kern_like[gname] = dict(glyph=g["kern_like"]["glyph"], capped=capped)
+    if has_gpos:
+        otl.clone_kerning(font, kern_pairs, log)
+        for name, la in lookalike.items():
+            otl.lookalike_kerning(font, name, la, log)
+        for gname, g in todo.items():
+            if g.get("kern_like"):
+                capped = otl.selective_kerning(font, gname, g["kern_like"], masters, log)
+                info_kern_like[gname] = dict(glyph=g["kern_like"]["glyph"], capped=capped)
     legacy_kern = otl.legacy_kern_active(font)
     if legacy_kern:     # kerning lives in the 'kern' table: give the new glyphs the same there
         log.append("kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)")
@@ -280,8 +292,10 @@ def build_font(cfg, log):
             otl.legacy_lookalike_kerning(font, name, la, log)
         for gname, g in todo.items():
             if g.get("kern_like"):
-                info_kern_like[gname]["capped"] = otl.legacy_selective_kerning(font, gname, g["kern_like"], masters, log)
-    otl.clone_marks(font, anchor_pairs, log)
+                info_kern_like.setdefault(gname, dict(glyph=g["kern_like"]["glyph"], capped=None))["capped"] = \
+                    otl.legacy_selective_kerning(font, gname, g["kern_like"], masters, log)
+    if has_gpos:
+        otl.clone_marks(font, anchor_pairs, log)
     otl.clone_context_membership(font, pairs, log)
 
     # 3b. default language forms (opt-in): e.g. "default_locl_lang": "RUS" makes the

@@ -723,7 +723,179 @@ def _y_on(a, b, x):
     return b[1] + (x - b[0]) * (a[1] - b[1]) / (a[0] - b[0])
 
 
+# --------------------------------------------------------------------------
+# merged-outline fallbacks for STATIC display fonts (batch 4, 2026-12-22)
+# Cursive, brush, outlined or blocky letters break the strict checks of
+# barred_o / straight_u_p (bar ends hidden in walls, single-contour v with a
+# flat bottom).  These two build the new letter as one merged outline
+# (skia-pathops union) from the font's own glyph plus a bar or a stem.
+# Static fonts only: a union cannot keep point structure across masters.
+# --------------------------------------------------------------------------
+
+def _shape_to_path(shape):
+    import pathops
+    from fontTools.pens.pointPen import PointToSegmentPen
+    path = pathops.Path()
+    pp = PointToSegmentPen(path.getPen())
+    for c in shape:
+        pp.beginPath()
+        n = len(c)
+        for i, (x, y, on) in enumerate(c):
+            if on:
+                prev_on = c[(i - 1) % n][2]
+                pp.addPoint((x, y), segmentType="line" if prev_on else "qcurve")
+            else:
+                pp.addPoint((x, y), segmentType=None)
+        pp.endPath()
+    return path
+
+
+def _path_to_shape(path):
+    from fontTools.pens.cu2quPen import Cu2QuPen
+    from fontTools.pens.ttGlyphPen import TTGlyphPen
+    pen = TTGlyphPen(None)
+    path.draw(Cu2QuPen(pen, max_err=1.0, reverse_direction=False))
+    g = pen.glyph()
+    if g.numberOfContours <= 0:
+        return []
+    coords, ends, flags = list(g.coordinates), g.endPtsOfContours, g.flags
+    shape, start = [], 0
+    for e in ends:
+        shape.append([(coords[i][0], coords[i][1], bool(flags[i] & 1)) for i in range(start, e + 1)])
+        start = e + 1
+    return shape
+
+
+def _union(*shapes):
+    import pathops
+    paths = [_shape_to_path(s) for s in shapes]
+    out = paths[0]
+    for nxt in paths[1:]:   # fix_winding: some converted CFF outlines merge as XOR otherwise
+        out = pathops.op(out, nxt, pathops.PathOp.UNION, fix_winding=True)
+    shape = _path_to_shape(out)
+    # TrueType wants outer contours clockwise; skia may hand them back the other way round
+    if orientation_problems(shape):
+        flipped = [list(reversed(c)) for c in shape]
+        if len(orientation_problems(flipped)) < len(orientation_problems(shape)):
+            shape = flipped
+    return shape
+
+
+def _static_only(locs, name, method):
+    if len(locs) != 1 or locs[0]:
+        raise ValueError(f"{name}: method {method} works on static fonts only")
+
+
+def build_barred_o_union(gs, locs, name, spec):
+    """Ө/ө = the font's О/о merged with a bar.  Bar thickness from bar_ref's crossbar
+    (capped so both half-counters stay open), ends set just inside the outer edges
+    at the bar's top, centre and bottom, then unioned into one outline."""
+    _static_only(locs, name, "barred_o_union")
+    base, bar_ref = spec["base"], spec.get("bar_ref")
+    shape = gs.shape(base, {})
+    x0, y0, x1, y1 = bounds(shape)
+    h = y1 - y0
+    t = None
+    if bar_ref:
+        try:
+            lo, hi = measure_hbar(gs, bar_ref, {})
+            t = hi - lo
+        except Exception:
+            t = None
+    t = spec.get("bar_thickness") or t or 0.12 * h
+    vc = ink_intervals(shape, (x0 + x1) / 2, axis=0)
+    if len(vc) >= 2:
+        counter_h = vc[-1][0] - vc[0][1]
+        t = min(t, counter_h / (1 + 2 * spec.get("min_counter_ratio", 0.6)))
+    cy = (y0 + y1) / 2 + spec.get("bar_shift", 0.0) * h
+    yb, yt = cy - t / 2, cy + t / 2
+    lefts, rights = [], []
+    for y in (yb, cy, yt):
+        iv = ink_intervals(shape, y, axis=1)
+        if not iv:
+            raise ValueError(f"{name}: no ink in {base} at y={y:.0f}")
+        lefts.append(iv[0][0])
+        rights.append(iv[-1][1])
+    inset = spec.get("bar_inset", 0.01) * (x1 - x0)
+    xl, xr = max(lefts) + inset, min(rights) - inset
+    if xr - xl < 0.3 * (x1 - x0):
+        raise ValueError(f"{name}: bar would be too short in {base}")
+    merged = _union(shape, [rect(xl, yb, xr, yt)])
+    b = Built(name, "simple", metrics_base=base)
+    b.shapes[()] = round_shape(merged)
+    b.measurements[()] = dict(bar_thickness=round(t, 1), bar_center=round(cy, 1), bar_x=(round(xl), round(xr)))
+    b.notes.append(f"'{base}' merged with a bar (union): thickness {round(t)}, centre y={round(cy)}, "
+                   f"x {round(xl)}..{round(xr)}")
+    return b
+
+
+def build_v_stem_union(gs, locs, name, spec):
+    """ү = the font's v merged with a straight stem under its vertex.  Stem width and
+    depth from stem_ref (p / р: the ink run half-way down its descender), centred on
+    v's lowest ink; it reaches join_ratio of v's height up into v so the two fuse."""
+    _static_only(locs, name, "v_stem_union")
+    base, stem_ref = spec["base"], spec["stem_ref"]
+    v = gs.shape(base, {})
+    vx0, vy0, vx1, vy1 = bounds(v)
+    try:
+        (sl, sr), dy = measure_descender_stem(gs, stem_ref, {})
+        w = sr - sl
+    except Exception:
+        w, dy = 0.12 * (vx1 - vx0), bounds(gs.shape(stem_ref, {}))[1]
+    w = spec.get("stem_width") or w
+    dy = spec.get("descender", dy)            # override for fonts whose р descender is very short
+    probe = vy0 + spec.get("probe", 0.04) * (vy1 - vy0)
+    iv = ink_intervals(v, probe, axis=1)
+    c = sum(nearest_interval(iv, (vx0 + vx1) / 2)) / 2 if iv else (vx0 + vx1) / 2
+    c += spec.get("stem_shift", 0.0)
+    top = vy0 + spec.get("join_ratio", 0.2) * (vy1 - vy0)
+    merged = _union(v, [rect(c - w / 2, dy, c + w / 2, top)])
+    b = Built(name, "simple", metrics_base=base)
+    b.shapes[()] = round_shape(merged)
+    b.measurements[()] = dict(stem_width=round(w, 1), stem_x=round(c, 1), descender=round(dy))
+    b.notes.append(f"'{base}' merged with a straight stem (union) from {stem_ref}: width {round(w)}, "
+                   f"x={round(c)}, down to y={round(dy)}")
+    return b
+
+
+def build_y_from_v_stem(gs, locs, name, spec):
+    """Ү (or a small-caps ү) = the font's V (v) with its arms raised so they meet at
+    `split` of its height, merged with a straight stem down to the baseline.  For fonts
+    whose Latin Y has a tail and reads as У, and for caps / small-caps fonts whose
+    lowercase ү must take the Ү form.  Stem width from stem_ref (I / i) at mid-height."""
+    _static_only(locs, name, "y_from_v_stem")
+    base = spec["base"]
+    v = gs.shape(base, {})
+    x0, y0, x1, y1 = bounds(v)
+    hgt = y1 - y0
+    split = spec.get("split", 0.45)
+    raised = [[(x, y1 - (y1 - y) * (1 - split), on) for x, y, on in c] for c in v]
+    bottom = y0 + split * hgt
+    w = spec.get("stem_width")
+    for ref in ([spec["stem_ref"]] if isinstance(spec.get("stem_ref"), str) else spec.get("stem_ref", [])):
+        if w or ref not in gs.font.getGlyphOrder():
+            continue
+        rs = gs.shape(ref, {})
+        rb = bounds(rs)
+        iv = ink_intervals(rs, (rb[1] + rb[3]) / 2, axis=1)
+        if iv:
+            w = max(b_ - a for a, b_ in iv)
+    w = w or 0.12 * (x1 - x0)
+    iv = ink_intervals(raised, bottom + 0.03 * hgt, axis=1)
+    c = sum(nearest_interval(iv, (x0 + x1) / 2)) / 2 if iv else (x0 + x1) / 2
+    merged = _union(raised, [rect(c - w / 2, y0, c + w / 2, bottom + spec.get("join_ratio", 0.12) * hgt)])
+    b = Built(name, "simple", metrics_base=base)
+    b.shapes[()] = round_shape(merged)
+    b.measurements[()] = dict(stem_width=round(w, 1), stem_x=round(c, 1), split=split)
+    b.notes.append(f"'{base}' arms raised to meet at {split:.2f} of its height + straight stem to the "
+                   f"baseline (union): stem width {round(w)}, x={round(c)}")
+    return b
+
+
 BUILDERS = {
+    "y_from_v_stem": build_y_from_v_stem,
+    "barred_o_union": build_barred_o_union,
+    "v_stem_union": build_v_stem_union,
     "component": build_component,
     "barred_o": build_barred_o,
     "straight_u": build_straight_u,
