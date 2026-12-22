@@ -1,0 +1,38 @@
+source: sources/comforterbrush/ComforterBrush-Regular.ttf (v1.013, 910 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 40.0, centre y=290.5, x 95..1002 (default)
+    uni04E8 @ default: {'bar_thickness': 40.0, 'bar_center': 290.5, 'bar_x': (95, 1002)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 35.7, centre y=230.0, x 128..316 (default)
+    uni04E9 @ default: {'bar_thickness': 35.7, 'bar_center': 230.0, 'bar_x': (128, 316)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 69, x=460
+    uni04AE @ default: {'stem_width': 68.8, 'stem_x': 460.4, 'split': 0.45}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 45, x=114, down to y=-478
+    uni04AF @ default: {'stem_width': 44.6, 'stem_x': 114.4, 'descender': -478}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 49.1 (= 0.78 x crossbar 63), angle 20 deg, x 113..718 (62% of the crossbar), centre lines cross the stem axis at y=120.3 and y=355.0; white gaps baseline/between/crossbar = (114.1, 182.5, 159.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (390, 442), 'T_crossbar': (651, 714), 'stroke_thickness': 49.1, 'thickness_ratio': 0.78, 'stroke_vertical': 52.2, 'rise': 220.2, 'angle': 20, 'stroke_x': (113, 718), 'protrusion': 276.9, 'lower_centre_y': 120.3, 'upper_centre_y': 355.0, 'gaps': (114.1, 182.5, 159.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/2 look-alike pairs kern alike (u+V -113 vs uni0439+V 0; u+V -113 vs uni0438+V 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from V: 2 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 1 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['21:Look', '3:Back']
+GSUB context: uni04E9 added beside uni043E in lookups ['21:Look']
+GSUB context: uni04AE added beside uni0423 in lookups ['21:Look', '3:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['21:Look']
+name 0: 'Copyright 2015 The Comforter Brush Project Authors (https://github.com/googlefonts/comforter-brush)' -> 'Copyright 2015 The Comforter Brush Project Authors (https://github.com/googlefonts/comforter-brush). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Comforter Brush' -> 'Comforter Brush MN'
+name 3: '1.013;GOOG;ComforterBrush-Regular' -> '1.013;MN0.1;GOOG;ComforterBrushMN-Regular'
+name 4: 'Comforter Brush Regular' -> 'Comforter Brush MN Regular'
+name 5: 'Version 1.013' -> 'Version 1.013;MN 0.1'
+name 6: 'ComforterBrush-Regular' -> 'ComforterBrushMN-Regular'
+saved build\ComforterBrushMN\ComforterBrushMN-Regular.ttf

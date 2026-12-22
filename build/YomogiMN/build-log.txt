@@ -1,0 +1,22 @@
+source: sources/yomogi/Yomogi-Regular.ttf (v3.206, 8314 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): candidate Theta rejected: Theta extent differs from uni041E at default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 47.0, centre y=384.5, x 223..776 (default)
+    uni04E8 @ default: {'bar_thickness': 47.0, 'bar_center': 384.5, 'bar_x': (223, 776)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 46.0, centre y=276.5, x 284..715 (default)
+    uni04E9 @ default: {'bar_thickness': 46.0, 'bar_center': 276.5, 'bar_x': (284, 715)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 50, x=241, down to y=-129
+    uni04AF @ default: {'stem_width': 50.1, 'stem_x': 241.1, 'descender': -129}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 39.3 (= 0.79 x crossbar 50), angle 20 deg, x 116..389 (62% of the crossbar), centre lines cross the stem axis at y=203.8 and y=436.8; white gaps baseline/between/crossbar = (119.5, 191.2, 167.3) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (231, 274), 'T_crossbar': (675, 725), 'stroke_thickness': 39.3, 'thickness_ratio': 0.78, 'stroke_vertical': 41.8, 'rise': 99.3, 'angle': 20, 'stroke_x': (116, 389), 'protrusion': 114.6, 'lower_centre_y': 203.8, 'upper_centre_y': 436.8, 'gaps': (119.5, 191.2, 167.3)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+GSUB context: uni04E8 added beside uni041E in lookups ['2:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['2:Back']
+name 0: 'Copyright 2020 The Yomogi Project Authors (https://github.com/satsuyako/YomogiFont), all rights reserved.' -> 'Copyright 2020 The Yomogi Project Authors (https://github.com/satsuyako/YomogiFont), all rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Yomogi' -> 'Yomogi MN'
+name 3: '3.206;STYK;Yomogi-Regular' -> '3.206;MN0.1;STYK;YomogiMN-Regular'
+name 4: 'Yomogi Regular' -> 'Yomogi MN Regular'
+name 5: 'Version 3.206' -> 'Version 3.206;MN 0.1'
+name 6: 'Yomogi-Regular' -> 'YomogiMN-Regular'
+saved build\YomogiMN\YomogiMN-Regular.ttf

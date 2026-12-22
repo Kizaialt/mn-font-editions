@@ -1,0 +1,35 @@
+source: sources/underdog/Underdog-Regular.ttf (v1.000, 412 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 69.4, centre y=352.0, x 92..543 (default)
+    uni04E8 @ default: {'bar_thickness': 69.4, 'bar_center': 352.0, 'bar_x': (92, 543)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 60.7, centre y=249.0, x 71..424 (default)
+    uni04E9 @ default: {'bar_thickness': 60.7, 'bar_center': 249.0, 'bar_x': (71, 424)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'afii10082''s terminal: stem width 80.2 ('afii10082' 80.2, deslanted), down to y=-221.0; outer arm edges extended to meet a stem of 'afii10082''s width at y=-33.7
+    uni04AF @ default: {'mode': 'edges', 'stem': 80.2, 'p_stem': 80.2, 'widened': False, 'stem_x': (204, 284), 'join_y': -33.7, 'descender': -221.0, 'split_y': -88.4}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 50.1 (= 0.78 x crossbar 64), angle 20 deg, x 131..463 (62% of the crossbar), centre lines cross the stem axis at y=182.1 and y=402.0; white gaps baseline/between/crossbar = (104.1, 166.5, 145.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (255, 338), 'T_crossbar': (635, 699), 'stroke_thickness': 50.1, 'thickness_ratio': 0.78, 'stroke_vertical': 53.4, 'rise': 120.7, 'angle': 20, 'stroke_x': (131, 463), 'protrusion': 124.4, 'lower_centre_y': 182.1, 'upper_centre_y': 402.0, 'gaps': (104.1, 166.5, 145.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/15 look-alike pairs kern alike (Y+A -80 vs Y+afii10017 0; A+Y -80 vs afii10017+Y 0; Y+O -60 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (12 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (6 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (65 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (11 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (8 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (9 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (20 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (22 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 7 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: "Copyright (c) 2012, Sergey Steblina (sergey@steblina.com), Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Underdog'" -> "Copyright (c) 2012, Sergey Steblina (sergey@steblina.com), Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Underdog'. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Underdog' -> 'Dogshin MN'
+name 3: 'SergeySteblinaJovannyLemonad: Underdog: 2012' -> 'SergeySteblinaJovannyLemonad: Underdog: 2012;MN0.1'
+name 4: 'Underdog' -> 'Dogshin MN'
+name 5: 'Version 1.001; ttfautohint (v0.9)' -> 'Version 1.001;MN 0.1'
+name 6: 'Underdog-Regular' -> 'DogshinMN-Regular'
+name 7: 'Underdog is a trademark of Sergey Steblina & Jovanny Lemonad.' -> 'Dogshin MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\DogshinMN\DogshinMN-Regular.ttf

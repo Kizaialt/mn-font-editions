@@ -1,0 +1,192 @@
+{
+ "family": "Shivnee MN",
+ "fonts": [
+  {
+   "file": "ShivneeMN-Regular.ttf",
+   "source": "sources/lemurmure/le-murmure.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "uni041E",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "bar_thickness": 20.0,
+       "bar_center": 365.0,
+       "bar_x": [
+        31,
+        253
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "uni043E",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "bar_thickness": 20.0,
+       "bar_center": 300.0,
+       "bar_x": [
+        36,
+        238
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 70.0,
+       "stem_x": 120.5,
+       "descender": -130
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        88,
+        163
+       ],
+       "T_crossbar": [
+        665,
+        730
+       ],
+       "stroke_thickness": 50.7,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 54.0,
+       "rise": 54.4,
+       "angle": 20,
+       "stroke_x": [
+        51,
+        200
+       ],
+       "protrusion": 37.2,
+       "lower_centre_y": 179.8,
+       "upper_centre_y": 434.9,
+       "gaps": [
+        125.7,
+        201.1,
+        175.9
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "twin",
+     "base": "Y",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {
+      "four": [
+       [
+        {},
+        -15
+       ]
+      ],
+      "four.OP": [
+       [
+        {},
+        -10
+       ]
+      ]
+     }
+    }
+   },
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

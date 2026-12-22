@@ -1,0 +1,32 @@
+source: sources/rubikmonoone/RubikMonoOne-Regular.ttf (v1.000, 531 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 150.0, centre y=350.0, x 188..662 (default)
+    uni04E8 @ default: {'bar_thickness': 150.0, 'bar_center': 350.0, 'bar_x': (188, 662)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 150.0, centre y=350.0, x 188..662 (default)
+    uni04E9 @ default: {'bar_thickness': 150.0, 'bar_center': 350.0, 'bar_x': (188, 662)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+uni20AE (U+20AE): WARNING: tugrik strokes forced below thickness_min at default
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 124.7 (= 0.58 x crossbar 215), angle 15 deg, x 194..656 (62% of the crossbar), centre lines cross the stem axis at y=152.1 and y=322.5; white gaps baseline/between/crossbar = (25.8, 41.3, 36.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (295, 555), 'T_crossbar': (485, 700), 'stroke_thickness': 124.7, 'thickness_ratio': 0.58, 'stroke_vertical': 129.1, 'rise': 123.6, 'angle': 15, 'stroke_x': (194, 656), 'protrusion': 100.6, 'lower_centre_y': 152.1, 'upper_centre_y': 322.5, 'gaps': (25.8, 41.3, 36.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2013, 2014, Hubert and Fischer, Philipp Hubert (philipp@hubertfischer.com), Sebastian Fischer (sebastian@hubertfischer.com)' -> 'Copyright (c) 2013, 2014, Hubert and Fischer, Philipp Hubert (philipp@hubertfischer.com), Sebastian Fischer (sebastian@hubertfischer.com). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Rubik Mono One' -> 'Rubik Mono One MN'
+name 3: 'HubertandFischerwithElvireVolkLonovitch: Rubik Mono One Regular: 2014' -> 'HubertandFischerwithElvireVolkLonovitch: Rubik Mono One Regular: 2014;MN0.1'
+name 4: 'Rubik Mono One Regular' -> 'Rubik Mono One MN Regular'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'RubikMonoOne-Regular' -> 'RubikMonoOneMN-Regular'
+saved build\RubikMonoOneMN\RubikMonoOneMN-Regular.ttf

@@ -1,0 +1,20 @@
+source: sources/ava/AVA__OpenType (.otf)__AVA.ttf (v1.140, 285 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 114.0, centre y=783.0, x 181..1269 (default)
+    uni04E8 @ default: {'bar_thickness': 114.0, 'bar_center': 783.0, 'bar_x': (181, 1269)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 114.0, centre y=783.0, x 181..1269 (default)
+    uni04E9 @ default: {'bar_thickness': 114.0, 'bar_center': 783.0, 'bar_x': (181, 1269)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 114, x=606
+    uni04AE @ default: {'stem_width': 114.0, 'stem_x': 606.0, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 114, x=606
+    uni04AF @ default: {'stem_width': 114.0, 'stem_x': 606.0, 'split': 0.45}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 88.1 (= 0.78 x crossbar 113), angle 20 deg, x 647..1167 (62% of the crossbar), centre lines cross the stem axis at y=410.6 and y=934.8; white gaps baseline/between/crossbar = (269.0, 430.3, 376.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (850, 964), 'T_crossbar': (1453, 1566), 'stroke_thickness': 88.1, 'thickness_ratio': 0.78, 'stroke_vertical': 93.8, 'rise': 189.6, 'angle': 20, 'stroke_x': (647, 1167), 'protrusion': 203.4, 'lower_centre_y': 410.6, 'upper_centre_y': 934.8, 'gaps': (269.0, 430.3, 376.5)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 1: 'AVA' -> 'AVA MN'
+name 3: '1.14;GGBotNet;AVA' -> '1.14;MN0.1;GGBotNet;AVAMN'
+name 4: 'AVA' -> 'AVA MN'
+name 5: '1.14' -> 'Version 1.140;MN 0.1'
+name 6: 'AVA' -> 'AVAMN'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\AVAMN\AVAMN-Regular.ttf

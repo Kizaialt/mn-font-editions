@@ -1,0 +1,33 @@
+source: sources/poiretone/PoiretOne-Regular.ttf (v1.001, 456 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 29.0, centre y=376.0, x 67..813 (default)
+    uni04E8 @ default: {'bar_thickness': 29.0, 'bar_center': 376.0, 'bar_x': (67, 813)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 28.0, centre y=225.0, x 56..500 (default)
+    uni04E9 @ default: {'bar_thickness': 28.0, 'bar_center': 225.0, 'bar_x': (56, 500)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'uni0440''s terminal: stem width 32.0 ('uni0440' 32.0, deslanted), down to y=-200.0; outer arm edges extended to meet a stem of 'uni0440''s width at y=20.4
+    uni04AF @ default: {'mode': 'edges', 'stem': 32.0, 'p_stem': 32.0, 'widened': False, 'stem_x': (231, 263), 'join_y': 20.4, 'descender': -200.0, 'split_y': -80.0}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 22.6 (= 0.78 x crossbar 29), angle 20 deg, x 93..326 (62% of the crossbar), centre lines cross the stem axis at y=201.5 and y=460.7; white gaps baseline/between/crossbar = (146.9, 235.1, 205.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (193, 226), 'T_crossbar': (721, 750), 'stroke_thickness': 22.6, 'thickness_ratio': 0.78, 'stroke_vertical': 24.1, 'rise': 85.1, 'angle': 20, 'stroke_x': (93, 326), 'protrusion': 100.4, 'lower_centre_y': 201.5, 'upper_centre_y': 460.7, 'gaps': (146.9, 235.1, 205.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/14 look-alike pairs kern alike (Y+A -120 vs Y+uni0410 0; A+Y -70 vs uni0410+Y 0; Y+O -56 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (4 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (43 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (2 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (9 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (6 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (6 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (8 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 22 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 5 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2011, Denis Masharov (denis.masharov@gmail.com)' -> 'Copyright (c) 2011, Denis Masharov (denis.masharov@gmail.com). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Poiret One' -> 'Poiret One MN'
+name 3: 'DenisMasharov: Poiret One: 2011' -> 'DenisMasharov: Poiret One: 2011;MN0.1'
+name 4: 'Poiret One' -> 'Poiret One MN'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'PoiretOne-Regular' -> 'PoiretOneMN-Regular'
+saved build\PoiretOneMN\PoiretOneMN-Regular.ttf

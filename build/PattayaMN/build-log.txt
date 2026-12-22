@@ -1,0 +1,33 @@
+source: sources/pattaya/Pattaya-Regular.ttf (v2.001, 924 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' merged with a bar (union): thickness 152, centre y=762, x 287..1288
+    uni04E8 @ default: {'bar_thickness': 152.0, 'bar_center': 762.0, 'bar_x': (287, 1288)}
+uni04E9 (U+04E9): 'uni043E' merged with a bar (union): thickness 122, centre y=517, x 26..752
+    uni04E9 @ default: {'bar_thickness': 122.0, 'bar_center': 517.0, 'bar_x': (26, 752)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 293, x=245, down to y=-512
+    uni04AF @ default: {'stem_width': 293.3, 'stem_x': 244.7, 'descender': -512}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 236.4 (= 0.65 x crossbar 365), angle 20 deg, x 98..1004 (62% of the crossbar), centre lines cross the stem axis at y=340.9 and y=673.0; white gaps baseline/between/crossbar = (50.3, 80.5, 70.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (404, 699), 'T_crossbar': (1034, 1399), 'stroke_thickness': 236.4, 'thickness_ratio': 0.647, 'stroke_vertical': 251.6, 'rise': 329.7, 'angle': 20, 'stroke_x': (98, 1004), 'protrusion': 305.7, 'lower_centre_y': 340.9, 'upper_centre_y': 673.0, 'gaps': (50.3, 80.5, 70.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (15 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (12 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (20 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (3 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (10 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 7 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2010, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2010, 2011, Alexei Vanyashin (www.cyreal.org|a@cyreal.org), with Reserved Font Name Lobster.' -> 'Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2010, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2010, 2011, Alexei Vanyashin (www.cyreal.org|a@cyreal.org), with Reserved Font Name Lobster. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Pattaya' -> 'Pattaya MN'
+name 3: '2.001;UKWN;Pattaya-Regular' -> '2.001;MN0.1;UKWN;PattayaMN-Regular'
+name 4: 'Pattaya Regular' -> 'Pattaya MN Regular'
+name 5: 'Version 2.001' -> 'Version 2.001;MN 0.1'
+name 6: 'Pattaya-Regular' -> 'PattayaMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\PattayaMN\PattayaMN-Regular.ttf

@@ -1,0 +1,34 @@
+source: sources/ruslandisplay/RuslanDisplay-Regular.ttf (v1.001, 454 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0265; using 0.0265
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 76.8, centre y=250.5, x 140..516 (default)
+    uni04E8 @ default: {'bar_thickness': 76.8, 'bar_center': 250.5, 'bar_x': (140, 516)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 76.8, centre y=250.5, x 140..516 (default)
+    uni04E9 @ default: {'bar_thickness': 76.8, 'bar_center': 250.5, 'bar_x': (140, 516)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 248, x=324
+    uni04AE @ default: {'stem_width': 247.9, 'stem_x': 324.5, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 248, x=324
+    uni04AF @ default: {'stem_width': 247.9, 'stem_x': 324.5, 'split': 0.45}
+uni20AE (U+20AE): WARNING: tugrik strokes forced below thickness_min at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 83.0 (= 0.58 x crossbar 144), angle 15 deg, x 112..543 (62% of the crossbar), centre lines cross the stem axis at y=118.0 and y=231.3; white gaps baseline/between/crossbar = (17.2, 27.5, 24.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (212, 443), 'T_crossbar': (356, 500), 'stroke_thickness': 83.0, 'thickness_ratio': 0.577, 'stroke_vertical': 85.9, 'rise': 115.7, 'angle': 15, 'stroke_x': (112, 543), 'protrusion': 100.1, 'lower_centre_y': 118.0, 'upper_centre_y': 231.3, 'gaps': (17.2, 27.5, 24.0)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041E (3 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043E (3 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (14 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (14 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 0 pairs
+name 0: 'Copyright 2011 Oleg Snarsky, Denis Masharov, Vladimir Rabdu.' -> 'Copyright 2011 Oleg Snarsky, Denis Masharov, Vladimir Rabdu. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Ruslan Display' -> 'Bogd Display MN'
+name 3: 'DenisMasharov,VladimirRabdu: Ruslan Display: 2011' -> 'DenisMasharov,VladimirRabdu: Ruslan Display: 2011;MN0.1'
+name 4: 'Ruslan Display Regular' -> 'Bogd Display MN Regular'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'RuslanDisplay' -> 'BogdDisplayMN'
+name 7: 'Ruslan Display' -> 'Bogd Display MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\BogdDisplayMN\BogdDisplayMN-Regular.ttf

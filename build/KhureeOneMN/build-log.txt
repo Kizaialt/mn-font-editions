@@ -1,0 +1,37 @@
+source: sources/stalinistone/StalinistOne-Regular.ttf (v3.004, 335 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I -0.1774; using -0.1774
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 142.0, centre y=350.0, x 230..1008 (default)
+    uni04E8 @ default: {'bar_thickness': 142.0, 'bar_center': 350.0, 'bar_x': (230, 1008)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 122.7, centre y=265.0, x 215..870 (default)
+    uni04E9 @ default: {'bar_thickness': 122.7, 'bar_center': 265.0, 'bar_x': (215, 870)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'afii10082''s terminal: stem width 250.0 ('afii10082' 250.0, deslanted), down to y=-170.0; outer arm edges extended to meet a stem of 'afii10082''s width at y=7.0; italic slant -10.1 deg
+    uni04AF @ default: {'mode': 'edges', 'stem': 250.0, 'p_stem': 250.0, 'widened': False, 'stem_x': (410, 660), 'join_y': 7.0, 'descender': -170.0, 'split_y': -68.0}
+uni20AE (U+20AE): WARNING: tugrik strokes forced below thickness_min at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 88.9 (= 0.35 x crossbar 254), angle 15 deg, x 258..983 (62% of the crossbar), centre lines cross the stem axis at y=160.0 and y=279.2; white gaps baseline/between/crossbar = (16.9, 27.1, 23.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (490, 751), 'T_crossbar': (446, 700), 'stroke_thickness': 88.9, 'thickness_ratio': 0.35, 'stroke_vertical': 92.1, 'rise': 194.1, 'angle': 15, 'stroke_x': (258, 983), 'protrusion': 231.8, 'lower_centre_y': 160.0, 'upper_centre_y': 279.2, 'gaps': (16.9, 27.1, 23.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -102 vs Y+afii10017 0; A+Y -205 vs afii10017+Y 0; Y+a -164 vs Y+afii10065 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (58 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (9 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (9 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (15 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (14 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 8 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 9 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: "Copyright (c) 2009-2011, Alexey Maslov, Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Stalinist'" -> "Copyright (c) 2009-2011, Alexey Maslov, Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Stalinist'. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Stalinist One' -> 'Khuree One MN'
+name 3: 'AlexeyMaslov,JovannyLemonad: Stalinist One: 2011' -> 'AlexeyMaslov,JovannyLemonad: Stalinist One: 2011;MN0.1'
+name 4: 'Stalinist One' -> 'Khuree One MN'
+name 5: 'Version 3.004' -> 'Version 3.004;MN 0.1'
+name 6: 'StalinistOne-Regular' -> 'KhureeOneMN-Regular'
+name 7: 'Stalinist is a trademark of Alexey Maslov and Jovanny Lemonad.' -> 'Khuree One MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\KhureeOneMN\KhureeOneMN-Regular.ttf

@@ -1,0 +1,35 @@
+source: sources/semyonsoviet/Semyon Soviet.ttf (v1.000, 195 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 385.9, centre y=716.0, x 242..1014 (default)
+    uni04E8 @ default: {'bar_thickness': 385.9, 'bar_center': 716.0, 'bar_x': (242, 1014)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 248.6, centre y=512.0, x 188..740 (default)
+    uni04E9 @ default: {'bar_thickness': 248.6, 'bar_center': 512.0, 'bar_x': (188, 740)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 361, x=645
+    uni04AE @ default: {'stem_width': 361.0, 'stem_x': 645.0, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 285, x=441
+    uni04AF @ default: {'stem_width': 285.0, 'stem_x': 440.8, 'split': 0.45}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 255.8 (= 0.66 x crossbar 385), angle 20 deg, x 298..1078 (62% of the crossbar), centre lines cross the stem axis at y=332.5 and y=691.8; white gaps baseline/between/crossbar = (54.4, 87.1, 76.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (507, 869), 'T_crossbar': (1046, 1431), 'stroke_thickness': 255.8, 'thickness_ratio': 0.664, 'stroke_vertical': 272.2, 'rise': 283.9, 'angle': 20, 'stroke_x': (298, 1078), 'protrusion': 209.0, 'lower_centre_y': 332.5, 'upper_centre_y': 691.8, 'gaps': (54.4, 87.1, 76.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © Semyon Voronov, 2020. All rights reserved.' -> 'Copyright © Semyon Voronov, 2020. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Semyon Soviet' -> 'Ulaan One MN'
+name 3: 'Semyon Soviet:Version 1.00' -> 'Semyon Soviet:Version 1.00;MN0.1'
+name 4: 'Semyon Soviet' -> 'Ulaan One MN'
+name 5: 'Version 1.00 May 20, 2020, initial release' -> 'Version 1.00;MN 0.1'
+name 6: 'SemyonSoviet' -> 'UlaanOneMN'
+name 7: 'Semyon Soviet ® Trademark of Semyon Voronov. All rights reserved.' -> 'Ulaan One MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'Copyright © Semyon Voronov, with Reserved Font Name "Semyon Soviet". Free distibution only. This Font Software is licensed under the SIL Open Font License. Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/ofl' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\UlaanOneMN\UlaanOneMN-Regular.ttf

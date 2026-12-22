@@ -1,0 +1,130 @@
+{
+ "family": "Kharankhui MN",
+ "fonts": [
+  {
+   "file": "KharankhuiMN-Regular.ttf",
+   "source": "sources/throughtheblack/ThroughTheBlack.ttf",
+   "variable": false,
+   "slant": 0.04038461538461539,
+   "masters": [
+    {}
+   ],
+   "added": "Ү ү ₮",
+   "glyphs": {
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 81.9,
+       "stem_x": 312.4,
+       "descender": -125
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        195,
+        354
+       ],
+       "T_crossbar": [
+        426,
+        624
+       ],
+       "stroke_thickness": 90.3,
+       "thickness_ratio": 0.456,
+       "stroke_vertical": 93.5,
+       "rise": 60.3,
+       "angle": 15,
+       "stroke_x": [
+        162,
+        387
+       ],
+       "protrusion": 33.0,
+       "lower_centre_y": 199.6,
+       "upper_centre_y": 322.9,
+       "gaps": [
+        18.7,
+        29.9,
+        26.2
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04AE": {
+     "mode": "clone",
+     "base": "uni0423",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

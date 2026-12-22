@@ -1,0 +1,32 @@
+source: sources/daysone/DaysOne-Regular.ttf (v1.000, 353 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 283.0, centre y=716.5, x 253..1479 (default)
+    uni04E8 @ default: {'bar_thickness': 283.0, 'bar_center': 716.5, 'bar_x': (253, 1479)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 242.0, centre y=548.0, x 239..1093 (default)
+    uni04E9 @ default: {'bar_thickness': 242.0, 'bar_center': 548.0, 'bar_x': (239, 1093)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'afii10082''s terminal: stem width 346.0 ('afii10082' 346.0, deslanted), down to y=-338.0; outer arm edges extended to meet a stem of 'afii10082''s width at y=11.3
+    uni04AF @ default: {'mode': 'edges', 'stem': 346.0, 'p_stem': 346.0, 'widened': False, 'stem_x': (499, 845), 'join_y': 11.3, 'descender': -338.0, 'split_y': -135.2}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 220.7 (= 0.78 x crossbar 283), angle 20 deg, x 297..1202 (62% of the crossbar), centre lines cross the stem axis at y=370.1 and y=745.7; white gaps baseline/between/crossbar = (88.0, 140.8, 123.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (561, 938), 'T_crossbar': (1151, 1434), 'stroke_thickness': 220.7, 'thickness_ratio': 0.78, 'stroke_vertical': 234.9, 'rise': 329.2, 'angle': 20, 'stroke_x': (297, 1202), 'protrusion': 263.8, 'lower_centre_y': 370.1, 'upper_centre_y': 745.7, 'gaps': (88.0, 140.8, 123.2)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from afii10032 (9 pairs)
+kern table: uni04E9 as 2nd glyph cloned from afii10080 (11 pairs)
+kern table: uni04AE as 2nd glyph cloned from afii10037 (10 pairs)
+kern table: uni04AF as 2nd glyph cloned from afii10085 (31 pairs)
+kern table: uni04E8 as 1st glyph cloned from afii10032 (19 pairs)
+kern table: uni04E9 as 1st glyph cloned from afii10080 (7 pairs)
+kern table: uni04AE as 1st glyph cloned from afii10037 (38 pairs)
+kern table: uni04AF as 1st glyph cloned from afii10085 (8 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 9 pairs
+name 0: 'Copyright (c) 2009 by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2009 by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Days One' -> 'Udur One MN'
+name 3: 'FontForge 2.0 : Days One : 5-8-2011' -> 'FontForge 2.0 : Days One : 5-8-2011;MN0.1'
+name 4: 'Days One' -> 'Udur One MN'
+name 5: 'Version 1.002' -> 'Version 1.002;MN 0.1'
+name 6: 'DaysOne-Regular' -> 'UdurOneMN-Regular'
+name 7: 'Days One is a trademark of Alexander Kalachev, Alexey Maslov, Jovanny Lemonad.' -> 'Udur One MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at:\nhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Days One' -> 'Udur One MN'
+saved build\UdurOneMN\UdurOneMN-Regular.ttf
