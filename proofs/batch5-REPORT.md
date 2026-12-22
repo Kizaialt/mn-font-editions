@@ -10,7 +10,7 @@ All static, one style each. Settings: `tools/make_batch5.py` (safe to re-run). S
 | Nariin MN | Marapfhont | Tim Larson | Ө ө ү ₮ | 37 |
 | Cramaten MN | Cramaten | Denis Ignatov | Ү ү | 14 |
 | Erdene MN | Indira K | Peter Wiegel | Ө ө Ү ү ₮ | 43 |
-| Surguuli MN | Helvetia Verbundene | Peter Wiegel | Ө ө Ү ү ₮ | 43 |
+| WDXL Lubrifont MN | WDXL Lubrifont JP N | NightFurySL2001 | Ө ө Ү ү ₮ | 43 |
 | Salkhi MN | Certege | Sergey Slyusarev | Ө ө Ү ү ₮ | 43 |
 | Ineemseg Sans MN | Smiley Sans | atelierAnchor | Ө ө Ү ү ₮ | 44 |
 | Galmuri11 MN | Galmuri11 | Lee Minseo | Ү ү ₮ | 28 |
@@ -25,7 +25,9 @@ All static, one style each. Settings: `tools/make_batch5.py` (safe to re-run). S
 | Kiwi Maru MN | Kiwi Maru | Hiroki-Chan | Ө ө Ү ү ₮ | 43 |
 | Comforter MN | Comforter | Robert Leuschke | Ө ө Ү ү ₮ | 43 |
 
-Renamed for Reserved Font Names: Sacco → Khurts MN, Fyodor → Baatar MN, Marapfhont → Nariin MN, Indira K → Erdene MN, Helvetia Verbundene → Surguuli MN, Certege → Salkhi MN, Smiley Sans → Ineemseg Sans MN.
+Renamed for Reserved Font Names: Sacco → Khurts MN, Fyodor → Baatar MN, Marapfhont → Nariin MN, Indira K → Erdene MN, Certege → Salkhi MN, Smiley Sans → Ineemseg Sans MN.
+
+Dropped: Helvetia Verbundene (school cursive). Its own н is drawn so that it reads as ж, so Mongolian text is misread. WDXL Lubrifont took its place.
 
 ## Also fixed in batch 4
 

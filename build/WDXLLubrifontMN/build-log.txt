@@ -1,0 +1,33 @@
+source: sources/wdxllubrifontjpn/WDXLLubrifontJPN-Regular.ttf (v2.001, 15983 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'cid00355' + bar from cid00354 crossbar: thickness 91.0, centre y=351.0, x 96..400 (default)
+    uni04E8 @ default: {'bar_thickness': 91.0, 'bar_center': 351.0, 'bar_x': (96, 400)}
+uni04E9 (U+04E9): 'cid00387' + bar from cid00386 crossbar: thickness 91.0, centre y=238.0, x 96..332 (default)
+    uni04E9 @ default: {'bar_thickness': 91.0, 'bar_center': 238.0, 'bar_x': (96, 332)}
+uni04AE (U+04AE): composite of 'cid00059' (offset 0,0)
+uni04AF (U+04AF): 'cid00088' merged with a straight stem (union) from cid00389: width 91, x=188, down to y=-214
+    uni04AF @ default: {'stem_width': 91.0, 'stem_x': 187.9, 'descender': -214}
+uni20AE (U+20AE): 'cid00054' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 71.0 (= 0.78 x crossbar 91), angle 20 deg, x 78..323 (62% of the crossbar), centre lines cross the stem axis at y=171.1 and y=401.3; white gaps baseline/between/crossbar = (96.6, 154.6, 135.3) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (155, 246), 'T_crossbar': (619, 710), 'stroke_thickness': 71.0, 'thickness_ratio': 0.78, 'stroke_vertical': 75.5, 'rise': 89.4, 'angle': 20, 'stroke_x': (78, 323), 'protrusion': 77.3, 'lower_centre_y': 171.1, 'upper_centre_y': 401.3, 'gaps': (96.6, 154.6, 135.3)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: cid00054 [0], cid00059 [0], cid00088 [0], cid00354 [0], cid00355 [0, 1], cid00386 [0], cid00387 [0, 1], cid00389 [0, 1]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from cid00355 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from cid00387 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from cid00360 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from cid00392 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from cid00355 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from cid00387 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from cid00360 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from cid00392 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from cid00355 (0 subtables)
+mark: uni04E9 base anchors cloned from cid00387 (0 subtables)
+mark: uni04AE base anchors cloned from cid00059 (0 subtables)
+mark: uni04AF base anchors cloned from cid00088 (0 subtables)
+name 0: 'Copyright 2025 The WDXL Lubrifont Project Authors (https://github.com/NightFurySL2001/WD-XL-font)' -> 'Copyright 2025 The WDXL Lubrifont Project Authors (https://github.com/NightFurySL2001/WD-XL-font). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'WDXL Lubrifont JP N' -> 'WDXL Lubrifont MN'
+name 3: '2.001;NFSL;WDXLLubrifontJPN-Regular' -> '2.001;MN0.1;NFSL;WDXLLubrifontMN-Regular'
+name 4: 'WDXL Lubrifont JP N' -> 'WDXL Lubrifont MN'
+name 5: 'Version 2.001;hotconv 1.1.1;makeotfexe 2.6.0' -> 'Version 2.001;MN 0.1'
+name 6: 'WDXLLubrifontJPN-Regular' -> 'WDXLLubrifontMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\WDXLLubrifontMN\WDXLLubrifontMN-Regular.ttf
