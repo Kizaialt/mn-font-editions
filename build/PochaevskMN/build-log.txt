@@ -23,7 +23,7 @@ mark: uni04E9 base anchors cloned from afii10080 (1 subtables)
 mark: uni04AE base anchors cloned from Y (0 subtables)
 mark: uni04AF base anchors cloned from v (0 subtables)
 GSUB context: uni04AF added beside afii10085 in lookups ['4:Back']
-name 0: 'Copyright 2025 The Pochaevsk Project Authors (https://github.com/slavonic/pochaevsk).' -> 'Copyright 2025 The Pochaevsk Project Authors (https://github.com/slavonic/pochaevsk). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 0: 'Copyright 2025 The Pochaevsk Project Authors (https://github.com/slavonic/pochaevsk). Letters Я я: Copyright 2025 The Monomakh Project Authors (https://github.com/slavonic/Monomakh/)' -> 'Copyright 2025 The Pochaevsk Project Authors (https://github.com/slavonic/pochaevsk). Letters Я я: Copyright 2025 The Monomakh Project Authors (https://github.com/slavonic/Monomakh/). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
 name 1: 'Pochaevsk' -> 'Pochaevsk MN'
 name 3: '1.210;    ;Pochaevsk-Regular' -> '1.210;MN0.1;    ;PochaevskMN-Regular'
 name 4: 'Pochaevsk Regular' -> 'Pochaevsk MN Regular'

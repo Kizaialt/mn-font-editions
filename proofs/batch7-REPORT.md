@@ -29,6 +29,7 @@ Renamed: Elisabethische → Khatan MN and Ledger → Devter MN (Reserved Font Na
 ## Drawn by hand
 
 - Indiction: Ү ү are the arms of its Х on the lower stem of its Т; Ө ө and ₮ carry a ribbon drawn the way the font draws its own bands.
+- Indiction, Pochaevsk: the originals have no Я я, only their "missing letter" sign in that place. Indiction's was put together from its own Р and К, mirrored; Pochaevsk's comes from Monomakh (same project, same license, credited in the font).
 - Putnik (no Latin letters): Ү ү from its Х and Т, bars from its hyphen strokes.
 - Triodion, Pochaevsk: their Latin is a light book face, so Ү ү come from the izhitsa ѵ, with the foot of Т and a tapered straight tail.
 - FSD Pixel, Bone Pixel, Mondealy: set on each font's own pixel grid.
@@ -39,7 +40,8 @@ Not used: Misto. Its licence allows free commercial use but forbids changing the
 
 ## Builder changes
 
-- `parts`: `clip`, `contours` and `cut`. `shift_x`. MIT originals (`LICENSE-MIT.txt`).
+- `parts`: `clip`, `contours` and `cut`. `shift_x`. `fill` (letters the original lacks). MIT originals (`LICENSE-MIT.txt`).
+- New `tools/check_letters.py`: finds letters that are mapped but only show the "missing letter" box. Run over all 124 editions: none left.
 
 ## Fixes to earlier editions
 

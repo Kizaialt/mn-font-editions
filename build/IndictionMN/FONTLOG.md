@@ -8,7 +8,7 @@ No Reserved Font Name; the edition is still named 'Indiction MN' so it never cla
 
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
-Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
+Added the letters Mongolian Cyrillic needs that the original lacks. The original has no Я я, only a crossed circle in their place: they were put together from its own Р and К, mirrored.
 
 
 #### `IndictionMN-Regular.ttf` (from `IndictionUnicode.ttf`)

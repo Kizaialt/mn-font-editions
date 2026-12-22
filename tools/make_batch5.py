@@ -99,6 +99,40 @@ def is_fullwidth(font):
     return w == {upm} and h[cm[ord("Y")]][0] < upm
 
 
+def fill_letters(f, letters, sister=None):
+    """The original shows its "missing letter" box for these: draw them in place of the box.
+    letters: {"Я": {"mirror": [["Р", [x0, y0, x1, y1]], ...], "right": x, "advance": w}}   parts of the font's own letters, mirrored
+             {"Я": {"scale": s, "dx": x, "advance": w}}                                    the same letter of the `sister` font"""
+    from mnfont.construct import _clip, _path_to_shape, _shape_to_path, _union, GlyphSets, round_shape
+    from fontTools.pens.ttGlyphPen import TTGlyphPen
+    cm, gs = f.getBestCmap(), GlyphSets(f)
+    box = gs.shape(".notdef", {})
+    for c, q in letters.items():
+        name = cm[ord(c)]
+        assert gs.shape(name, {}) == box, f"{c} is already drawn"
+        if "mirror" in q:
+            sh = _union(*[[[(q["right"] - x, y, on) for x, y, on in ct][::-1] for ct in _clip(gs.shape(cm[ord(g)], {}), clip)] for g, clip in q["mirror"]])
+        else:
+            sh = [[(q["dx"] + x * q["scale"], y * q["scale"], on) for x, y, on in ct] for ct in GlyphSets(sister).shape(sister.getBestCmap()[ord(c)], {})]
+        pen = TTGlyphPen(None)
+        for ct in round_shape(sh):
+            i = next(k for k, p in enumerate(ct) if p[2])
+            ct = ct[i:] + ct[:i]
+            pen.moveTo(ct[0][:2])
+            off = []
+            for x, y, on in ct[1:] + ct[:1]:
+                if not on:
+                    off.append((x, y))
+                elif off:
+                    pen.qCurveTo(*off, (x, y)); off = []
+                else:
+                    pen.lineTo((x, y))
+            pen.closePath()
+        f["glyf"][name] = pen.glyph()
+        f["glyf"][name].recalcBounds(f["glyf"])
+        f["hmtx"][name] = (q["advance"], f["glyf"][name].xMin)
+
+
 def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
     for fid, (fam, new, rfn, upstream, src, lic, builds, opts) in fams.items():
         if only and fid not in only:
@@ -136,6 +170,13 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
                     f["vmtx"].metrics[g1] = sis["vmtx"][g0]
                 f.setGlyphOrder(f.getGlyphOrder() + [g1])
             f["glyf"].glyphOrder = f.getGlyphOrder()
+            changed = True
+        if opts.get("fill"):
+            fill_letters(f, opts["fill"], TTFont(opts["fill_from"]) if opts.get("fill_from") else None)
+            if opts.get("fill_credit"):
+                f["name"].setName(f["name"].getDebugName(0).rstrip(". ") + ". " + opts["fill_credit"], 0, 3, 1, 0x409)
+                p = sdir / "OFL.txt"
+                p.write_text(opts["fill_credit"] + "\n" + p.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
             changed = True
         if "Silf" in f:                 # Graphite rules point at glyph numbers and cannot follow added letters; OpenType stays
             for t in ("Silf", "Glat", "Gloc", "Feat", "Sill"):
