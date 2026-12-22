@@ -83,6 +83,9 @@ def resolve_spec(font, g):
     for key in ("base", "bar_ref", "stem_ref"):
         if b.get(key):
             b[key] = resolve_ref(font, b[key])
+    for q in b.get("parts", []):
+        if q.get("glyph"):
+            q["glyph"] = resolve_ref(font, q["glyph"])
     if "prefer_component" in b:
         b["prefer_component"] = [r for r in (resolve_ref(font, x, False) for x in b["prefer_component"]) if r]
     if "heavy_gap_refs" in b:
@@ -134,6 +137,8 @@ def measured_slant(font):
     if g:
         gs = GlyphSets(font)
         sh = gs.shape(g, {})
+        if not any(sh):         # a font whose Latin letters are empty
+            return k_post, None
         x0, y0, x1, y1 = bounds(sh)
         a = ink_intervals(sh, y0 + 0.2 * (y1 - y0), 1)
         b = ink_intervals(sh, y0 + 0.8 * (y1 - y0), 1)
@@ -260,6 +265,16 @@ def build_font(cfg, log):
             alt_parent[alt_name] = gname
             if g.get("otl_base"):
                 pairs.append((alt_name, g["otl_base"]))
+
+    for gname, g in todo.items():       # connected scripts: contextual alternates of the base, redrawn the same way
+        for alt in g.get("alternates", []):
+            alt_name = gname + alt[len(g["otl_base"]):]
+            add_glyph(font, build_glyph(gs, masters, alt_name, dict(g["build"], base=alt)), masters, axis_order)
+            n = otl.map_alternate(font, g["otl_base"], alt, gname, alt_name)
+            log.append(f"{alt_name}: built like {gname} on '{alt}', used by {n} contextual substitutions like it")
+            extra_alts.append((alt_name, alt))
+            alt_parent[alt_name] = gname
+            pairs.append((alt_name, alt))
 
     # 3. layout: kerning, mark anchors, contextual membership
     #    otl_base      -> kerning classes/pairs (fallback), contextual membership
@@ -393,6 +408,12 @@ def build_font(cfg, log):
                 statics=statics, extra_alts=extra_alts, info=info, cfg=cfg)
 
 
+def _cc0(cfg):
+    """FONTLOG wording for originals in the public domain."""
+    return ("License 1.1 (see OFL.txt)", "License 1.1 (see OFL.txt)") if cfg.get("license_kind") != "CC0" else \
+        ("SIL Open Font License 1.1 (see OFL.txt)", "CC0 1.0 public domain dedication (see LICENSE-CC0.txt)")
+
+
 def _has_refs(g):
     return "@" in json.dumps(g, ensure_ascii=False)
 
@@ -411,7 +432,7 @@ def build(cfg_path, no_statics=False):
             if fn.endswith(".ttf"):
                 os.remove(os.path.join(sdir, fn))
     results = [build_font(fc, log) for fc in font_configs(cfg)]
-    shutil.copyfile(_p(cfg["license"]), os.path.join(out_dir, "OFL.txt"))
+    shutil.copyfile(_p(cfg["license"]), os.path.join(out_dir, "LICENSE-CC0.txt" if cfg.get("license_kind") == "CC0" else "OFL.txt"))
     if not cfg.get("fonts"):
         r = results[0]
         write_fontlog(cfg, out_dir, r["orig_version"], r["todo"], r["built"], r["statics"], r["extra_alts"], r["info"])
@@ -521,7 +542,7 @@ def write_fontlog(cfg, out_dir, orig_version, todo, built, statics, extra_alts=(
         "",
         f"{cfg['new_family_name']} is a modified version of **{cfg['family_name']}** "
         f"v{orig_version} ({cfg.get('upstream', '')}), released under the SIL Open Font "
-        "License 1.1 (see OFL.txt). It is renamed so that it never clashes with the original.",
+        "License 1.1 (see OFL.txt). It is renamed so that it never clashes with the original.".replace(*_cc0(cfg)),
         "",
         "## Changelog",
         "",
@@ -572,7 +593,7 @@ def write_fontlog_multi(cfg, out_dir, results):
         "",
         f"{cfg['new_family_name']} is a modified version of **{cfg['family_name']}** "
         f"v{'/'.join(vers)} ({cfg.get('upstream', '')}), released under the SIL Open Font "
-        "License 1.1 (see OFL.txt). It is renamed so that it never clashes with the original.",
+        "License 1.1 (see OFL.txt). It is renamed so that it never clashes with the original.".replace(*_cc0(cfg)),
         "",
     ]
     if cfg.get("license_note"):

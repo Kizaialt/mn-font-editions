@@ -1,0 +1,117 @@
+{
+ "family": "Bichmel MN",
+ "fonts": [
+  {
+   "file": "BichmelMN-Regular.ttf",
+   "source": "sources/tt2020b/TT2020StyleB-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "cyr_O",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "cyr_o",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "cyr_u",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "cyr_O",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "cyr_o",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "cyr_U",
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "cyr_u",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04E8": "cyr_O",
+    "uni04E9": "cyr_o",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "legacy_kern": true
+  }
+ ]
+}

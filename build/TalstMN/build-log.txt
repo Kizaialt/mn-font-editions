@@ -1,0 +1,33 @@
+source: sources/hooskai/HooskaiChamferedSquare-Regular.ttf (v1.100, 347 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'u041E' + bar from u041D crossbar: thickness 286.0, centre y=717.0, x 358..1506 (default)
+    uni04E8 @ default: {'bar_thickness': 286.0, 'bar_center': 717.0, 'bar_x': (358, 1506)}
+uni04E9 (U+04E9): 'u043E' + bar from u043D crossbar: thickness 286.0, centre y=717.0, x 358..1506 (default)
+    uni04E9 @ default: {'bar_thickness': 286.0, 'bar_center': 717.0, 'bar_x': (358, 1506)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 223.9 (= 0.78 x crossbar 287), angle 20 deg, x 487..1377 (62% of the crossbar), centre lines cross the stem axis at y=367.6 and y=744.7; white gaps baseline/between/crossbar = (86.7, 138.8, 121.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (789, 1075), 'T_crossbar': (1147, 1434), 'stroke_thickness': 223.9, 'thickness_ratio': 0.78, 'stroke_vertical': 238.2, 'rise': 323.6, 'angle': 20, 'stroke_x': (487, 1377), 'protrusion': 301.5, 'lower_centre_y': 367.6, 'upper_centre_y': 744.7, 'gaps': (86.7, 138.8, 121.4)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: u041E [0, 1], u043E [0, 1]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/26 look-alike pairs kern alike (Y+A -1465 vs Y+u0410 0; A+Y -257 vs u0410+Y 0; Y+O -259 vs Y+u041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from u041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from u043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from u0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from u0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from u041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from u043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from u0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from u0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 32 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from u041E (0 subtables)
+mark: uni04E9 base anchors cloned from u043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Typeface © Fonttier. 2024. All Rights Reserved' -> 'Typeface © Fonttier. 2024. All Rights Reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Hooskai Chamfered Square' -> 'Talst MN'
+name 3: 'Hooskai Chamfered Square:Version 1.100' -> 'Hooskai Chamfered Square:Version 1.100;MN0.1'
+name 4: 'Hooskai Chamfered Square' -> 'Talst MN'
+name 5: 'Version 1.100;October 15, 2024;FontCreator 15.0.0.2927 64-bit' -> 'Version 1.100;MN 0.1'
+name 6: 'HooskaiChamferedSquare' -> 'TalstMN'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\TalstMN\TalstMN-Regular.ttf

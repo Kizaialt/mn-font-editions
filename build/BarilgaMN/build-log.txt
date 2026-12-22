@@ -1,0 +1,26 @@
+source: sources/baumans/Baumans-Regular.ttf (v1.002, 315 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 88.0, centre y=350.0, x 112..666 (default)
+    uni04E8 @ default: {'bar_thickness': 88.0, 'bar_center': 350.0, 'bar_x': (112, 666)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 80.0, centre y=240.0, x 91..489 (default)
+    uni04E9 @ default: {'bar_thickness': 80.0, 'bar_center': 240.0, 'bar_x': (91, 489)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 90, x=232, down to y=-228
+    uni04AF @ default: {'stem_width': 90.0, 'stem_x': 232.0, 'descender': -228}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 68.6 (= 0.78 x crossbar 88), angle 20 deg, x 109..381 (62% of the crossbar), centre lines cross the stem axis at y=177.8 and y=397.5; white gaps baseline/between/crossbar = (91.7, 146.6, 128.3) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (198, 292), 'T_crossbar': (612, 700), 'stroke_thickness': 68.6, 'thickness_ratio': 0.78, 'stroke_vertical': 73.0, 'rise': 99.3, 'angle': 20, 'stroke_x': (109, 381), 'protrusion': 89.4, 'lower_centre_y': 177.8, 'upper_centre_y': 397.5, 'gaps': (91.7, 146.6, 128.3)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name "Baumans".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL' -> 'Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name "Baumans".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Baumans' -> 'Barilga MN'
+name 3: 'Cyreal(www.cyreal.org): Baumans: 2011' -> 'Cyreal(www.cyreal.org): Baumans: 2011;MN0.1'
+name 4: 'Baumans' -> 'Barilga MN'
+name 5: 'Version 1.002' -> 'Version 1.002;MN 0.1'
+name 6: 'Baumans-Regular' -> 'BarilgaMN-Regular'
+name 7: 'Baumans is a trademark of Cyreal (www.cyreal.org).' -> 'Barilga MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 10: 'Baumans is designed by Henadij Zarechnjuk for Cyreal.\r\rThis Font Software is licensed under the SIL Open Font License, Version 1.1. ' -> 'Barilga MN is designed by Henadij Zarechnjuk for Cyreal.\r\rThis Font Software is licensed under the SIL Open Font License, Version 1.1. '
+name 13: 'Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name "Baumans".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Baumans' -> 'Barilga MN'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\BarilgaMN\BarilgaMN-Regular.ttf

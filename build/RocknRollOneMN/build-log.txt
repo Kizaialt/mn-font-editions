@@ -1,0 +1,32 @@
+source: sources/rocknrollone/RocknRollOne-Regular-prop.ttf (v1.100, 9287 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 112.5, centre y=390.5, x 121..683 (default)
+    uni04E8 @ default: {'bar_thickness': 112.5, 'bar_center': 390.5, 'bar_x': (121, 683)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 101.0, centre y=278.0, x 110..539 (default)
+    uni04E9 @ default: {'bar_thickness': 101.0, 'bar_center': 278.0, 'bar_x': (110, 539)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 125, x=293, down to y=-212
+    uni04AF @ default: {'stem_width': 124.7, 'stem_x': 293.4, 'descender': -212}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 75.4 (= 0.78 x crossbar 97), angle 20 deg, x 126..503 (62% of the crossbar), centre lines cross the stem axis at y=190.2 and y=421.9; white gaps baseline/between/crossbar = (94.6, 151.4, 132.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (246, 383), 'T_crossbar': (663, 760), 'stroke_thickness': 75.4, 'thickness_ratio': 0.78, 'stroke_vertical': 80.3, 'rise': 137.0, 'angle': 20, 'stroke_x': (126, 503), 'protrusion': 119.8, 'lower_centre_y': 190.2, 'upper_centre_y': 421.9, 'gaps': (94.6, 151.4, 132.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/2 look-alike pairs kern alike (Y+A -70 vs Y+uni0410 0; A+Y -110 vs uni0410+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 5 explicit pairs in a new first subtable of lookup 4
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2020 The RocknRoll Project Authors (https://github.com/fontworks-fonts/RocknRoll)' -> 'Copyright 2020 The RocknRoll Project Authors (https://github.com/fontworks-fonts/RocknRoll). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'RocknRoll One' -> 'RocknRoll One MN'
+name 3: '1.100;FWKS;RocknRollOne-Regular' -> '1.100;MN0.2;FWKS;RocknRollOneMN-Regular'
+name 4: 'RocknRoll One Regular' -> 'RocknRoll One MN Regular'
+name 5: 'Version 1.100' -> 'Version 1.100;MN 0.2'
+name 6: 'RocknRollOne-Regular' -> 'RocknRollOneMN-Regular'
+saved build\RocknRollOneMN\RocknRollOneMN-Regular.ttf

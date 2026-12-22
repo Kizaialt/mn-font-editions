@@ -1,0 +1,25 @@
+source: sources/znikomit/ZnikomitNo25.ttf (v0.560, 776 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 25, x=615, down to y=-480
+    uni04AF @ default: {'stem_width': 25.0, 'stem_x': 615.3, 'descender': -480}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 15.6 (= 0.78 x crossbar 20), angle 20 deg, x 267..1048 (62% of the crossbar), centre lines cross the stem axis at y=446.1 and y=935.7; white gaps baseline/between/crossbar = (295.6, 473.0, 413.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (645, 670), 'T_crossbar': (1500, 1520), 'stroke_thickness': 15.6, 'thickness_ratio': 0.78, 'stroke_vertical': 16.6, 'rise': 284.3, 'angle': 20, 'stroke_x': (267, 1048), 'protrusion': 378.1, 'lower_centre_y': 446.1, 'upper_centre_y': 935.7, 'gaps': (295.6, 473.0, 413.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/25 look-alike pairs kern alike (Y+A -238 vs Y+afii10017 0; A+Y -240 vs afii10017+Y 0; Y+O -74 vs Y+afii10032 0)); mode auto
+kern: uni04AE as 1st glyph cloned from afii10037 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (1 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from afii10037 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 31 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE+four capped: T+four -> per-master values [-53]
+kern: uni20AE digit/punctuation pairs from T: 20 explicit pairs in a new first subtable of lookup 1
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge.\n' -> 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Znikomit No25' -> 'Nimgen MN'
+name 3: 'Gluk : ZnikomitNo25 : 22-11-2012' -> 'Gluk : ZnikomitNo25 : 22-11-2012;MN0.1'
+name 4: 'Znikomit No25' -> 'Nimgen MN'
+name 5: 'Version 0.56 ' -> 'Version 0.56;MN 0.1'
+name 6: 'ZnikomitNo25-Regular' -> 'NimgenMN-Regular'
+name 13: 'Copyright (c) 2011, gluk (www.glukfonts.pl|gluksza@wp.pl),\nwith Reserved Font Name Znikomit.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at:\nhttp://scripts.sil.org/OFL\n' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\NimgenMN\NimgenMN-Regular.ttf

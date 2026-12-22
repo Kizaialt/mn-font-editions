@@ -510,7 +510,8 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
         print(f"     names {os.path.basename(p)}: {line}")
         fam = nm.getDebugName(16) or nm.getDebugName(1)
         check(fam.startswith(cfg["new_family_name"]), f"{os.path.basename(p)} family name '{fam}'")
-        check("Open Font License" in (nm.getDebugName(13) or ""), f"{os.path.basename(p)} OFL licence string kept")
+        kind = cfg.get("license_kind", "Open Font License")
+        check(kind in (nm.getDebugName(13) or ""), f"{os.path.basename(p)} {'OFL' if kind != 'CC0' else kind} licence string kept")
         check(note in (nm.getDebugName(0) or ""), f"{os.path.basename(p)} copyright note")
 
 

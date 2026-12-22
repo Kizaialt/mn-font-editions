@@ -1,0 +1,32 @@
+source: sources/bananabrick/BBrick.ttf (v4.000, 524 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 113.6, centre y=319.5, x 142..557 (default)
+    uni04E8 @ default: {'bar_thickness': 113.6, 'bar_center': 319.5, 'bar_x': (142, 557)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 113.6, centre y=319.5, x 142..557 (default)
+    uni04E9 @ default: {'bar_thickness': 113.6, 'bar_center': 319.5, 'bar_x': (142, 557)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 115.7 (= 0.58 x crossbar 199), angle 15.0 deg, x 149..540 (62% of the crossbar), centre lines cross the stem axis at y=136.2 and y=294.3; white gaps baseline/between/crossbar = (24.0, 38.3, 33.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (240, 449), 'T_crossbar': (440, 639), 'stroke_thickness': 115.7, 'thickness_ratio': 0.581, 'stroke_vertical': 119.8, 'rise': 104.7, 'angle': 15.0, 'stroke_x': (149, 540), 'protrusion': 90.8, 'lower_centre_y': 136.2, 'upper_centre_y': 294.3, 'gaps': (24.0, 38.3, 33.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Banana Brick. Copyright (c) 2011 by artmaker. All rights reserved.' -> 'Banana Brick. Copyright (c) 2011 by artmaker. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Banana Brick' -> 'Banana Brick MN'
+name 3: 'AnnaPocius: Banana Brick: 2011' -> 'AnnaPocius: Banana Brick: 2011;MN0.1'
+name 4: 'Banana Brick' -> 'Banana Brick MN'
+name 5: 'Version 4.000 2011 initial release' -> 'Version 4.000;MN 0.1'
+name 6: 'BananaBrick' -> 'BananaBrickMN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\BananaBrickMN\BananaBrickMN-Regular.ttf

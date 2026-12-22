@@ -1,0 +1,32 @@
+source: sources/coddyround/CoddyRound-Regular.ttf (v2.001, 451 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 262.0, centre y=717.0, x 236..1526 (default)
+    uni04E8 @ default: {'bar_thickness': 262.0, 'bar_center': 717.0, 'bar_x': (236, 1526)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 255.0, centre y=540.5, x 230..1168 (default)
+    uni04E9 @ default: {'bar_thickness': 255.0, 'bar_center': 540.5, 'bar_x': (230, 1168)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,-353)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 202.8 (= 0.78 x crossbar 260), angle 20 deg, x 308..1180 (62% of the crossbar), centre lines cross the stem axis at y=372.9 and y=758.6; white gaps baseline/between/crossbar = (106.2, 169.9, 148.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (614, 874), 'T_crossbar': (1174, 1434), 'stroke_thickness': 202.8, 'thickness_ratio': 0.78, 'stroke_vertical': 215.8, 'rise': 317.5, 'angle': 20, 'stroke_x': (308, 1180), 'protrusion': 306.2, 'lower_centre_y': 372.9, 'upper_centre_y': 758.6, 'gaps': (106.2, 169.9, 148.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (7/8 look-alike pairs kern alike (Y+n -8 vs Y+uni043D 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (28 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (13 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (65 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (3 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (32 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (74 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (18 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (58 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 44 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2026 The Coddy Round Project Authors (https://github.com/coddytech/coddy-round)' -> 'Copyright 2026 The Coddy Round Project Authors (https://github.com/coddytech/coddy-round). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Coddy Round' -> 'Coddy Round MN'
+name 3: '2.001;CODY;CoddyRound-Regular' -> '2.001;MN0.1;CODY;CoddyRoundMN-Regular'
+name 4: 'Coddy Round Regular' -> 'Coddy Round MN Regular'
+name 5: 'Version 2.001' -> 'Version 2.001;MN 0.1'
+name 6: 'CoddyRound-Regular' -> 'CoddyRoundMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\CoddyRoundMN\CoddyRoundMN-Regular.ttf

@@ -412,6 +412,16 @@ def add_gap_lookup(font, script, pairs, log, label):
                     fr.Feature.LookupCount = len(fr.Feature.LookupListIndex)
 
 
+def map_alternate(font, base, alt, new, new_alt):
+    """Every single substitution base -> alt also does new -> new_alt."""
+    n = 0
+    for _, _, st in _subtables(font["GSUB"].table, {1}):
+        if st.mapping.get(base) == alt:
+            st.mapping[new] = new_alt
+            n += 1
+    return n
+
+
 def lookalike_kerning(font, new, spec, log):
     """Ү-style kerning: partners that have a Latin look-alike get the Latin
     twin's value with that look-alike (Ү+е = Y+e, А+Ү = A+Y ...), both as
@@ -435,6 +445,8 @@ def lookalike_kerning(font, new, spec, log):
                 continue
             cands = [(v, v.replace(gc, gl, 1) if v != gc else gl) for v in
                      (_variants(font, gc) if c == l else [gc])]
+            if spec.get("with_alternates") and c != l:      # connected scripts: о.alt2 at a word end kerns like o too
+                cands += [(v, gl) for v in font.getGlyphOrder() if v.startswith(gc + ".alt")]
             gl_alts = feature_variation_alts(font, gl)
             for ga in feature_variation_alts(font, gc):
                 cands.append((ga, gl_alts[0] if gl_alts else gl))

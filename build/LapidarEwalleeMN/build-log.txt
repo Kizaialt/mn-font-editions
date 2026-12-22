@@ -1,0 +1,41 @@
+source: sources/lapidar/LapidarEwallee[wght].ttf (v1.000, 225 glyphs, variable)
+masters (normalized): default, wght=+0.599976, wght=+1
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 32.0, centre y=350.0, x 85..731 (default)
+    uni04E8 @ default: {'bar_thickness': 32.0, 'bar_center': 350.0, 'bar_x': (85, 731)}
+    uni04E8 @ {'wght': 0.599976}: {'bar_thickness': 44.0, 'bar_center': 350.0, 'bar_x': (113, 799)}
+    uni04E8 @ {'wght': 1.0}: {'bar_thickness': 54.0, 'bar_center': 350.0, 'bar_x': (138, 860)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 30.0, centre y=235.0, x 76..448 (default)
+    uni04E9 @ default: {'bar_thickness': 30.0, 'bar_center': 235.0, 'bar_x': (76, 448)}
+    uni04E9 @ {'wght': 0.599976}: {'bar_thickness': 41.0, 'bar_center': 235.0, 'bar_x': (102, 508)}
+    uni04E9 @ {'wght': 1.0}: {'bar_thickness': 50.0, 'bar_center': 235.0, 'bar_x': (126, 562)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' + an overlapping straight stem with a foot serif, width and depth from uni0440
+    uni04AF @ default: {'stem_width': 74.3, 'stem_x': 285.2, 'descender': -230}
+    uni04AF @ {'wght': 0.599976}: {'stem_width': 118.4, 'stem_x': 323.5, 'descender': -230}
+    uni04AF @ {'wght': 1.0}: {'stem_width': 158.6, 'stem_x': 358.8, 'descender': -230}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 34.0 (= 1.00 x crossbar 34), angle 20 deg, x 145..495 (62% of the crossbar), centre lines cross the stem axis at y=198.3 and y=421.0; white gaps baseline/between/crossbar = (116.6, 186.5, 163.2) (default)
+uni20AE (U+20AE): heaviest master (wght=+1, heavy rule): thickness 34.8 (0.621 x crossbar), 19.75 deg, x 176..608 (protrudes 132.3 past the stem), gaps (76.2, 169.4, 169.4); family internal gaps {'e': 141.2} -> rule minimum 169.4
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (281, 359), 'T_crossbar': (666, 700), 'stroke_thickness': 34.0, 'thickness_ratio': 1.0, 'stroke_vertical': 36.2, 'rise': 127.3, 'angle': 20, 'stroke_x': (145, 495), 'protrusion': 135.8, 'lower_centre_y': 198.3, 'upper_centre_y': 421.0, 'gaps': (116.6, 186.5, 163.2)}
+    uni20AE @ {'wght': 0.599976}: {'mode': 'solver', 'T_stem': (296, 420), 'T_crossbar': (654, 700), 'stroke_thickness': 35.9, 'thickness_ratio': 0.78, 'stroke_vertical': 38.2, 'rise': 143.1, 'angle': 20, 'stroke_x': (162, 555), 'protrusion': 134.2, 'lower_centre_y': 199.3, 'upper_centre_y': 411.3, 'gaps': (108.6, 173.8, 152.1)}
+    uni20AE @ {'wght': 1.0}: {'mode': 'heavy rule', 'T_stem': (309, 475), 'T_crossbar': (644, 700), 'stroke_thickness': 34.8, 'thickness_ratio': 0.621, 'stroke_vertical': 37.0, 'rise': 154.9, 'angle': 19.75, 'stroke_x': (176, 608), 'protrusion': 132.3, 'lower_centre_y': 172.2, 'upper_centre_y': 378.6, 'gaps': (76.2, 169.4, 169.4), 'family_gaps': {'e': 141.2}, 'min_internal_gap': 169.4}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], uni041D [0], uni041E [0, 1], uni043D [0], uni043E [0, 1], uni0440 [0, 1], v [0]
+kern: uni04AE: Latin/Cyrillic kerning shared = True (9/9 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 4 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2026 Ewallee' -> 'Copyright 2026 Ewallee. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Lapidar-Ewallee' -> 'Lapidar Ewallee MN'
+name 3: 'LapidarEwallee-VF 0.600' -> 'LapidarEwallee-VF 0.600;MN0.1'
+name 4: 'Lapidar-Ewallee Variable' -> 'Lapidar Ewallee MN Variable'
+name 5: 'Version 0.600' -> 'Version 0.600;MN 0.1'
+saved build\LapidarEwalleeMN\LapidarEwalleeMN-Regular.ttf

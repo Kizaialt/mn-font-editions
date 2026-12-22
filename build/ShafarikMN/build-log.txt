@@ -1,0 +1,32 @@
+source: sources/shafarik/Shafarik-Regular.ttf (v1.002, 1816 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' merged with a bar (union): thickness 156, centre y=328, x 55..520
+    uni04E8 @ default: {'bar_thickness': 156.0, 'bar_center': 327.5, 'bar_x': (55, 520)}
+uni04E9 (U+04E9): 'afii10080' merged with a bar (union): thickness 86, centre y=228, x 47..418
+    uni04E9 @ default: {'bar_thickness': 85.5, 'bar_center': 227.5, 'bar_x': (47, 418)}
+uni04AE (U+04AE): 'afii10148' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 130, x=291
+    uni04AE @ default: {'stem_width': 130, 'stem_x': 290.9, 'split': 0.45}
+uni04AF (U+04AF): 'afii10196' merged with a straight stem (union) from afii10082: width 92, x=186, down to y=-271
+    uni04AF @ default: {'stem_width': 92, 'stem_x': 185.8, 'descender': -271}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 30.1 (= 0.77 x crossbar 39), angle 20 deg, x 136..488 (62% of the crossbar), centre lines cross the stem axis at y=184.9 and y=384.6; white gaps baseline/between/crossbar = (104.8, 167.7, 146.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (265, 359), 'T_crossbar': (611, 650), 'stroke_thickness': 30.1, 'thickness_ratio': 0.78, 'stroke_vertical': 32.0, 'rise': 128.2, 'angle': 20, 'stroke_x': (136, 488), 'protrusion': 129.1, 'lower_centre_y': 184.9, 'upper_centre_y': 384.6, 'gaps': (104.8, 167.7, 146.8)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (1 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (2 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2025 The Shafarik Project Authors (https://github.com/slavonic/Shafarik.git)' -> 'Copyright 2025 The Shafarik Project Authors (https://github.com/slavonic/Shafarik.git). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Shafarik' -> 'Shafarik MN'
+name 3: '1.002;    ;Shafarik-Regular' -> '1.002;MN0.1;    ;ShafarikMN-Regular'
+name 4: 'Shafarik Regular' -> 'Shafarik MN Regular'
+name 5: 'Version 1.002; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 1.002;MN 0.1'
+name 6: 'Shafarik-Regular' -> 'ShafarikMN-Regular'
+saved build\ShafarikMN\ShafarikMN-Regular.ttf

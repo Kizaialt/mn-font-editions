@@ -1,0 +1,19 @@
+source: sources/pustopin/PustoPin-Regular.ttf (v0.008, 186 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 160.0, centre y=350.0, x 150..627 (default)
+    uni04E8 @ default: {'bar_thickness': 160.0, 'bar_center': 350.0, 'bar_x': (150, 627)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 160.0, centre y=350.0, x 150..627 (default)
+    uni04E9 @ default: {'bar_thickness': 160.0, 'bar_center': 350.0, 'bar_x': (150, 627)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 124.8 (= 0.78 x crossbar 160), angle 20 deg, x 139..479 (62% of the crossbar), centre lines cross the stem axis at y=165.9 and y=359.0; white gaps baseline/between/crossbar = (37.7, 60.4, 52.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (219, 399), 'T_crossbar': (540, 700), 'stroke_thickness': 124.8, 'thickness_ratio': 0.78, 'stroke_vertical': 132.8, 'rise': 123.4, 'angle': 20, 'stroke_x': (139, 479), 'protrusion': 79.6, 'lower_centre_y': 165.9, 'upper_centre_y': 359.0, 'gaps': (37.7, 60.4, 52.8)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright © 2026 Pustota (peter@pustota.name), with Reserved Font Name "Pusto Pin".' -> 'Copyright © 2026 Pustota (peter@pustota.name), with Reserved Font Name "Pusto Pin". Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Pusto Pin' -> 'Tovch MN'
+name 3: '0.008;UKWN;PustoPin-Regular' -> '0.008;MN0.1;UKWN;TovchMN-Regular'
+name 4: 'Pusto Pin Regular' -> 'Tovch MN Regular'
+name 5: 'Version 0.008;Glyphs 4.1.1 (4108)' -> 'Version 0.008;MN 0.1'
+name 6: 'PustoPin-Regular' -> 'TovchMN-Regular'
+name 16: 'Pusto Pin' -> 'Tovch MN'
+saved build\TovchMN\TovchMN-Regular.ttf

@@ -1,0 +1,18 @@
+source: sources/fivebyseven/5by7.ttf (v1.000, 400 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's own dot grid
+uni04E9 (U+04E9): set on the font's own dot grid
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's own dot grid
+uni20AE (U+20AE): set on the font's own dot grid
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2013 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2013 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: '5by7' -> 'Tsegen MN'
+name 3: 'pyrs: 5by7: ' -> 'pyrs: 5by7: ;MN0.1'
+name 4: '5by7' -> 'Tsegen MN'
+name 6: '5by7' -> 'TsegenMN'
+name 7: '5by7 is a trademark of Peter Wiegel.' -> 'Tsegen MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 18: '5by7' -> 'Tsegen MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\TsegenMN\TsegenMN-Regular.ttf

@@ -1,0 +1,38 @@
+source: sources/ambidexter/Ambidexter_Regular.ttf (v1.000, 410 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' merged with a bar (union): thickness 134, centre y=350, x 36..623
+    uni04E8 @ default: {'bar_thickness': 134.2, 'bar_center': 350.0, 'bar_x': (36, 623)}
+uni04E9 (U+04E9): 'uni043E' merged with a bar (union): thickness 124, centre y=250, x 36..456
+    uni04E9 @ default: {'bar_thickness': 124.0, 'bar_center': 250.0, 'bar_x': (36, 456)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 125, x=313
+    uni04AE @ default: {'stem_width': 125, 'stem_x': 313.3, 'split': 0.45}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 100, x=241, down to y=-285
+    uni04AF @ default: {'stem_width': 100, 'stem_x': 241.2, 'descender': -285}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 42.5 (= 0.77 x crossbar 55), angle 20 deg, x 183..641 (62% of the crossbar), centre lines cross the stem axis at y=208.3 and y=417.1; white gaps baseline/between/crossbar = (102.2, 163.5, 143.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (343, 481), 'T_crossbar': (666, 721), 'stroke_thickness': 42.5, 'thickness_ratio': 0.78, 'stroke_vertical': 45.3, 'rise': 167.0, 'angle': 20, 'stroke_x': (183, 641), 'protrusion': 160.5, 'lower_centre_y': 208.3, 'upper_centre_y': 417.1, 'gaps': (102.2, 163.5, 143.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (5/16 look-alike pairs kern alike (V+A -128 vs V+uni0410 0; A+V -142 vs uni0410+V 0; V+O -80 vs V+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (51 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (50 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (59 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (17 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (57 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (105 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (38 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (12 pair records/classes)
+kern: uni04AE look-alike pairs from V: 27 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 20 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © 2021, Egor Belozerov. All rights reserved.' -> 'Copyright © 2021, Egor Belozerov. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Ambidexter' -> 'Khosgar MN'
+name 3: 'ParaTypeLtd: Ambidexter: 2021' -> 'ParaTypeLtd: Ambidexter: 2021;MN0.1'
+name 4: 'Ambidexter' -> 'Khosgar MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Ambidexter' -> 'KhosgarMN'
+name 10: 'Ambidexter is an experimental display italic typeface with two irregular tilt axes. It is based on a broad-nib pen writing, which has gone beyond the plane into the  tridimensional world. High contrast, unusual character shapes, a combination of sharp corners and smooth curves altogether create a subtle harmony of disorder. The typeface is good for wise tattoos, catchy headlines, freedom-loving posters, and any other witty but evasive statements.' -> 'Khosgar MN is an experimental display italic typeface with two irregular tilt axes. It is based on a broad-nib pen writing, which has gone beyond the plane into the  tridimensional world. High contrast, unusual character shapes, a combination of sharp corners and smooth curves altogether create a subtle harmony of disorder. The typeface is good for wise tattoos, catchy headlines, freedom-loving posters, and any other witty but evasive statements.'
+name 12: 'http://ambidexter.fun/' -> 'http://Khosgar MN.fun/'
+name 13: 'http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+removed DSIG (a digital signature is invalid after any modification)
+saved build\KhosgarMN\KhosgarMN-Regular.ttf

@@ -1,0 +1,29 @@
+source: sources/kjv1611/KJV1611.ttf (v3.500, 841 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): 'uni043E' merged with a bar (union): thickness 100, centre y=314, x 56..460
+    uni04E9 @ default: {'bar_thickness': 100.0, 'bar_center': 313.5, 'bar_x': (56, 460)}
+uni04AE (U+04AE): put together from 1 parts
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 88.1 (= 0.78 x crossbar 113), angle 20 deg, x 234..867 (62% of the crossbar), centre lines cross the stem axis at y=180.8 and y=373.0; white gaps baseline/between/crossbar = (61.5, 98.5, 86.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (326, 775), 'T_crossbar': (621, 734), 'stroke_thickness': 88.1, 'thickness_ratio': 0.78, 'stroke_vertical': 93.8, 'rise': 230.6, 'angle': 20, 'stroke_x': (234, 867), 'protrusion': 92.8, 'lower_centre_y': 180.8, 'upper_centre_y': 373.0, 'gaps': (61.5, 98.5, 86.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (4/4 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (2 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (2 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (2 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018, Fredrick R. Brennan <copypaste@kittens.ph>\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.' -> 'Copyright (c) 2018, Fredrick R. Brennan <copypaste@kittens.ph>\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'KJV1611' -> 'KJV1611 MN'
+name 3: 'FontForge 2.0 : KJV 1611 : 14-3-2019' -> 'FontForge 2.0 : KJV 1611 : 14-3-2019;MN0.1'
+name 5: 'Version 003.5' -> 'Version 003.5;MN 0.1'
+name 6: 'KJV1611' -> 'KJV1611MN'
+saved build\KJV1611MN\KJV1611MN-Regular.ttf

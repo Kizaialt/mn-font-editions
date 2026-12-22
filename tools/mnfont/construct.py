@@ -832,6 +832,21 @@ def build_barred_o_union(gs, locs, name, spec):
     return b
 
 
+def _stem(c, w, y_bot, y_top, y_ref, spec):
+    """Straight stem of width w through x=c at y_ref: a rectangle, or for cursive fonts without an
+    italic angle slanted by `stem_slant` (tan of the pen slant) and with a `round_end`."""
+    ks = spec.get("stem_slant", 0.0)
+    if not (ks or spec.get("round_end")):
+        return [[rect(c - w / 2, y_bot, c + w / 2, y_top)]]
+    r = w / 2 * math.cos(math.atan(ks))       # half the stroke, measured across it
+    yb = y_bot + r if spec.get("round_end") else y_bot
+    xa = lambda y: c + (y - y_ref) * ks       # noqa: E731
+    parts = [[[(xa(yb) - w / 2, yb, True), (xa(y_top) - w / 2, y_top, True), (xa(y_top) + w / 2, y_top, True), (xa(yb) + w / 2, yb, True)]]]
+    if spec.get("round_end"):
+        parts.append([_dot(xa(yb), yb, r)])
+    return parts
+
+
 def build_v_stem_union(gs, locs, name, spec):
     """ү = the font's v merged with a straight stem under its vertex.  Stem width and
     depth from stem_ref (p / р: the ink run half-way down its descender), centred on
@@ -853,24 +868,38 @@ def build_v_stem_union(gs, locs, name, spec):
     c = sum(nearest_interval(iv, (vx0 + vx1) / 2)) / 2 if iv else (vx0 + vx1) / 2
     c += spec.get("stem_shift", 0.0)
     top = vy0 + spec.get("join_ratio", 0.2) * (vy1 - vy0)
-    ks = spec.get("stem_slant", 0.0)          # cursive fonts without an italic angle: tan of the pen slant
-    if ks or spec.get("round_end"):
-        r = w / 2 * math.cos(math.atan(ks))   # half the stroke, measured across it
-        yb = dy + r if spec.get("round_end") else dy
-        xa = lambda y: c + (y - vy0) * ks     # noqa: E731
-        parts = [[[(xa(yb) - w / 2, yb, True), (xa(top) - w / 2, top, True), (xa(top) + w / 2, top, True), (xa(yb) + w / 2, yb, True)]]]
-        if spec.get("round_end"):
-            ro = r / math.cos(math.pi / 8)
-            parts.append([[(xa(yb) + (r if i % 2 == 0 else ro) * math.cos(-i * math.pi / 8),
-                            yb + (r if i % 2 == 0 else ro) * math.sin(-i * math.pi / 8), i % 2 == 0) for i in range(16)]])
-        merged = _union(v, *parts)
-    else:
-        merged = _union(v, [rect(c - w / 2, dy, c + w / 2, top)])
+    merged = _union(v, *_stem(c, w, dy, top, vy0, spec))
     b = Built(name, "simple", metrics_base=base)
     b.shapes[()] = round_shape([reslant(c, k_sl) for c in merged])
     b.measurements[()] = dict(stem_width=round(w, 1), stem_x=round(c, 1), descender=round(dy))
     b.notes.append(f"'{base}' merged with a straight stem (union) from {stem_ref}: width {round(w)}, "
                    f"x={round(c)}, down to y={round(dy)}")
+    return b
+
+
+def build_v_stem_serif(gs, locs, name, spec):
+    """ү for variable fonts whose v has curved sides (inscriptional serifs): v plus an overlapping
+    stem of р's width and depth with р's small foot serif, the same points at every master."""
+    base, stem_ref = spec["base"], spec["stem_ref"]
+    b = Built(name, "simple", metrics_base=base, overlap=True)
+    for loc in locs:
+        v = gs.shape(base, loc)
+        vx0, vy0, vx1, vy1 = bounds(v)
+        (sl, sr), dy = measure_descender_stem(gs, stem_ref, loc)
+        w = (sr - sl) * spec.get("width_ratio", 1.0)
+        s, t = spec.get("serif", 0.35) * w, spec.get("serif_height", 9)
+        for i in range(2, 60):          # the stem ends where v has become as wide as it: no shoulders
+            top = vy0 + i / 100 * (vy1 - vy0)
+            iv = ink_intervals(v, top, axis=1)
+            if iv and iv[-1][1] - iv[0][0] >= w:
+                break
+        c = (iv[0][0] + iv[-1][1]) / 2
+        l, r = c - w / 2, c + w / 2
+        foot = [(l - s, dy, True), (l - s, dy + t, True), (l, dy + 3.2 * t, True), (l, top, True),
+                (r, top, True), (r, dy + 3.2 * t, True), (r + s, dy + t, True), (r + s, dy, True)]
+        b.shapes[loc_key(loc)] = round_shape(v + [foot])
+        b.measurements[loc_key(loc)] = dict(stem_width=round(w, 1), stem_x=round(c, 1), descender=round(dy))
+    b.notes.append(f"'{base}' + an overlapping straight stem with a foot serif, width and depth from {stem_ref}")
     return b
 
 
@@ -900,7 +929,8 @@ def build_y_from_v_stem(gs, locs, name, spec):
     w = w or 0.12 * (x1 - x0)
     iv = ink_intervals(raised, bottom + 0.03 * hgt, axis=1)
     c = sum(nearest_interval(iv, (x0 + x1) / 2)) / 2 if iv else (x0 + x1) / 2
-    merged = _union(raised, [rect(c - w / 2, y0, c + w / 2, bottom + spec.get("join_ratio", 0.12) * hgt)])
+    c += spec.get("stem_shift", 0.0)
+    merged = _union(raised, *_stem(c, w, y0, bottom + spec.get("join_ratio", 0.12) * hgt, bottom, spec))
     b = Built(name, "simple", metrics_base=base)
     b.shapes[()] = round_shape([reslant(c, k_sl) for c in merged])
     b.measurements[()] = dict(stem_width=round(w, 1), stem_x=round(c, 1), split=split)
@@ -946,11 +976,71 @@ def build_pixel_map(gs, locs, name, spec):
     return b
 
 
+def _dot(cx, cy, r):
+    """Circle as 8 on-curve points with quadratic off-curve points between them, clockwise."""
+    pts = []
+    k = 1 / math.cos(math.pi / 8)
+    for i in range(16):
+        a = math.pi / 2 - i * math.pi / 8
+        q = r * (k if i % 2 else 1)
+        pts.append((cx + q * math.cos(a), cy + q * math.sin(a), i % 2 == 0))
+    return pts
+
+
+def build_parts(gs, locs, name, spec):
+    """Fonts the measured builders do not fit (textured, dotted, blackletter): the letter is
+    put together from listed parts and merged.  `base` gives the advance; `keep_base` (default
+    true) also gives the first shape.  Parts, in font units:
+      {"glyph": n, "fit": [x0, y0, x1, y1], "rotate": deg}   another glyph's outline stretched to
+                                                            the box (null = keep that size), then turned
+      {"poly": [[x, y], ...]}                               a polygon
+      {"dots": ["#..#", ...], "px": p, "top": y, "left": x, "r": r}   a dot matrix
+    `holes`: polygons cut out of the result."""
+    _static_only(locs, name, "parts")
+    base = spec["base"]
+    shapes = [gs.shape(base, {})] if spec.get("keep_base", True) else []
+    for q in spec["parts"]:
+        if "glyph" in q:
+            sh = gs.shape(q["glyph"], {})
+            x0, y0, x1, y1 = bounds(sh)
+            f = [v if v is not None else d for v, d in zip(q["fit"], (None, None, None, None))]
+            fx0, fy0, fx1, fy1 = f
+            w = (fx1 - fx0) if fx1 is not None else (x1 - x0)
+            h = (fy1 - fy0) if fy1 is not None else (y1 - y0)
+            sx, sy = w / (x1 - x0), h / (y1 - y0)
+            sh = [[(fx0 + (x - x0) * sx, fy0 + (y - y0) * sy, on) for x, y, on in c] for c in sh]
+            a = math.radians(q.get("rotate", 0))
+            if a:
+                cx, cy = fx0 + w / 2, fy0 + h / 2
+                sh = [[(cx + (x - cx) * math.cos(a) - (y - cy) * math.sin(a), cy + (x - cx) * math.sin(a) + (y - cy) * math.cos(a), on)
+                       for x, y, on in c] for c in sh]
+            shapes.append(sh)
+        elif "poly" in q:
+            c = [(x, y, True) for x, y in q["poly"]]
+            area = sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))
+            shapes.append([c if area < 0 else c[::-1]])
+        else:
+            px, r = q["px"], q["r"]
+            shapes.append([_dot(q["left"] + (x + .5) * px, q["top"] - (y + .5) * px, r)
+                           for y, row in enumerate(q["dots"]) for x, ch in enumerate(row) if ch == "#"])
+    merged = _union(*shapes)
+    for q in spec.get("holes", []):            # white slots, cut out of the merged letter
+        c = [(x, y, True) for x, y in q]
+        area = sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))
+        merged.append(c if area > 0 else c[::-1])
+    b = Built(name, "simple", metrics_base=base)
+    b.shapes[()] = round_shape(merged)
+    b.notes.append(spec.get("note") or f"put together from {len(shapes)} parts" + (f" on '{base}'" if spec.get("keep_base", True) else ""))
+    return b
+
+
 BUILDERS = {
+    "parts": build_parts,
     "pixel_map": build_pixel_map,
     "y_from_v_stem": build_y_from_v_stem,
     "barred_o_union": build_barred_o_union,
     "v_stem_union": build_v_stem_union,
+    "v_stem_serif": build_v_stem_serif,
     "component": build_component,
     "barred_o": build_barred_o,
     "straight_u": build_straight_u,

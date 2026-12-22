@@ -1,0 +1,31 @@
+source: sources/shalymenovblock/ShalymenovBlock-Regular.ttf (v1.102, 834 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 120.0, centre y=400.0, x 111..387 (default)
+    uni04E8 @ default: {'bar_thickness': 120.0, 'bar_center': 400.0, 'bar_x': (111, 387)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 120.0, centre y=320.0, x 111..387 (default)
+    uni04E9 @ default: {'bar_thickness': 120.0, 'bar_center': 320.0, 'bar_x': (111, 387)}
+uni04AE (U+04AE): composite of 'uni0059' (offset 0,0)
+uni04AF (U+04AF): composite of 'uni0059' (offset 0,-160)
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'uni0054' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 93.6 (= 0.78 x crossbar 120), angle 20 deg, x 117..331 (62% of the crossbar), centre lines cross the stem axis at y=189.5 and y=450.2; white gaps baseline/between/crossbar = (100.7, 161.1, 140.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (164, 284), 'T_crossbar': (680, 800), 'stroke_thickness': 93.6, 'thickness_ratio': 0.78, 'stroke_vertical': 99.6, 'rise': 78.1, 'angle': 20, 'stroke_x': (117, 331), 'protrusion': 47.3, 'lower_centre_y': 189.5, 'upper_centre_y': 450.2, 'gaps': (100.7, 161.1, 140.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (24/26 look-alike pairs kern alike (uni006E+uni0059 -107 vs uni043D+uni0059 -87; uni0072+uni0059 -117 vs uni0433+uni0059 -87)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0059 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0059 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from uni0059 (1 subtables)
+mark: uni04AF base anchors cloned from uni0076 (1 subtables)
+name 0: 'Copyright 2026 The Shalymenov Block Project Authors (https://github.com/alexander-shalymenov/shalymenov-block)' -> 'Copyright 2026 The Shalymenov Block Project Authors (https://github.com/alexander-shalymenov/shalymenov-block). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Shalymenov Block' -> 'Shalymenov Block MN'
+name 3: '1.102;SHAL;ShalymenovBlock-Regular' -> '1.102;MN0.1;SHAL;ShalymenovBlockMN-Regular'
+name 4: 'Shalymenov Block Regular' -> 'Shalymenov Block MN Regular'
+name 5: 'Version 1.102' -> 'Version 1.102;MN 0.1'
+name 6: 'ShalymenovBlock-Regular' -> 'ShalymenovBlockMN-Regular'
+saved build\ShalymenovBlockMN\ShalymenovBlockMN-Regular.ttf

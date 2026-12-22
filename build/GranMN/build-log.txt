@@ -1,0 +1,34 @@
+source: sources/gran/Gran-Regular.ttf (v1.000, 184 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 73.0, centre y=350.0, x 99..661 (default)
+    uni04E8 @ default: {'bar_thickness': 73.0, 'bar_center': 350.0, 'bar_x': (99, 661)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 73.0, centre y=260.0, x 99..511 (default)
+    uni04E9 @ default: {'bar_thickness': 73.0, 'bar_center': 260.0, 'bar_x': (99, 511)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 78, x=251, down to y=-170
+    uni04AF @ default: {'stem_width': 78.0, 'stem_x': 251.0, 'descender': -170}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 56.2 (= 0.78 x crossbar 72), angle 20 deg, x 140..524 (62% of the crossbar), centre lines cross the stem axis at y=191.2 and y=397.2; white gaps baseline/between/crossbar = (91.4, 146.2, 127.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (293, 371), 'T_crossbar': (625, 697), 'stroke_thickness': 56.2, 'thickness_ratio': 0.78, 'stroke_vertical': 59.8, 'rise': 139.9, 'angle': 20, 'stroke_x': (140, 524), 'protrusion': 153.2, 'lower_centre_y': 191.2, 'upper_centre_y': 397.2, 'gaps': (91.4, 146.2, 127.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (6/10 look-alike pairs kern alike (Y+p -44 vs Y+uni0440 0; Y+r -44 vs Y+uni0433 0; Y+u -44 vs Y+uni0439 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (2 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (21 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (2 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (12 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (8 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (7 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 7 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 2 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2026 The Gran Project Authors (https://github.com/ungurenko/gran-font)' -> 'Copyright 2026 The Gran Project Authors (https://github.com/ungurenko/gran-font). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Gran' -> 'Gran MN'
+name 3: 'Gran-Regular-0.3' -> 'GranMN-Regular-0.3;MN0.1'
+name 4: 'Gran Regular' -> 'Gran MN Regular'
+name 5: 'Version 0.3' -> 'Version 0.3;MN 0.1'
+name 6: 'Gran-Regular' -> 'GranMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\GranMN\GranMN-Regular.ttf

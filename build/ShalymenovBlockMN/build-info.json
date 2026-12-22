@@ -1,0 +1,247 @@
+{
+ "family": "Shalymenov Block MN",
+ "fonts": [
+  {
+   "file": "ShalymenovBlockMN-Regular.ttf",
+   "source": "sources/shalymenovblock/ShalymenovBlock-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "uni041E",
+     "components": [],
+     "tracks": [
+      "uni041E",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        7,
+        3
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        9,
+        5
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        11,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 120.0,
+       "bar_center": 400.0,
+       "bar_x": [
+        111,
+        387
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "uni043E",
+     "components": [],
+     "tracks": [
+      "uni043E",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        7,
+        3
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        9,
+        5
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        11,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 120.0,
+       "bar_center": 320.0,
+       "bar_x": [
+        111,
+        387
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "uni0059",
+     "components": [
+      "uni0059"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "composite",
+     "metrics_base": "uni0059",
+     "components": [
+      "uni0059"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "uni0054",
+     "components": [],
+     "tracks": [
+      "uni0054",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        164,
+        284
+       ],
+       "T_crossbar": [
+        680,
+        800
+       ],
+       "stroke_thickness": 93.6,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 99.6,
+       "rise": 78.1,
+       "angle": 20,
+       "stroke_x": [
+        117,
+        331
+       ],
+       "protrusion": 47.3,
+       "lower_centre_y": 189.5,
+       "upper_centre_y": 450.2,
+       "gaps": [
+        100.7,
+        161.1,
+        140.9
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "twin",
+     "base": "uni0059",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "uni0054",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "uni0059",
+    "uni04AF": "uni0076"
+   },
+   "statics": []
+  }
+ ]
+}

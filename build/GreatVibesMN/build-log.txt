@@ -1,0 +1,46 @@
+source: sources/greatvibes/GreatVibes-Regular.ttf (v1.103, 1973 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' merged with a bar (union): thickness 30, centre y=360, x 121..742
+    uni04E8 @ default: {'bar_thickness': 30, 'bar_center': 359.5, 'bar_x': (121, 742)}
+uni04E9 (U+04E9): 'uni043E' merged with a bar (union): thickness 20, centre y=176, x 92..364
+    uni04E9 @ default: {'bar_thickness': 20, 'bar_center': 175.5, 'bar_x': (92, 364)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 60, x=517
+    uni04AE @ default: {'stem_width': 60, 'stem_x': 517.4, 'split': 0.45}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 42, x=97, down to y=-273
+    uni04AF @ default: {'stem_width': 42, 'stem_x': 96.9, 'descender': -273}
+uni04E9.alt2: built like uni04E9 on 'uni043E.alt2', used by 2 contextual substitutions like it
+uni04E9.alt05: built like uni04E9 on 'uni043E.alt05', used by 1 contextual substitutions like it
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/5 look-alike pairs kern alike (V+A 74 vs V+uni0410 0; V+a -9 vs V+uni0430 0; V+e -7 vs V+uni0435 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (3 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E9.alt2 as 1st glyph cloned from uni043E.alt2 (1 pair records/class rows)
+kern: uni04E9.alt05 as 1st glyph cloned from uni043E.alt05 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (2 pair records/classes)
+kern: uni04E9.alt2 as 2nd glyph cloned from uni043E.alt2 (1 pair records/classes)
+kern: uni04E9.alt05 as 2nd glyph cloned from uni043E.alt05 (1 pair records/classes)
+kern: uni04AE look-alike pairs from V: 14 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (5 subtables)
+mark: uni04E9 base anchors cloned from uni043E (5 subtables)
+mark: uni04AE base anchors cloned from V (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+mark: uni04E9.alt2 base anchors cloned from uni043E.alt2 (5 subtables)
+mark: uni04E9.alt05 base anchors cloned from uni043E.alt05 (5 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['123:Back', '125:Back', '125:Look', '137:Back', '33:Back', '82:Back', '86:Back', '89:Look']
+GSUB context: uni04E9 added beside uni043E in lookups ['106:Back', '114:Look', '121:Back', '125:Back', '125:Look', '139:Back', '139:Look', '141:Look', '145:Back', '89:Look']
+GSUB context: uni04AE added beside uni0423 in lookups ['123:Back', '125:Back', '125:Look', '33:Back', '82:Back', '86:Back', '89:Look', '93:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['112:Look', '116:Look', '121:Back', '125:Back', '125:Look', '131:Look', '89:Look', '93:Back']
+GSUB context: uni04E9.alt2 added beside uni043E.alt2 in lookups ['106:Back', '123:Back', '125:Back', '125:Look', '89:Look']
+GSUB context: uni04E9.alt05 added beside uni043E.alt05 in lookups ['125:Back', '125:Look', '89:Look', '97:Back']
+name 0: 'Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)' -> 'Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes). Mongolian additions (Ө ө Ү ү) 2026, Font Shuugch project.'
+name 1: 'Great Vibes' -> 'Great Vibes MN'
+name 3: '1.103;GOOG;GreatVibes-Regular' -> '1.103;MN0.1;GOOG;GreatVibesMN-Regular'
+name 4: 'Great Vibes Regular' -> 'Great Vibes MN Regular'
+name 5: 'Version 1.103; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 1.103;MN 0.1'
+name 6: 'GreatVibes-Regular' -> 'GreatVibesMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\GreatVibesMN\GreatVibesMN-Regular.ttf

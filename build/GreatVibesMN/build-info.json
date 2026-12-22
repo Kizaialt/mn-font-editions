@@ -1,0 +1,148 @@
+{
+ "family": "Great Vibes MN",
+ "fonts": [
+  {
+   "file": "GreatVibesMN-Regular.ttf",
+   "source": "sources/greatvibes/GreatVibes-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "uni041E",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "bar_thickness": 30,
+       "bar_center": 359.5,
+       "bar_x": [
+        121,
+        742
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "uni043E",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "bar_thickness": 20,
+       "bar_center": 175.5,
+       "bar_x": [
+        92,
+        364
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "simple",
+     "metrics_base": "V",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 60,
+       "stem_x": 517.4,
+       "split": 0.45
+      }
+     }
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 42,
+       "stem_x": 96.9,
+       "descender": -273
+      }
+     }
+    }
+   },
+   "alts": {
+    "uni04E9.alt2": "uni04E9",
+    "uni04E9.alt05": "uni04E9"
+   },
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "uni0423",
+     "lookalike": {
+      "latin_twin": "V",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      },
+      "with_alternates": true
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    },
+    "uni04E9.alt2": {
+     "mode": "clone",
+     "base": "uni043E.alt2",
+     "lookalike": null
+    },
+    "uni04E9.alt05": {
+     "mode": "clone",
+     "base": "uni043E.alt05",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "V",
+    "uni04AF": "v",
+    "uni04E9.alt2": "uni043E.alt2",
+    "uni04E9.alt05": "uni043E.alt05"
+   },
+   "statics": []
+  }
+ ]
+}
