@@ -34,6 +34,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
+import tighten  # noqa: E402
 from fontTools.ttLib import TTFont  # noqa: E402
 from fontTools.pens.recordingPen import RecordingPointPen, DecomposingRecordingPointPen  # noqa: E402
 
@@ -136,8 +137,8 @@ def verify_respaced(cfg, tag, new, orig):
             if new["hmtx"][g][0] == orig["hmtx"][g][0] and t.xMax - t.xMin < 0.8 * new["head"].unitsPerEm:
                 wide.append(g)
             l, r = t.xMin, new["hmtx"][g][0] - t.xMax
-            em = new["head"].unitsPerEm / 1000
-            if not -40 * em <= l <= 110 * max(em, 1) or not -40 * em <= r <= 110 * max(em, 1) or new["hmtx"][g][1] != l:
+            em, px = new["head"].unitsPerEm / 1000, tighten.PIXEL.get(cfg["family_id"], 0)       # pixel fonts: one pixel
+            if not -40 * em <= l <= max(110 * max(em, 1), px) or not -40 * em <= r <= max(110 * max(em, 1), px) or new["hmtx"][g][1] != l:
                 gaps.append((g, l, r))
         elif not (same and d <= {(0, 0)} and orig["hmtx"][g] == new["hmtx"][g]):
             other.append(g)

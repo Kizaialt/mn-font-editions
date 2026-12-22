@@ -114,7 +114,9 @@ def fill_letters(f, letters, sister=None):
         if "mirror" in q:
             sh = _union(*[[[(q["right"] - x, y, on) for x, y, on in ct][::-1] for ct in _clip(gs.shape(cm[ord(g)], {}), clip)] for g, clip in q["mirror"]])
         else:
-            sh = [[(q["dx"] + x * q["scale"], y * q["scale"], on) for x, y, on in ct] for ct in GlyphSets(sister).shape(sister.getBestCmap()[ord(c)], {})]
+            src = f if "own" in q else sister        # "own": another letter of this font, "scale": s or [sx, sy]
+            sx, sy = q["scale"] if isinstance(q["scale"], list) else (q["scale"], q["scale"])
+            sh = [[(q["dx"] + x * sx, y * sy, on) for x, y, on in ct] for ct in GlyphSets(src).shape(src.getBestCmap()[ord(q.get("own", c))], {})]
         pen = TTGlyphPen(None)
         for ct in round_shape(sh):
             i = next(k for k, p in enumerate(ct) if p[2])
@@ -209,7 +211,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             f["OS/2"].fsSelection = (f["OS/2"].fsSelection & ~0b100001) | 0b1000000
             f["OS/2"].usWeightClass, f["head"].macStyle = 400, 0
             changed = True
-        kind = next((k for k in ("CC0", "MIT", "Apache") if str(opts.get("license_note", "")).startswith(k)), None)
+        kind = next((k for k in ("CC0", "MIT", "Apache", "BSD") if str(opts.get("license_note", "")).startswith(k)), None)
         if kind and not (f["name"].getDebugName(0) and kind in (f["name"].getDebugName(13) or "")):
             who = opts.get("copyright") or f["name"].getDebugName(0)
             for i in (0, 13):
@@ -217,6 +219,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             f["name"].setName(who or f"{fam}, dedicated to the public domain by its author", 0, 3, 1, 0x409)
             f["name"].setName({"CC0": "CC0 1.0 Universal (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/",
                                "Apache": "Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0",
+                               "BSD": "BSD 3-Clause License: https://opensource.org/license/bsd-3-clause",
                                "MIT": "MIT License: https://opensource.org/license/mit"}[kind], 13, 3, 1, 0x409)
             changed = True
         if "Open Font License" not in (f["name"].getDebugName(13) or "") and not opts.get("license_note"):      # licence was only in the text file next to the font

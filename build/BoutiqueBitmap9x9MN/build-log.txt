@@ -1,0 +1,31 @@
+source: sources/boutique9/BoutiqueBitmap9x9_1.5-prop.ttf (v1.500, 11576 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (100 units), 8 rows from y=700
+uni04E9 (U+04E9): set on the font's pixel grid (100 units), 6 rows from y=500
+uni04AE (U+04AE): set on the font's pixel grid (100 units), 8 rows from y=700
+uni04AE (U+04AE): side gaps 100: outline moved +100, advance 900
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 8 rows from y=500
+uni04AF (U+04AF): side gaps 100: outline moved +100, advance 900
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 7 rows from y=600
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 4 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: '[BoutiqueBitmap9x9]\r\nCopyright © 2022 字言字型 版權所有。\r\nCopyright © 2022 fancy type foundry. All rights reserved.\r\n2020-2022《字言字語》Cen-cyun, Liu. Luke Liu.\r\nhttps://fontspeech.blogspot.com/\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n此字型是免費的。\r\n無論您是否進行對本字型進行商業或非商業性修改，均可無限制地使用，複製和分發它們。\r\n本字型的衍生品之授權必須與此字型相同，且不作任何擔保。\r\n此字体是免费的。\r\n无论您是否进行对本字型进行商业或非商业性修改，均可无限制地使用，复制和分发它们。\r\n本字型的衍生品之授权必须与此字型相同，且不作任何担保。\r\n[M+ BITMAP FONTS]\r\nCopyright (C) 2002-2004 COZ\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\nこれらのフォントはフリー（自由な）ソフトウエアです。\r\nあらゆる改変の有無に関わらず、また商業的な利用であっても、自由にご利用、複製、再配布することができますが、全て無保証とさせていただきます。\r\n[ベストテン（BestTen-DOT）]\r\nフリーフォントのベストテンは無料でダウンロードできるドットフォント。商用・非商用問わず使用可能なので、安心してダウンロードしてください。\r\n作成した印刷物およびデジタル・コンテンツにつき、その商用・非商用にかかわらず印刷、放送、通信、各種記録メディアなどの媒体の形式も問わず、使用をすることができます。プログラムへの埋め込みが可能です。\r\nこのフォントのライセンスは、\r\nM+のライセンスに準じます。\r\nM+ FONT LICENSEについては、配布物に含まれる\r\nmplus_bitmap_fonts をご覧ください。' -> '[BoutiqueBitmap9x9]\r\nCopyright © 2022 字言字型 版權所有。\r\nCopyright © 2022 fancy type foundry. All rights reserved.\r\n2020-2022《字言字語》Cen-cyun, Liu. Luke Liu.\r\nhttps://fontspeech.blogspot.com/\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n此字型是免費的。\r\n無論您是否進行對本字型進行商業或非商業性修改，均可無限制地使用，複製和分發它們。\r\n本字型的衍生品之授權必須與此字型相同，且不作任何擔保。\r\n此字体是免费的。\r\n无论您是否进行对本字型进行商业或非商业性修改，均可无限制地使用，复制和分发它们。\r\n本字型的衍生品之授权必须与此字型相同，且不作任何担保。\r\n[M+ BITMAP FONTS]\r\nCopyright (C) 2002-2004 COZ\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\nこれらのフォントはフリー（自由な）ソフトウエアです。\r\nあらゆる改変の有無に関わらず、また商業的な利用であっても、自由にご利用、複製、再配布することができますが、全て無保証とさせていただきます。\r\n[ベストテン（BestTen-DOT）]\r\nフリーフォントのベストテンは無料でダウンロードできるドットフォント。商用・非商用問わず使用可能なので、安心してダウンロードしてください。\r\n作成した印刷物およびデジタル・コンテンツにつき、その商用・非商用にかかわらず印刷、放送、通信、各種記録メディアなどの媒体の形式も問わず、使用をすることができます。プログラムへの埋め込みが可能です。\r\nこのフォントのライセンスは、\r\nM+のライセンスに準じます。\r\nM+ FONT LICENSEについては、配布物に含まれる\r\nmplus_bitmap_fonts をご覧ください。. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'BoutiqueBitmap9x9 1.5' -> 'Boutique Bitmap 9x9 MN'
+name 3: 'FontForge 2.0 : BoutiqueBitmap9x9_1.5_R : 16-12-2020' -> 'FontForge 2.0 : BoutiqueBitmap9x9_1.5_R : 16-12-2020;MN0.2'
+name 4: 'BoutiqueBitmap9x9 1.5' -> 'Boutique Bitmap 9x9 MN'
+name 5: '1.500' -> 'Version 1.500;MN 0.2'
+name 6: 'BoutiqueBitmap9x91.5-Regular' -> 'BoutiqueBitmap9x9MN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\BoutiqueBitmap9x9MN\BoutiqueBitmap9x9MN-Regular.ttf

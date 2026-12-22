@@ -1,0 +1,19 @@
+source: sources/gomono/Go-Mono.ttf (v2.003, 666 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 124.0, centre y=740.0, x 169..1061 (default)
+    uni04E8 @ default: {'bar_thickness': 124.0, 'bar_center': 740.0, 'bar_x': (169, 1061)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 124.0, centre y=542.5, x 219..1010 (default)
+    uni04E9 @ default: {'bar_thickness': 124.0, 'bar_center': 542.5, 'bar_x': (219, 1010)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 198, x=614, down to y=-395
+    uni04AF @ default: {'stem_width': 198.0, 'stem_x': 614.0, 'descender': -395}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 95.9 (= 0.78 x crossbar 123), angle 20 deg, x 272..958 (62% of the crossbar), centre lines cross the stem axis at y=401.6 and y=865.0; white gaps baseline/between/crossbar = (225.8, 361.3, 316.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (516, 714), 'T_crossbar': (1357, 1480), 'stroke_thickness': 95.9, 'thickness_ratio': 0.78, 'stroke_vertical': 102.1, 'rise': 249.6, 'angle': 20, 'stroke_x': (272, 958), 'protrusion': 243.9, 'lower_centre_y': 401.6, 'upper_centre_y': 865.0, 'gaps': (225.8, 361.3, 316.1)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2016 by Bigelow & Holmes Inc.. All rights reserved.' -> 'Copyright (c) 2016 by Bigelow & Holmes Inc.. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Go Mono' -> 'Go Mono MN'
+name 3: 'Bigelow&HolmesInc.: Go Mono: 2016' -> 'Bigelow&HolmesInc.: Go Mono: 2016;MN0.1'
+name 4: 'Go Mono' -> 'Go Mono MN'
+name 5: 'Version 2.004; ttfautohint (v1.5)' -> 'Version 2.004;MN 0.1'
+name 6: 'GoMono-Regular' -> 'GoMonoMN-Regular'
+saved build\GoMonoMN\GoMonoMN-Regular.ttf

@@ -1,0 +1,16 @@
+source: sources/lcd/LCD14.ttf (v2.000, 805 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+uni20AE (U+20AE): put together from 2 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2015 Fredrick Brennan <copypaste@kittens.ph>\n\nLicensed under the SIL OFL 1.1 <http://scripts.sil.org/OFL>' -> 'Copyright (c) 2015 Fredrick Brennan <copypaste@kittens.ph>\n\nLicensed under the SIL OFL 1.1 <http://scripts.sil.org/OFL>. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'LCD' -> 'LCD 14 MN'
+name 3: 'FontForge 2.0 : LCD Display: 14 Segment : 15-7-2016' -> 'FontForge 2.0 : LCD Display: 14 Segment : 15-7-2016;MN0.1'
+name 4: 'LCD' -> 'LCD 14 MN'
+name 5: 'Version 002.000 ' -> 'Version 002.000;MN 0.1'
+name 6: 'LCD-Regular' -> 'LCD14MN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\LCD14MN\LCD14MN-Regular.ttf

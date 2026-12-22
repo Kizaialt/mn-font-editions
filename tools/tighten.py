@@ -19,7 +19,8 @@ YUJI = {"cap": dict(s=64, r=60, d=30, t=40), "low": dict(s=78, r=68, d=40, t=45)
 # fonts whose Latin cannot serve as the model: (cap, low) gaps for straight / round / slanted / open sides
 GAPS = {"yujiboku": YUJI, "yujimai": YUJI, "yujisyuku": YUJI,
         "yomogi": {"cap": dict(s=78, r=58, d=28, t=32), "low": dict(s=76, r=52, d=28, t=32)}}      # half-width Latin
-PIXEL = {"dotgothic16": 62.5, "marumiya": 100, "cubic11": 100}       # pixel fonts: one pixel each side
+PIXEL = {"dotgothic16": 62.5, "marumiya": 100, "cubic11": 100, "boutique9": 100, "boutique7": 256}       # pixel fonts: one pixel each side
+FLUSH = {"boutique9", "boutique7"}      # their Latin starts at the edge and has its one pixel on the right only
 # sides of each letter: s straight, r round, d slanted, t open (T), f foot below the line, e open like C E
 SIDES = dict(zip("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",
                  "dd sr sr st ff se se dd rr ss ss sd ds ss ss rr ss sr re tt dd rr dd sf ss ss sf tr ss sr rr sr rs".split()))
@@ -65,7 +66,8 @@ def tighten(src, dst, fid):
         x0, _, x1, _ = ink(gs, g)
         if fid in PIXEL:
             px = PIXEL[fid]
-            plan[g] = (round(px * (1 - round(x0 / px))), round(px * (round((x1 - x0) / px) + 2)))
+            left = 0 if fid in FLUSH else 1
+            plan[g] = (round(px * (left - round(x0 / px))), round(px * (round((x1 - x0) / px) + left + 1)))
         else:
             plan[g] = (round(q[a] - x0), round(q[a] + (x1 - x0) + q[b]))
     for g, (dx, adv) in plan.items():
@@ -93,7 +95,9 @@ def check(src, dst, plan):
             assert [(x.platformID, x.platEncID, x.format, getattr(x, "cmap", None), getattr(x, "uvsDict", None)) for x in a[t].tables] == \
                    [(x.platformID, x.platEncID, x.format, getattr(x, "cmap", None), getattr(x, "uvsDict", None)) for x in b[t].tables], "cmap changed"
         elif t == "vhea":       # fontTools recomputes the extreme side bearings; the metrics themselves stay
-            assert all(getattr(a[t], k) == getattr(b[t], k) for k in ("ascent", "descent", "lineGap", "numberOfVMetrics")), "vhea changed"
+            assert all(getattr(a[t], k) == getattr(b[t], k) for k in ("ascent", "descent", "lineGap")), "vhea changed"
+        elif t == "vmtx":       # and may store equal heights in fewer entries
+            assert a[t].metrics == b[t].metrics, "vmtx changed"
         elif t not in ("GlyphOrder", "glyf", "loca", "hmtx", "head", "hhea", "maxp"):
             assert a.reader[t] == b.reader[t], f"table {t} changed"
     for g in a.getGlyphOrder():

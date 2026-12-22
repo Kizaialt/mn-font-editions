@@ -1,0 +1,495 @@
+{
+ "family": "Roundo MN",
+ "fonts": [
+  {
+   "file": "RoundoMN-Regular.ttf",
+   "source": "sources/roundo/RoundoCyr-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "uni041E",
+     "components": [],
+     "tracks": [
+      "uni041E",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        19
+       ],
+       [
+        6,
+        18
+       ],
+       [
+        7,
+        17
+       ],
+       [
+        8,
+        16
+       ],
+       [
+        9,
+        15
+       ],
+       [
+        10,
+        14
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        15,
+        9
+       ],
+       [
+        16,
+        8
+       ],
+       [
+        17,
+        7
+       ],
+       [
+        18,
+        6
+       ],
+       [
+        19,
+        5
+       ],
+       [
+        20,
+        4
+       ],
+       [
+        21,
+        3
+       ],
+       [
+        22,
+        2
+       ],
+       [
+        23,
+        1
+       ],
+       [
+        24,
+        20
+       ],
+       [
+        25,
+        35
+       ],
+       [
+        26,
+        34
+       ],
+       [
+        27,
+        33
+       ],
+       [
+        28,
+        32
+       ],
+       [
+        29,
+        31
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        31,
+        29
+       ],
+       [
+        32,
+        28
+       ],
+       [
+        33,
+        27
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        36,
+        24
+       ],
+       [
+        37,
+        23
+       ],
+       [
+        38,
+        22
+       ],
+       [
+        39,
+        21
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 72.0,
+       "bar_center": 344.0,
+       "bar_x": [
+        94,
+        709
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "uni043E",
+     "components": [],
+     "tracks": [
+      "uni043E",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        15
+       ],
+       [
+        6,
+        14
+       ],
+       [
+        7,
+        13
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        9,
+        11
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        12,
+        8
+       ],
+       [
+        13,
+        7
+       ],
+       [
+        14,
+        6
+       ],
+       [
+        15,
+        5
+       ],
+       [
+        16,
+        4
+       ],
+       [
+        17,
+        3
+       ],
+       [
+        18,
+        2
+       ],
+       [
+        19,
+        1
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        21,
+        31
+       ],
+       [
+        22,
+        30
+       ],
+       [
+        23,
+        29
+       ],
+       [
+        24,
+        28
+       ],
+       [
+        25,
+        27
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        28,
+        24
+       ],
+       [
+        29,
+        23
+       ],
+       [
+        30,
+        22
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        32,
+        20
+       ],
+       [
+        33,
+        19
+       ],
+       [
+        34,
+        18
+       ],
+       [
+        35,
+        17
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 67.0,
+       "bar_center": 265.0,
+       "bar_x": [
+        87,
+        556
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 73.0,
+       "stem_x": 272.0,
+       "descender": -158
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        247,
+        323
+       ],
+       "T_crossbar": [
+        616,
+        688
+       ],
+       "stroke_thickness": 56.2,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 59.8,
+       "rise": 124.6,
+       "angle": 20,
+       "stroke_x": [
+        114,
+        456
+       ],
+       "protrusion": 133.1,
+       "lower_centre_y": 185.1,
+       "upper_centre_y": 393.7,
+       "gaps": [
+        93.0,
+        148.8,
+        130.2
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "uni0423",
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "normalized_direction": {
+    "uni041E": [
+     0,
+     1
+    ],
+    "uni043E": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}

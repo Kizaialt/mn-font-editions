@@ -1,0 +1,31 @@
+source: sources/inconsolatalgc/Inconsolata-LGC.ttf (v1.200, 678 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 71.0, centre y=368.5, x 86..527 (default)
+    uni04E8 @ default: {'bar_thickness': 71.0, 'bar_center': 368.5, 'bar_x': (86, 527)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 69.0, centre y=270.0, x 104..512 (default)
+    uni04E9 @ default: {'bar_thickness': 69.0, 'bar_center': 270.0, 'bar_x': (104, 512)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 87, x=306, down to y=-198
+    uni04AF @ default: {'stem_width': 87.1, 'stem_x': 305.9, 'descender': -198}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 57.7 (= 0.78 x crossbar 74), angle 20 deg, x 140..458 (62% of the crossbar), centre lines cross the stem axis at y=194.6 and y=427.5; white gaps baseline/between/crossbar = (107.2, 171.4, 150.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (257, 341), 'T_crossbar': (666, 740), 'stroke_thickness': 57.7, 'thickness_ratio': 0.78, 'stroke_vertical': 61.4, 'rise': 115.5, 'angle': 20, 'stroke_x': (140, 458), 'protrusion': 116.7, 'lower_centre_y': 194.6, 'upper_centre_y': 427.5, 'gaps': (107.2, 171.4, 150.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Original Roman version created by Raph Levien using his own tools and FontForge. Copyright 2006 Raph Levien. Hellenisation of the Roman font, by Dimosthenis Kaponis, using FontForge. Hellenic glyphs Copyright 2010-2012 Dimosthenis Kaponis. Released under the SIL Open Font License, http://scripts.sil.org/OFL.\n\nCyrillic glyphs added by MihailJP, using FontForge. Cyrillic glyphs Copyright 2012 MihailJP. Released under the SIL Open Font License, http://scripts.sil.org/OFL.\n\nSome glyphs modified by Greg Omelaenko, using FontForge.' -> 'Original Roman version created by Raph Levien using his own tools and FontForge. Copyright 2006 Raph Levien. Hellenisation of the Roman font, by Dimosthenis Kaponis, using FontForge. Hellenic glyphs Copyright 2010-2012 Dimosthenis Kaponis. Released under the SIL Open Font License, http://scripts.sil.org/OFL.\n\nCyrillic glyphs added by MihailJP, using FontForge. Cyrillic glyphs Copyright 2012 MihailJP. Released under the SIL Open Font License, http://scripts.sil.org/OFL.\n\nSome glyphs modified by Greg Omelaenko, using FontForge. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Inconsolata LGC' -> 'Inconsolata LGC MN'
+name 3: 'FontForge 2.0 : Inconsolata LGC : 18-4-2015' -> 'FontForge 2.0 : Inconsolata LGC : 18-4-2015;MN0.1'
+name 4: 'Inconsolata LGC' -> 'Inconsolata LGC MN'
+name 5: 'Version 1.2 ' -> 'Version 1.2;MN 0.1'
+name 6: 'InconsolataLGC-Regular' -> 'InconsolataLGCMN-Regular'
+saved build\InconsolataLGCMN\InconsolataLGCMN-Regular.ttf

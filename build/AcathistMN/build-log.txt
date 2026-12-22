@@ -1,0 +1,32 @@
+source: sources/acathist/Acathist-Regular.ttf (v1.001, 434 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' merged with a bar (union): thickness 28, centre y=332, x 49..437
+    uni04E8 @ default: {'bar_thickness': 27.5, 'bar_center': 331.5, 'bar_x': (49, 437)}
+uni04E9 (U+04E9): 'afii10080' merged with a bar (union): thickness 23, centre y=218, x 41..390
+    uni04E9 @ default: {'bar_thickness': 22.9, 'bar_center': 218.5, 'bar_x': (41, 390)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts on 'uni0475'
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 35.4 (= 0.79 x crossbar 45), angle 20 deg, x 126..491 (62% of the crossbar), centre lines cross the stem axis at y=182.3 and y=378.7; white gaps baseline/between/crossbar = (99.1, 158.6, 138.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (265, 352), 'T_crossbar': (603, 648), 'stroke_thickness': 35.4, 'thickness_ratio': 0.78, 'stroke_vertical': 37.7, 'rise': 132.7, 'angle': 20, 'stroke_x': (126, 491), 'protrusion': 138.9, 'lower_centre_y': 182.3, 'upper_centre_y': 378.7, 'gaps': (99.1, 158.6, 138.8)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (6 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (18 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (39 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (1 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (1 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+GSUB context: uni04E8 added beside afii10032 in lookups ['1:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['1:Back']
+name 0: 'Copyright 2025 The Acathist Project Authors (https://github.com/slavonic/Acathist.git)' -> 'Copyright 2025 The Acathist Project Authors (https://github.com/slavonic/Acathist.git). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Acathist' -> 'Acathist MN'
+name 3: '1.001;    ;Acathist-Regular' -> '1.001;MN0.1;    ;AcathistMN-Regular'
+name 4: 'Acathist Regular' -> 'Acathist MN Regular'
+name 5: 'Version 1.001; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 1.001;MN 0.1'
+name 6: 'Acathist-Regular' -> 'AcathistMN-Regular'
+saved build\AcathistMN\AcathistMN-Regular.ttf

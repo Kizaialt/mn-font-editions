@@ -1,0 +1,31 @@
+source: sources/boutique7/BoutiqueBitmap7x7-prop.ttf (v1.499, 10067 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (256 units), 7 rows from y=1536
+uni04E9 (U+04E9): set on the font's pixel grid (256 units), 5 rows from y=1024
+uni04AE (U+04AE): set on the font's pixel grid (256 units), 7 rows from y=1536
+uni04AE (U+04AE): side gaps 256: outline moved +256, advance 2304
+uni04AF (U+04AF): set on the font's pixel grid (256 units), 5 rows from y=1024
+uni04AF (U+04AF): side gaps 256: outline moved +256, advance 1792
+uni20AE (U+20AE): set on the font's pixel grid (256 units), 6 rows from y=1536
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 5 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: '[BoutiqueBitmap7x7]\r\n2020《字言字語》Cen-cyun, Liu. Luke Liu.\r\nhttps://fontspeech.blogspot.com/\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n此字型是免費的。\r\n無論您是否進行對本字型進行商業或非商業性修改，均可無限制地使用，複製和分發它們。\r\n本字型的衍生品之授權必須與此字型相同，且不作任何擔保。\r\n[MisakiGothic]\r\nCopyright (C) 2002-2019 Num Kadoma\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\nこれらのフォントはフリー（自由な）ソフトウエアです。\r\nあらゆる改変の有無に関わらず、また商業的な利用であっても、自由にご利用、複製、再配布することができますが、全て無保証とさせていただきます。' -> '[BoutiqueBitmap7x7]\r\n2020《字言字語》Cen-cyun, Liu. Luke Liu.\r\nhttps://fontspeech.blogspot.com/\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\n此字型是免費的。\r\n無論您是否進行對本字型進行商業或非商業性修改，均可無限制地使用，複製和分發它們。\r\n本字型的衍生品之授權必須與此字型相同，且不作任何擔保。\r\n[MisakiGothic]\r\nCopyright (C) 2002-2019 Num Kadoma\r\nThese fonts are free software.\r\nUnlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.\r\nTHESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.\r\nこれらのフォントはフリー（自由な）ソフトウエアです。\r\nあらゆる改変の有無に関わらず、また商業的な利用であっても、自由にご利用、複製、再配布することができますが、全て無保証とさせていただきます。. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'BoutiqueBitmap7x7' -> 'Boutique Bitmap 7x7 MN'
+name 3: 'FontForge 2.0 : BoutiqueBitmap7x7 : 01-06-2020' -> 'FontForge 2.0 : BoutiqueBitmap7x7 : 01-06-2020;MN0.2'
+name 4: 'BoutiqueBitmap7x7' -> 'Boutique Bitmap 7x7 MN'
+name 5: '1.499' -> 'Version 1.499;MN 0.2'
+name 6: 'BoutiqueBitmap7x7-Regular' -> 'BoutiqueBitmap7x7MN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\BoutiqueBitmap7x7MN\BoutiqueBitmap7x7MN-Regular.ttf

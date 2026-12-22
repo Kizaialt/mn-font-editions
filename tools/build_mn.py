@@ -418,6 +418,8 @@ def _cc0(cfg):
     kind = cfg.get("license_kind")
     if kind == "Apache":
         return "SIL Open Font License 1.1 (see OFL.txt)", "Apache License 2.0 (see LICENSE-Apache.txt)"
+    if kind == "BSD":
+        return "SIL Open Font License 1.1 (see OFL.txt)", "BSD 3-Clause License (see LICENSE-BSD.txt)"
     if kind == "MIT":
         return "SIL Open Font License 1.1 (see OFL.txt)", "MIT License (see LICENSE-MIT.txt)"
     return ("License 1.1 (see OFL.txt)", "License 1.1 (see OFL.txt)") if kind != "CC0" else \

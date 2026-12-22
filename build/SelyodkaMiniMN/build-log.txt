@@ -1,0 +1,27 @@
+source: sources/selyodkamini/SelyodkaMini.ttf (v2.200, 501 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (75 units), 9 rows from y=675
+uni04E9 (U+04E9): set on the font's pixel grid (75 units), 5 rows from y=375
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (75 units), 8 rows from y=375
+uni20AE (U+20AE): set on the font's pixel grid (75 units), 9 rows from y=675
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (2 subtables)
+mark: uni04E9 base anchors cloned from uni043E (2 subtables)
+mark: uni04AE base anchors cloned from Y (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+name 0: 'Selyodka by Wendy, 2022; repaired and extended 2026. Dedicated to the public domain (CC0 1.0).' -> 'Selyodka by Wendy, 2022; repaired and extended 2026. Dedicated to the public domain (CC0 1.0). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Selyodka Mini' -> 'Selyodka Mini MN'
+name 3: '2.200;NONE;SelyodkaMini-Regular' -> '2.200;MN0.1;NONE;SelyodkaMiniMN-Regular'
+name 4: 'Selyodka Mini' -> 'Selyodka Mini MN'
+name 5: 'Version 2.200' -> 'Version 2.200;MN 0.1'
+name 6: 'SelyodkaMini-Regular' -> 'SelyodkaMiniMN-Regular'
+saved build\SelyodkaMiniMN\SelyodkaMiniMN-Regular.ttf

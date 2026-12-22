@@ -1,0 +1,23 @@
+source: sources/armatahl/ArmataHL.ttf (v0.970, 416 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'O.cyr' + bar from En crossbar: thickness 36.0, centre y=274.5, x 52..558 (default)
+    uni04E8 @ default: {'bar_thickness': 36.0, 'bar_center': 274.5, 'bar_x': (52, 558)}
+uni04E9 (U+04E9): 'o.cyr' + bar from en crossbar: thickness 41.0, centre y=233.5, x 44..474 (default)
+    uni04E9 @ default: {'bar_thickness': 41.0, 'bar_center': 233.5, 'bar_x': (44, 474)}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 28.9 (= 0.78 x crossbar 37), angle 20 deg, x 97..336 (62% of the crossbar), centre lines cross the stem axis at y=149.9 and y=326.6; white gaps baseline/between/crossbar = (91.2, 146.0, 127.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (195, 238), 'T_crossbar': (513, 550), 'stroke_thickness': 28.9, 'thickness_ratio': 0.78, 'stroke_vertical': 30.7, 'rise': 86.7, 'angle': 20, 'stroke_x': (97, 336), 'protrusion': 97.5, 'lower_centre_y': 149.9, 'upper_centre_y': 326.6, 'gaps': (91.2, 146.0, 127.7)}
+kern: uni04E8 as 1st glyph cloned from O.cyr (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from o.cyr (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from O.cyr (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from o.cyr (0 pair records/classes)
+mark: uni04E8 base anchors cloned from O.cyr (0 subtables)
+mark: uni04E9 base anchors cloned from o.cyr (0 subtables)
+name 0: 'Copyright (c) 2016, Jasper @ Cannot Into Space Fonts, All Rights Reserved.' -> 'Copyright (c) 2016, Jasper @ Cannot Into Space Fonts, All Rights Reserved. Mongolian additions (U+04E8 U+04E9 U+20AE) 2026, Font Shuugch project.'
+name 1: 'Armata' -> 'Utas MN'
+name 3: 'Armata Hairline v0.9.7' -> 'UtasMN Hairline v0.9.7;MN0.1'
+name 4: 'Armata' -> 'Utas MN'
+name 5: 'Version 0.9.7 "Resistance" ' -> 'Version 0.9;MN 0.1'
+name 6: 'Armata-Regular' -> 'UtasMN-Regular'
+name 13: 'SIL Open Font License (OFL)' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\UtasMN\UtasMN-Regular.ttf
