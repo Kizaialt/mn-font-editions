@@ -1,0 +1,21 @@
+source: sources/emine/Emine-Regular.ttf (v1.018, 1238 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 93, x=266, down to y=-210
+    uni04AF @ default: {'stem_width': 93.0, 'stem_x': 266.0, 'descender': -210}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/30 look-alike pairs kern alike (Y+A -100 vs Y+uni0410 0; A+Y -100 vs uni0410+Y 0; Y+O -60 vs Y+uni041E 0)); mode auto
+kern: uni04AE as 1st glyph cloned from Ucyr (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyr (0 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from Ucyr (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyr (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 39 explicit pairs in a new first subtable of lookup 0
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Copyright 2026 The Emine Project Authors (https://github.com/StefanPeev/Emine)\nCopyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS)' -> 'Copyright 2026 The Emine Project Authors (https://github.com/StefanPeev/Emine)\nCopyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS). Mongolian additions (Ү ү) 2026, Font Shuugch project.'
+name 1: 'Emine' -> 'Emine MN'
+name 3: '1.018;NONE;Emine-Regular' -> '1.018;MN0.1;NONE;EmineMN-Regular'
+name 4: 'Emine Regular' -> 'Emine MN Regular'
+name 5: 'Version 1.018; ttfautohint (v1.8.4.7-5d5b-dirty)' -> 'Version 1.018;MN 0.1'
+name 6: 'Emine-Regular' -> 'EmineMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\EmineMN\EmineMN-Regular.ttf

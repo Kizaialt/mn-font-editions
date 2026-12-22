@@ -107,7 +107,7 @@ def main():
         else:
             spec["license_note"] = f"No Reserved Font Name; the edition is still named '{new}' so it never clashes with the original."
         if fam == "AVA":
-            spec["license_note"] = "CC0 1.0 (public domain dedication): no conditions. Named 'AVA MN'."
+            spec["license_note"] = "CC0 1.0 (public domain dedication): no conditions. Named 'AVA MN'."; spec["license_kind"] = "CC0"
         if c.get("tug"):
             spec["glyphs"].pop("uni20AE", None)
         if c.get("mn_have"):   # already has Ө ө: build only what is missing

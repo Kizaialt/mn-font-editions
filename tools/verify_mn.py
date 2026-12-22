@@ -369,10 +369,12 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
         check(ok, f"review target {pair}: {'/'.join(map(str, got))} (target {'/'.join(map(str, vals))})")
 
     # 5. mark anchors -------------------------------------------------------
-    gpos = out["GPOS"].table
+    gpos = out["GPOS"].table if "GPOS" in out else None      # old kern-only and pixel fonts have none
+    if gpos is None:
+        check("GPOS" not in src, f"{tag}: no GPOS table, like the source")
     for n, ab in finfo.get("anchors", {}).items():
         same = True
-        for lk in gpos.LookupList.Lookup:
+        for lk in (gpos.LookupList.Lookup if gpos and gpos.LookupList else []):
             for st in lk.SubTable:
                 st = getattr(st, "ExtSubTable", st)
                 if hasattr(st, "BaseCoverage"):
@@ -425,6 +427,19 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
 
     # 7. FeatureVariations alternates ---------------------------------------
     for alt, parent in finfo.get("alts", {}).items():
+        if ax is None:          # static script fonts: contextual joining forms (calt), checked in every letter context
+            pch, bch = (chr(rev[finfo["glyphs"][parent]["metrics_base"]]) if q else chr(int(fc["glyphs"][parent]["unicode"], 16)) for q in (0, 1))
+            same_as = {parent: finfo["glyphs"][parent]["metrics_base"], **{x: finfo["anchors"][x] for x, q in finfo["alts"].items() if q == parent}}
+            balt, fv, seen = same_as[alt], [], 0
+            ctx = [""] + [chr(c) for c in range(0x430, 0x450)] + list("АНТ .,")
+            for left in ctx:
+                for right in ctx:
+                    a, b2 = ([hb.name(i.codepoint) for i in hb.shape(left + c + right)[0]] for c in (pch, bch))
+                    seen += balt in b2
+                    if [same_as.get(x, x) for x in a] != b2:
+                        fv.append(f"{left}{pch}{right}")
+            check(seen and not fv, f"{pch} swaps to {alt} exactly where {bch} swaps to {balt} ({len(ctx) ** 2} contexts, {seen} swaps)", " ".join(fv[:5]))
+            continue
         comp = out["glyf"][parent].components[0].glyphName
         pch, bch = chr(int(fc["glyphs"][parent]["unicode"], 16)), chr(rev[comp])
         fv = []
@@ -511,7 +526,7 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
         fam = nm.getDebugName(16) or nm.getDebugName(1)
         check(fam.startswith(cfg["new_family_name"]), f"{os.path.basename(p)} family name '{fam}'")
         kind = cfg.get("license_kind", "Open Font License")
-        check(kind in (nm.getDebugName(13) or ""), f"{os.path.basename(p)} {'OFL' if kind != 'CC0' else kind} licence string kept")
+        check(kind in (nm.getDebugName(13) or ""), f"{os.path.basename(p)} {kind if cfg.get('license_kind') else 'OFL'} licence string kept")
         check(note in (nm.getDebugName(0) or ""), f"{os.path.basename(p)} copyright note")
 
 

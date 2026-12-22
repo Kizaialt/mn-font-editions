@@ -86,10 +86,13 @@ def clone_marks(font, pairs, log):
         log.append(f"mark: {new} base anchors cloned from {base} ({n} subtables)")
 
 
-def clone_context_membership(font, pairs, log):
+def clone_context_membership(font, pairs, log, inputs=()):
     """Add new glyphs next to their otl_base in backtrack/look-ahead
     coverages (format 3) and class defs (format 2) of chaining contextual
-    lookups, so neighbouring-glyph rules treat them like the base."""
+    lookups, so neighbouring-glyph rules treat them like the base.  Glyphs in
+    `inputs` (those with contextual alternates of their own) are also added to
+    the input sets: without that they miss the "ignore" rules and take the
+    word-end form everywhere."""
     for tag, ctx_types in (("GSUB", {6}), ("GPOS", {8})):
         if tag not in font:
             continue
@@ -97,14 +100,17 @@ def clone_context_membership(font, pairs, log):
         for new, base in pairs:
             hits = []
             for li, t, st in _subtables(table, ctx_types):
+                more = (tag == "GSUB" and new in inputs)
                 if st.Format == 3:
-                    for attr in ("BacktrackCoverage", "LookAheadCoverage"):
+                    for attr in ("BacktrackCoverage", "LookAheadCoverage") + (("InputCoverage",) if more else ()):
                         for cov in getattr(st, attr) or []:
                             if base in cov.glyphs and new not in cov.glyphs:
                                 cov.glyphs.append(new)
                                 hits.append(f"{li}:{attr[:4]}")
                 elif st.Format == 2:
-                    for attr in ("BacktrackClassDef", "LookAheadClassDef"):
+                    if more and base in st.Coverage.glyphs and new not in st.Coverage.glyphs:
+                        st.Coverage.glyphs.append(new)
+                    for attr in ("BacktrackClassDef", "LookAheadClassDef") + (("InputClassDef",) if more else ()):
                         cd = getattr(st, attr, None)
                         if cd is not None and base in cd.classDefs:
                             cd.classDefs[new] = cd.classDefs[base]
@@ -413,12 +419,14 @@ def add_gap_lookup(font, script, pairs, log, label):
 
 
 def map_alternate(font, base, alt, new, new_alt):
-    """Every single substitution base -> alt also does new -> new_alt."""
+    """Every single substitution base -> alt also does new -> new_alt, and back: some fonts first
+    give every letter its word-end form, then take it back inside words."""
     n = 0
     for _, _, st in _subtables(font["GSUB"].table, {1}):
-        if st.mapping.get(base) == alt:
-            st.mapping[new] = new_alt
-            n += 1
+        for a, b, x, y in ((base, alt, new, new_alt), (alt, base, new_alt, new)):
+            if st.mapping.get(a) == b:
+                st.mapping[x] = y
+                n += 1
     return n
 
 

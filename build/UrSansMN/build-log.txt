@@ -1,0 +1,34 @@
+source: sources/lineseedjp/LINESeedJP-Regular.ttf (v1.003, 9147 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 81.0, centre y=371.5, x 106..773 (default)
+    uni04E8 @ default: {'bar_thickness': 81.0, 'bar_center': 371.5, 'bar_x': (106, 773)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 70.0, centre y=248.0, x 94..557 (default)
+    uni04E9 @ default: {'bar_thickness': 70.0, 'bar_center': 248.0, 'bar_x': (94, 557)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 82, x=286, down to y=-255
+    uni04AF @ default: {'stem_width': 82.0, 'stem_x': 286.5, 'descender': -255}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 65.5 (= 0.78 x crossbar 84), angle 20 deg, x 153..536 (62% of the crossbar), centre lines cross the stem axis at y=182.9 and y=417.8; white gaps baseline/between/crossbar = (103.2, 165.1, 144.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (300, 389), 'T_crossbar': (667, 751), 'stroke_thickness': 65.5, 'thickness_ratio': 0.78, 'stroke_vertical': 69.7, 'rise': 139.7, 'angle': 20, 'stroke_x': (153, 536), 'protrusion': 147.4, 'lower_centre_y': 182.9, 'upper_centre_y': 417.8, 'gaps': (103.2, 165.1, 144.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/16 look-alike pairs kern alike (Y+A -124 vs Y+uni0410 0; A+Y -124 vs uni0410+Y 0; Y+O -70 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 26 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 17 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: '© LY Corporation' -> '© LY Corporation. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'LINE Seed JP' -> 'Ur Sans MN'
+name 3: '1.003;RIXF;LINESeedJP-Regular' -> '1.003;MN0.1;RIXF;UrSansMN-Regular'
+name 4: 'LINE Seed JP Regular' -> 'Ur Sans MN Regular'
+name 5: 'Version 1.003' -> 'Version 1.003;MN 0.1'
+name 6: 'LINESeedJP-Regular' -> 'UrSansMN-Regular'
+name 16: 'LINE Seed JP' -> 'Ur Sans MN'
+saved build\UrSansMN\UrSansMN-Regular.ttf

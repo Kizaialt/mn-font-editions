@@ -80,7 +80,7 @@ FAMS = {
                       {"uni04E8": {**O_UNION["uni04E8"], "bar_thickness": 30}, "uni04E9": {**O_UNION["uni04E9"], "bar_thickness": 20, "bar_inset": 0.1},
                        "uni04AE": {**Y_FROM_V["uni04AE"], "stem_width": 60, **PEN},
                        "uni04AF": {"method": "v_stem_union", "base": "@v", "stem_ref": "@р", "stem_width": 42, **PEN}},
-                      glyph_opts={"uni04E9": {"alternates": ["uni043E.alt2", "uni043E.alt05"]}, "uni04AE": {"kern_lookalike": {"with_alternates": True}}}),
+                      version="MN 0.2", glyph_opts={"uni04E9": {"alternates": ["uni043E.alt2", "uni043E.alt05"]}, "uni04AE": {"kern_lookalike": {"with_alternates": True}}}),
     "comicrelief": fam("Comic Relief", "Comic Relief MN", None, goo("Comic Relief"), {**Y_FROM_V, **U_FROM_V}, ccw=True),
     "iansui": fam("Iansui", "Iansui MN", None, goo("Iansui"), {**U_FROM_V}),
     # typewriter, drafting, dots, pixels

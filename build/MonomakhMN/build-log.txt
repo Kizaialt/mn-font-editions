@@ -1,0 +1,37 @@
+source: sources/monomakh/Monomakh-Regular.ttf (v1.200, 856 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' merged with a bar (union): thickness 65, centre y=347, x 62..624
+    uni04E8 @ default: {'bar_thickness': 65.0, 'bar_center': 347.0, 'bar_x': (62, 624)}
+uni04E9 (U+04E9): 'afii10080' merged with a bar (union): thickness 42, centre y=227, x 41..441
+    uni04E9 @ default: {'bar_thickness': 42.0, 'bar_center': 227.0, 'bar_x': (41, 441)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 107, x=275, down to y=-293
+    uni04AF @ default: {'stem_width': 107.4, 'stem_x': 274.7, 'descender': -293}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 45.4 (= 0.78 x crossbar 58), angle 20 deg, x 146..599 (62% of the crossbar), centre lines cross the stem axis at y=200.0 and y=397.5; white gaps baseline/between/crossbar = (93.3, 149.3, 130.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (304, 441), 'T_crossbar': (635, 693), 'stroke_thickness': 45.4, 'thickness_ratio': 0.78, 'stroke_vertical': 48.3, 'rise': 165.2, 'angle': 20, 'stroke_x': (146, 599), 'protrusion': 158.4, 'lower_centre_y': 200.0, 'upper_centre_y': 397.5, 'gaps': (93.3, 149.3, 130.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -96 vs Y+afii10017 0; A+Y -108 vs afii10017+Y 0; Y+O -80 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (16 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (3 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (16 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (30 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (4 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (22 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 2
+kern: uni20AE digit/punctuation pairs from T: 3 explicit pairs in a new first subtable of lookup 2
+mark: uni04E8 base anchors cloned from afii10032 (1 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+GSUB context: uni04E8 added beside afii10032 in lookups ['20:Back', '22:Back', '27:Look']
+GSUB context: uni04E9 added beside afii10080 in lookups ['20:Back', '27:Look']
+GSUB context: uni04AE added beside afii10037 in lookups ['20:Back', '22:Back', '27:Look']
+GSUB context: uni04AF added beside afii10085 in lookups ['20:Back', '27:Back', '27:Look']
+name 0: 'Copyright 2025 The Monomakh Project Authors (https://github.com/slavonic/Monomakh/)' -> 'Copyright 2025 The Monomakh Project Authors (https://github.com/slavonic/Monomakh/). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Monomakh' -> 'Monomakh MN'
+name 3: '1.200;    ;Monomakh-Regular' -> '1.200;MN0.1;    ;MonomakhMN-Regular'
+name 4: 'Monomakh Regular' -> 'Monomakh MN Regular'
+name 5: 'Version 1.200; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 1.200;MN 0.1'
+name 6: 'Monomakh-Regular' -> 'MonomakhMN-Regular'
+saved build\MonomakhMN\MonomakhMN-Regular.ttf

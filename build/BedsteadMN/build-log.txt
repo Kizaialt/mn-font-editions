@@ -1,0 +1,28 @@
+source: sources/bedstead/bedstead.ttf (v2.002, 2006 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'Theta' (offset 0,0)
+uni04E9 (U+04E9): composite of 'uni0275' (offset 0,0)
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'gamma' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 78.0 (= 0.78 x crossbar 100), angle 20 deg, x 195..505 (62% of the crossbar), centre lines cross the stem axis at y=178.2 and y=389.7; white gaps baseline/between/crossbar = (80.3, 128.5, 112.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (300, 400), 'T_crossbar': (600, 700), 'stroke_thickness': 78.0, 'thickness_ratio': 0.78, 'stroke_vertical': 83.0, 'rise': 112.8, 'angle': 20, 'stroke_x': (195, 505), 'protrusion': 105.0, 'lower_centre_y': 178.2, 'upper_centre_y': 389.7, 'gaps': (80.3, 128.5, 112.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Dedicated to the public domain' -> 'Dedicated to the public domain. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Bedstead' -> 'Bedstead MN'
+name 3: 'FontForge 2.0 : Bedstead : 22-6-2020' -> 'FontForge 2.0 : Bedstead : 22-6-2020;MN0.1'
+name 4: 'Bedstead' -> 'Bedstead MN'
+name 5: 'Version 002.002 ' -> 'Version 002.002;MN 0.1'
+name 6: 'Bedstead' -> 'BedsteadMN'
+saved build\BedsteadMN\BedsteadMN-Regular.ttf

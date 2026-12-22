@@ -333,7 +333,8 @@ def build_font(cfg, log):
                     otl.legacy_selective_kerning(font, gname, g["kern_like"], masters, log)
     if has_gpos:
         otl.clone_marks(font, anchor_pairs, log)
-    otl.clone_context_membership(font, pairs, log)
+    otl.clone_context_membership(font, pairs, log, inputs={n for g, spec in todo.items() if spec.get("alternates")
+                                                           for n in [g] + [a for a, q in alt_parent.items() if q == g]})
     for gname, g in todo.items():
         if g.get("_prop") and has_gpos:
             otl.proportional_alternate(font, gname, g["otl_base"], *g["_prop"], log)
@@ -410,7 +411,10 @@ def build_font(cfg, log):
 
 def _cc0(cfg):
     """FONTLOG wording for originals in the public domain."""
-    return ("License 1.1 (see OFL.txt)", "License 1.1 (see OFL.txt)") if cfg.get("license_kind") != "CC0" else \
+    kind = cfg.get("license_kind")
+    if kind == "MIT":
+        return "SIL Open Font License 1.1 (see OFL.txt)", "MIT License (see LICENSE-MIT.txt)"
+    return ("License 1.1 (see OFL.txt)", "License 1.1 (see OFL.txt)") if kind != "CC0" else \
         ("SIL Open Font License 1.1 (see OFL.txt)", "CC0 1.0 public domain dedication (see LICENSE-CC0.txt)")
 
 
@@ -432,7 +436,7 @@ def build(cfg_path, no_statics=False):
             if fn.endswith(".ttf"):
                 os.remove(os.path.join(sdir, fn))
     results = [build_font(fc, log) for fc in font_configs(cfg)]
-    shutil.copyfile(_p(cfg["license"]), os.path.join(out_dir, "LICENSE-CC0.txt" if cfg.get("license_kind") == "CC0" else "OFL.txt"))
+    shutil.copyfile(_p(cfg["license"]), os.path.join(out_dir, f"LICENSE-{cfg['license_kind']}.txt" if cfg.get("license_kind") else "OFL.txt"))
     if not cfg.get("fonts"):
         r = results[0]
         write_fontlog(cfg, out_dir, r["orig_version"], r["todo"], r["built"], r["statics"], r["extra_alts"], r["info"])

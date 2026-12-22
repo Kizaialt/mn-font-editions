@@ -1,6 +1,6 @@
 # FONTLOG for AVA MN
 
-AVA MN is a modified version of **AVA** v1.140 (https://github.com/ggbotnet/fonts-cc0), released under the SIL Open Font License 1.1 (see OFL.txt). It is renamed so that it never clashes with the original.
+AVA MN is a modified version of **AVA** v1.140 (https://github.com/ggbotnet/fonts-cc0), released under the CC0 1.0 public domain dedication (see LICENSE-CC0.txt). It is renamed so that it never clashes with the original.
 
 CC0 1.0 (public domain dedication): no conditions. Named 'AVA MN'.
 

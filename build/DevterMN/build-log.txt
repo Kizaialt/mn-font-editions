@@ -1,0 +1,35 @@
+source: sources/ledger/Ledger-Regular.ttf (v1.003, 452 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 45.0, centre y=374.5, x 108..705 (default)
+    uni04E8 @ default: {'bar_thickness': 45.0, 'bar_center': 374.5, 'bar_x': (108, 705)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 36.0, centre y=242.5, x 79..465 (default)
+    uni04E9 @ default: {'bar_thickness': 36.0, 'bar_center': 242.5, 'bar_x': (79, 465)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 95, x=315, down to y=-315
+    uni04AF @ default: {'stem_width': 95.0, 'stem_x': 314.6, 'descender': -315}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 33.5 (= 0.78 x crossbar 43), angle 20 deg, x 153..560 (62% of the crossbar), centre lines cross the stem axis at y=213.8 and y=444.5; white gaps baseline/between/crossbar = (121.9, 195.0, 170.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (304, 409), 'T_crossbar': (707, 750), 'stroke_thickness': 33.5, 'thickness_ratio': 0.78, 'stroke_vertical': 35.7, 'rise': 148.0, 'angle': 20, 'stroke_x': (153, 560), 'protrusion': 150.9, 'lower_centre_y': 213.8, 'upper_centre_y': 444.5, 'gaps': (121.9, 195.0, 170.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (1/11 look-alike pairs kern alike (Y+A -72 vs Y+uni0410 0; A+Y -180 vs uni0410+Y -68; Y+O -38 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (27 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (5 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (108 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (12 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (3 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 17 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 16 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>.' -> 'Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Ledger' -> 'Devter MN'
+name 3: 'DenisMasharov: Ledger: 2011' -> 'DenisMasharov: Ledger: 2011;MN0.1'
+name 4: 'Ledger' -> 'Devter MN'
+name 5: '1.003' -> 'Version 1.003;MN 0.1'
+name 6: 'Ledger-Regular' -> 'DevterMN-Regular'
+name 7: 'Ledger is a trademark of Denis Masharov.' -> 'Devter MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\DevterMN\DevterMN-Regular.ttf

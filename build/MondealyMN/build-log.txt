@@ -1,0 +1,16 @@
+source: sources/mondealy/Mondealy Font.ttf (v1.000, 226 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (32 units), 10 rows from y=320
+uni04E9 (U+04E9): set on the font's pixel grid (32 units), 7 rows from y=224
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): set on the font's pixel grid (32 units), 10 rows from y=320
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2022 uglycoal' -> 'Copyright (c) 2022 uglycoal. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Mondealy Font' -> 'Mondealy MN'
+name 3: 'Mondealy Font' -> 'Mondealy Font;MN0.1'
+name 4: 'Mondealy Font Regular' -> 'Mondealy MN Regular'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'MondealyFont' -> 'MondealyMN'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\MondealyMN\MondealyMN-Regular.ttf

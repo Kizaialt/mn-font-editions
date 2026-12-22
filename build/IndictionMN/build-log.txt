@@ -1,0 +1,28 @@
+source: sources/indiction/IndictionUnicode.ttf (v1.003, 313 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 1 parts on 'uni043E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 1 parts on 'uni0422'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from uni0423 (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) Vladislav V. Dorosh, Calmius Software, 1996-98, 2002\nDistributed as Indyction UCS as part of CSLTeX, licensed under the LaTeX Project Public License.\nReencoded for Unicode and edited by Aleksandr Andreev, Slavonic Computing Initiative, 2016.\nDistributed as Indiction Unicode under the SIL Open Font License.\n' -> 'Copyright (c) Vladislav V. Dorosh, Calmius Software, 1996-98, 2002\nDistributed as Indyction UCS as part of CSLTeX, licensed under the LaTeX Project Public License.\nReencoded for Unicode and edited by Aleksandr Andreev, Slavonic Computing Initiative, 2016.\nDistributed as Indiction Unicode under the SIL Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Indiction Unicode' -> 'Indiction MN'
+name 3: 'FontForge 2.0 : Indiction Unicode TT : 31-1-2017' -> 'FontForge 2.0 : Indiction Unicode TT : 31-1-2017;MN0.1'
+name 4: 'Indiction Unicode' -> 'Indiction MN'
+name 5: 'Version 001.003 ' -> 'Version 001.003;MN 0.1'
+name 6: 'IndictionUnicode-Regular' -> 'IndictionMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\IndictionMN\IndictionMN-Regular.ttf

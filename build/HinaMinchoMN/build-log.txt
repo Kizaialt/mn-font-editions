@@ -1,0 +1,35 @@
+source: sources/hinamincho/HinaMincho-Regular-prop.ttf (v1.100, 8272 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 32.0, centre y=350.0, x 60..648 (default)
+    uni04E8 @ default: {'bar_thickness': 32.0, 'bar_center': 350.0, 'bar_x': (60, 648)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 29.0, centre y=190.0, x 59..364 (default)
+    uni04E9 @ default: {'bar_thickness': 29.0, 'bar_center': 190.0, 'bar_x': (59, 364)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 66, x=222, down to y=-179
+    uni04AF @ default: {'stem_width': 65.9, 'stem_x': 222.0, 'descender': -179}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 22.7 (= 0.78 x crossbar 29), angle 20 deg, x 145..551 (62% of the crossbar), centre lines cross the stem axis at y=200.6 and y=406.3; white gaps baseline/between/crossbar = (113.5, 181.6, 158.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (311, 385), 'T_crossbar': (651, 680), 'stroke_thickness': 22.7, 'thickness_ratio': 0.78, 'stroke_vertical': 24.1, 'rise': 148.0, 'angle': 20, 'stroke_x': (145, 551), 'protrusion': 166.6, 'lower_centre_y': 200.6, 'upper_centre_y': 406.3, 'gaps': (113.5, 181.6, 158.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/2 look-alike pairs kern alike (Y+A -220 vs Y+uni0410 0; A+Y -220 vs uni0410+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 2 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['2:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['2:Back']
+name 0: 'Copyright 2020 The Hina Mincho Project Authors (https://github.com/satsuyako/Hina-Mincho)' -> 'Copyright 2020 The Hina Mincho Project Authors (https://github.com/satsuyako/Hina-Mincho). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Hina Mincho' -> 'Hina Mincho MN'
+name 3: '1.100;STYK;HinaMincho-Regular' -> '1.100;MN0.2;STYK;HinaMinchoMN-Regular'
+name 4: 'Hina Mincho Regular' -> 'Hina Mincho MN Regular'
+name 5: 'Version 1.100' -> 'Version 1.100;MN 0.2'
+name 6: 'HinaMincho-Regular' -> 'HinaMinchoMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\HinaMinchoMN\HinaMinchoMN-Regular.ttf

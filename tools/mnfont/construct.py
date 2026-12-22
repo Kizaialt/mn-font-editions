@@ -987,13 +987,23 @@ def _dot(cx, cy, r):
     return pts
 
 
+def _clip(shape, box):
+    import pathops
+    x0, y0, x1, y1 = box
+    out = pathops.op(_shape_to_path(shape), _shape_to_path([rect(x0, y0, x1, y1)]), pathops.PathOp.INTERSECTION, fix_winding=True)
+    return _path_to_shape(out)
+
+
 def build_parts(gs, locs, name, spec):
     """Fonts the measured builders do not fit (textured, dotted, blackletter): the letter is
     put together from listed parts and merged.  `base` gives the advance; `keep_base` (default
     true) also gives the first shape.  Parts, in font units:
       {"glyph": n, "fit": [x0, y0, x1, y1], "rotate": deg}   another glyph's outline stretched to
-                                                            the box (null = keep that size), then turned
+                                                            the box (null = keep that size), then turned;
+                                                            "clip": [x0, y0, x1, y1] keeps only that part of it,
+                                                            "contours": [0, ...] only those outlines
       {"poly": [[x, y], ...]}                               a polygon
+      {"cut": [[x, y], ...]}                                a polygon taken away from the parts before it
       {"dots": ["#..#", ...], "px": p, "top": y, "left": x, "r": r}   a dot matrix
     `holes`: polygons cut out of the result."""
     _static_only(locs, name, "parts")
@@ -1002,7 +1012,12 @@ def build_parts(gs, locs, name, spec):
     for q in spec["parts"]:
         if "glyph" in q:
             sh = gs.shape(q["glyph"], {})
+            if "contours" in q:
+                sh = [sh[i] for i in q["contours"]]
+            if "clip" in q:
+                sh = _clip(sh, q["clip"])
             x0, y0, x1, y1 = bounds(sh)
+            q.setdefault("fit", [x0, y0, x1, y1])
             f = [v if v is not None else d for v, d in zip(q["fit"], (None, None, None, None))]
             fx0, fy0, fx1, fy1 = f
             w = (fx1 - fx0) if fx1 is not None else (x1 - x0)
@@ -1015,6 +1030,10 @@ def build_parts(gs, locs, name, spec):
                 sh = [[(cx + (x - cx) * math.cos(a) - (y - cy) * math.sin(a), cy + (x - cx) * math.sin(a) + (y - cy) * math.cos(a), on)
                        for x, y, on in c] for c in sh]
             shapes.append(sh)
+        elif "cut" in q:                      # everything so far, minus this polygon
+            import pathops
+            shapes = [_path_to_shape(pathops.op(_shape_to_path(_union(*shapes)), _shape_to_path([[(x, y, True) for x, y in q["cut"]]]),
+                                                pathops.PathOp.DIFFERENCE, fix_winding=True))]
         elif "poly" in q:
             c = [(x, y, True) for x, y in q["poly"]]
             area = sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))

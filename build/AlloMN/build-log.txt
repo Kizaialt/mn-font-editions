@@ -1,0 +1,181 @@
+source: sources/allo/AlloRUVariable.ttf (v1.003, 814 glyphs, variable)
+masters (normalized): default, opsz=+0.333313, opsz=+1, wght=-1, wght=+0.359985, wght=+1, ROND=-1, ROND=+1, opsz=+0.333313,wght=-1, opsz=+1,wght=-1, opsz=+0.333313,wght=+0.359985, opsz=+0.333313,wght=+1, opsz=+1,wght=+0.359985, opsz=+1,wght=+1, opsz=+0.333313,ROND=-1, opsz=+1,ROND=-1, opsz=+1,ROND=+1, wght=-1,ROND=-1, wght=-1,ROND=+1, wght=+0.359985,ROND=-1, wght=+1,ROND=-1, wght=+0.359985,ROND=+1, wght=+1,ROND=+1, opsz=+0.333313,wght=-1,ROND=-1, opsz=+1,wght=-1,ROND=-1, opsz=+1,wght=-1,ROND=+1, opsz=+0.333313,wght=+1,ROND=-1, opsz=+1,wght=+0.359985,ROND=-1, opsz=+1,wght=+1,ROND=-1, opsz=+0.333313,wght=+0.359985,ROND=+1, opsz=+0.333313,wght=+1,ROND=+1, opsz=+1,wght=+0.359985,ROND=+1, opsz=+1,wght=+1,ROND=+1, opsz=-1, opsz=+0.333313,ROND=+1, opsz=+0.333313,wght=-1,ROND=+1, opsz=+0.333313,wght=+0.359985,ROND=-1
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 168.0, centre y=745.0, x 206..1350 (default)
+    uni04E8 @ default: {'bar_thickness': 168.0, 'bar_center': 745.0, 'bar_x': (206, 1350)}
+    uni04E8 @ {'opsz': 0.333313}: {'bar_thickness': 165.0, 'bar_center': 745.0, 'bar_x': (188, 1349)}
+    uni04E8 @ {'opsz': 1.0}: {'bar_thickness': 157.0, 'bar_center': 745.0, 'bar_x': (153, 1346)}
+    uni04E8 @ {'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (161, 1358)}
+    uni04E8 @ {'wght': 0.359985}: {'bar_thickness': 225.0, 'bar_center': 745.0, 'bar_x': (230, 1334)}
+    uni04E8 @ {'wght': 1.0}: {'bar_thickness': 326.0, 'bar_center': 745.0, 'bar_x': (264, 1313)}
+    uni04E8 @ {'ROND': -1.0}: {'bar_thickness': 168.0, 'bar_center': 745.0, 'bar_x': (206, 1350)}
+    uni04E8 @ {'ROND': 1.0}: {'bar_thickness': 168.0, 'bar_center': 745.0, 'bar_x': (206, 1350)}
+    uni04E8 @ {'opsz': 0.333313, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (136, 1333)}
+    uni04E8 @ {'opsz': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (86, 1283)}
+    uni04E8 @ {'opsz': 0.333313, 'wght': 0.359985}: {'bar_thickness': 227.0, 'bar_center': 745.0, 'bar_x': (212, 1329)}
+    uni04E8 @ {'opsz': 0.333313, 'wght': 1.0}: {'bar_thickness': 338.0, 'bar_center': 745.0, 'bar_x': (252, 1297)}
+    uni04E8 @ {'opsz': 1.0, 'wght': 0.359985}: {'bar_thickness': 231.0, 'bar_center': 745.0, 'bar_x': (178, 1320)}
+    uni04E8 @ {'opsz': 1.0, 'wght': 1.0}: {'bar_thickness': 350.9, 'bar_center': 745.0, 'bar_x': (226, 1267)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 0.333313}: {'bar_thickness': 165.0, 'bar_center': 745.0, 'bar_x': (188, 1349)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 1.0}: {'bar_thickness': 157.0, 'bar_center': 745.0, 'bar_x': (153, 1346)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 1.0}: {'bar_thickness': 157.0, 'bar_center': 745.0, 'bar_x': (153, 1346)}
+    uni04E8 @ {'ROND': -1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (161, 1358)}
+    uni04E8 @ {'ROND': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (161, 1358)}
+    uni04E8 @ {'ROND': -1.0, 'wght': 0.359985}: {'bar_thickness': 225.0, 'bar_center': 745.0, 'bar_x': (230, 1334)}
+    uni04E8 @ {'ROND': -1.0, 'wght': 1.0}: {'bar_thickness': 326.0, 'bar_center': 745.0, 'bar_x': (264, 1313)}
+    uni04E8 @ {'ROND': 1.0, 'wght': 0.359985}: {'bar_thickness': 225.0, 'bar_center': 745.0, 'bar_x': (230, 1334)}
+    uni04E8 @ {'ROND': 1.0, 'wght': 1.0}: {'bar_thickness': 326.0, 'bar_center': 745.0, 'bar_x': (264, 1313)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (136, 1333)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (86, 1283)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (86, 1283)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 1.0}: {'bar_thickness': 338.0, 'bar_center': 745.0, 'bar_x': (252, 1297)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 0.359985}: {'bar_thickness': 231.0, 'bar_center': 745.0, 'bar_x': (178, 1320)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 1.0}: {'bar_thickness': 350.9, 'bar_center': 745.0, 'bar_x': (226, 1267)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'bar_thickness': 227.0, 'bar_center': 745.0, 'bar_x': (212, 1329)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 1.0}: {'bar_thickness': 338.0, 'bar_center': 745.0, 'bar_x': (252, 1297)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 0.359985}: {'bar_thickness': 231.0, 'bar_center': 745.0, 'bar_x': (178, 1320)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 1.0}: {'bar_thickness': 350.9, 'bar_center': 745.0, 'bar_x': (226, 1267)}
+    uni04E8 @ {'opsz': -1.0}: {'bar_thickness': 168.0, 'bar_center': 745.0, 'bar_x': (223, 1367)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 0.333313}: {'bar_thickness': 165.0, 'bar_center': 745.0, 'bar_x': (188, 1349)}
+    uni04E8 @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 745.0, 'bar_x': (136, 1333)}
+    uni04E8 @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'bar_thickness': 227.0, 'bar_center': 745.0, 'bar_x': (212, 1329)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 166.0, centre y=554.0, x 188..1027 (default)
+    uni04E9 @ default: {'bar_thickness': 166.0, 'bar_center': 554.0, 'bar_x': (188, 1027)}
+    uni04E9 @ {'opsz': 0.333313}: {'bar_thickness': 164.0, 'bar_center': 542.5, 'bar_x': (173, 999)}
+    uni04E9 @ {'opsz': 1.0}: {'bar_thickness': 160.0, 'bar_center': 519.5, 'bar_x': (143, 942)}
+    uni04E9 @ {'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 555.0, 'bar_x': (144, 1029)}
+    uni04E9 @ {'wght': 0.359985}: {'bar_thickness': 214.0, 'bar_center': 554.5, 'bar_x': (215, 1018)}
+    uni04E9 @ {'wght': 1.0}: {'bar_thickness': 235.4, 'bar_center': 556.0, 'bar_x': (253, 1012)}
+    uni04E9 @ {'ROND': -1.0}: {'bar_thickness': 166.0, 'bar_center': 554.0, 'bar_x': (188, 1027)}
+    uni04E9 @ {'ROND': 1.0}: {'bar_thickness': 166.0, 'bar_center': 554.0, 'bar_x': (188, 1027)}
+    uni04E9 @ {'opsz': 0.333313, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 543.0, 'bar_x': (118, 1003)}
+    uni04E9 @ {'opsz': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 519.0, 'bar_x': (68, 952)}
+    uni04E9 @ {'opsz': 0.333313, 'wght': 0.359985}: {'bar_thickness': 216.0, 'bar_center': 543.0, 'bar_x': (200, 997)}
+    uni04E9 @ {'opsz': 0.333313, 'wght': 1.0}: {'bar_thickness': 221.4, 'bar_center': 543.5, 'bar_x': (243, 1002)}
+    uni04E9 @ {'opsz': 1.0, 'wght': 0.359985}: {'bar_thickness': 218.0, 'bar_center': 519.5, 'bar_x': (172, 956)}
+    uni04E9 @ {'opsz': 1.0, 'wght': 1.0}: {'bar_thickness': 193.2, 'bar_center': 519.0, 'bar_x': (221, 983)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 0.333313}: {'bar_thickness': 164.0, 'bar_center': 542.5, 'bar_x': (173, 999)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 1.0}: {'bar_thickness': 160.0, 'bar_center': 519.5, 'bar_x': (143, 942)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 1.0}: {'bar_thickness': 160.0, 'bar_center': 519.5, 'bar_x': (143, 942)}
+    uni04E9 @ {'ROND': -1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 555.0, 'bar_x': (144, 1029)}
+    uni04E9 @ {'ROND': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 555.0, 'bar_x': (144, 1029)}
+    uni04E9 @ {'ROND': -1.0, 'wght': 0.359985}: {'bar_thickness': 214.0, 'bar_center': 554.5, 'bar_x': (215, 1018)}
+    uni04E9 @ {'ROND': -1.0, 'wght': 1.0}: {'bar_thickness': 235.4, 'bar_center': 556.0, 'bar_x': (253, 1012)}
+    uni04E9 @ {'ROND': 1.0, 'wght': 0.359985}: {'bar_thickness': 214.0, 'bar_center': 554.5, 'bar_x': (215, 1018)}
+    uni04E9 @ {'ROND': 1.0, 'wght': 1.0}: {'bar_thickness': 235.4, 'bar_center': 556.0, 'bar_x': (253, 1012)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 543.0, 'bar_x': (118, 1003)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 519.0, 'bar_x': (68, 952)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 1.0, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 519.0, 'bar_x': (68, 952)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 1.0}: {'bar_thickness': 221.4, 'bar_center': 543.5, 'bar_x': (243, 1002)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 0.359985}: {'bar_thickness': 218.0, 'bar_center': 519.5, 'bar_x': (172, 956)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 1.0}: {'bar_thickness': 193.2, 'bar_center': 519.0, 'bar_x': (221, 983)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'bar_thickness': 216.0, 'bar_center': 543.0, 'bar_x': (200, 997)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 1.0}: {'bar_thickness': 221.4, 'bar_center': 543.5, 'bar_x': (243, 1002)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 0.359985}: {'bar_thickness': 218.0, 'bar_center': 519.5, 'bar_x': (172, 956)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 1.0}: {'bar_thickness': 193.2, 'bar_center': 519.0, 'bar_x': (221, 983)}
+    uni04E9 @ {'opsz': -1.0}: {'bar_thickness': 166.0, 'bar_center': 554.0, 'bar_x': (205, 1044)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 0.333313}: {'bar_thickness': 164.0, 'bar_center': 542.5, 'bar_x': (173, 999)}
+    uni04E9 @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': -1.0}: {'bar_thickness': 46.0, 'bar_center': 543.0, 'bar_x': (118, 1003)}
+    uni04E9 @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'bar_thickness': 216.0, 'bar_center': 543.0, 'bar_x': (200, 997)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'uni0440''s terminal: stem width 178.0 ('uni0440' 178.0, deslanted), down to y=-390.0; outer arm edges extended to meet a stem of 'uni0440''s width at y=-11.5; stem widened where the join would sit deeper than 0.25 x descender
+    uni04AF @ default: {'mode': 'edges', 'stem': 178.0, 'p_stem': 178.0, 'widened': False, 'stem_x': (460, 638), 'join_y': -11.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 0.333313}: {'mode': 'edges', 'stem': 174.0, 'p_stem': 174.0, 'widened': False, 'stem_x': (441, 615), 'join_y': -7.8, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 1.0}: {'mode': 'edges', 'stem': 165.0, 'p_stem': 165.0, 'widened': False, 'stem_x': (404, 569), 'join_y': 0.8, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'wght': -1.0}: {'mode': 'edges', 'stem': 45.0, 'p_stem': 45.0, 'widened': False, 'stem_x': (519, 564), 'join_y': -19.7, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'wght': 0.359985}: {'mode': 'edges', 'stem': 258.0, 'p_stem': 258.0, 'widened': False, 'stem_x': (435, 693), 'join_y': -41.0, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'wght': 1.0}: {'mode': 'edges', 'stem': 398.2, 'p_stem': 398.0, 'widened': True, 'stem_x': (405, 803), 'join_y': -97.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0}: {'mode': 'edges', 'stem': 178.0, 'p_stem': 178.0, 'widened': False, 'stem_x': (472, 650), 'join_y': -11.9, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0}: {'mode': 'edges', 'stem': 178.0, 'p_stem': 178.0, 'widened': False, 'stem_x': (452, 630), 'join_y': -12.0, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 0.333313, 'wght': -1.0}: {'mode': 'edges', 'stem': 45.0, 'p_stem': 45.0, 'widened': False, 'stem_x': (495, 540), 'join_y': -15.7, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 1.0, 'wght': -1.0}: {'mode': 'edges', 'stem': 46.0, 'p_stem': 46.0, 'widened': False, 'stem_x': (447, 493), 'join_y': -9.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 0.333313, 'wght': 0.359985}: {'mode': 'edges', 'stem': 254.0, 'p_stem': 254.0, 'widened': False, 'stem_x': (417, 671), 'join_y': -37.1, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 0.333313, 'wght': 1.0}: {'mode': 'edges', 'stem': 397.0, 'p_stem': 397.0, 'widened': False, 'stem_x': (393, 790), 'join_y': -89.4, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 1.0, 'wght': 0.359985}: {'mode': 'edges', 'stem': 249.0, 'p_stem': 249.0, 'widened': False, 'stem_x': (381, 630), 'join_y': -25.3, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': 1.0, 'wght': 1.0}: {'mode': 'edges', 'stem': 396.0, 'p_stem': 396.0, 'widened': False, 'stem_x': (372, 768), 'join_y': -76.1, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 0.333313}: {'mode': 'edges', 'stem': 174.0, 'p_stem': 174.0, 'widened': False, 'stem_x': (454, 628), 'join_y': -7.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 1.0}: {'mode': 'edges', 'stem': 165.0, 'p_stem': 165.0, 'widened': False, 'stem_x': (416, 581), 'join_y': 0.0, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 1.0}: {'mode': 'edges', 'stem': 165.0, 'p_stem': 165.0, 'widened': False, 'stem_x': (397, 562), 'join_y': -1.1, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'wght': -1.0}: {'mode': 'edges', 'stem': 45.0, 'p_stem': 45.0, 'widened': False, 'stem_x': (521, 566), 'join_y': -18.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'wght': -1.0}: {'mode': 'edges', 'stem': 45.0, 'p_stem': 45.0, 'widened': False, 'stem_x': (518, 563), 'join_y': -16.8, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'wght': 0.359985}: {'mode': 'edges', 'stem': 258.0, 'p_stem': 258.0, 'widened': False, 'stem_x': (457, 715), 'join_y': -40.6, 'descender': -390.1, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'wght': 1.0}: {'mode': 'edges', 'stem': 398.1, 'p_stem': 398.0, 'widened': True, 'stem_x': (432, 830), 'join_y': -97.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'wght': 0.359985}: {'mode': 'edges', 'stem': 258.0, 'p_stem': 258.0, 'widened': False, 'stem_x': (422, 680), 'join_y': -40.9, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'wght': 1.0}: {'mode': 'edges', 'stem': 398.7, 'p_stem': 398.0, 'widened': True, 'stem_x': (377, 775), 'join_y': -97.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': -1.0}: {'mode': 'edges', 'stem': 45.0, 'p_stem': 45.0, 'widened': False, 'stem_x': (497, 542), 'join_y': -14.9, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 1.0, 'wght': -1.0}: {'mode': 'edges', 'stem': 46.0, 'p_stem': 46.0, 'widened': False, 'stem_x': (450, 496), 'join_y': -9.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 1.0, 'wght': -1.0}: {'mode': 'edges', 'stem': 46.0, 'p_stem': 46.0, 'widened': False, 'stem_x': (446, 492), 'join_y': -8.3, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 1.0}: {'mode': 'edges', 'stem': 397.0, 'p_stem': 397.0, 'widened': False, 'stem_x': (415, 812), 'join_y': -91.4, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 0.359985}: {'mode': 'edges', 'stem': 249.0, 'p_stem': 249.0, 'widened': False, 'stem_x': (402, 652), 'join_y': -25.4, 'descender': -390.1, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 1.0}: {'mode': 'edges', 'stem': 396.0, 'p_stem': 396.0, 'widened': False, 'stem_x': (380, 776), 'join_y': -77.4, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'mode': 'edges', 'stem': 254.0, 'p_stem': 254.0, 'widened': False, 'stem_x': (405, 659), 'join_y': -36.0, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 1.0}: {'mode': 'edges', 'stem': 397.0, 'p_stem': 397.0, 'widened': False, 'stem_x': (366, 763), 'join_y': -90.8, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 0.359985}: {'mode': 'edges', 'stem': 249.0, 'p_stem': 249.0, 'widened': False, 'stem_x': (368, 617), 'join_y': -25.8, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 1.0}: {'mode': 'edges', 'stem': 396.0, 'p_stem': 396.0, 'widened': False, 'stem_x': (344, 740), 'join_y': -77.7, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'opsz': -1.0}: {'mode': 'edges', 'stem': 178.0, 'p_stem': 178.0, 'widened': False, 'stem_x': (476, 654), 'join_y': -11.5, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 0.333313}: {'mode': 'edges', 'stem': 174.0, 'p_stem': 174.0, 'widened': False, 'stem_x': (434, 608), 'join_y': -7.7, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': -1.0}: {'mode': 'edges', 'stem': 45.0, 'p_stem': 45.0, 'widened': False, 'stem_x': (493, 538), 'join_y': -13.4, 'descender': -390.0, 'split_y': -156.0}
+    uni04AF @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'mode': 'edges', 'stem': 254.0, 'p_stem': 254.0, 'widened': False, 'stem_x': (439, 693), 'join_y': -35.9, 'descender': -390.1, 'split_y': -156.1}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 131.0 (= 0.78 x crossbar 168), angle 20 deg, x 300..986 (62% of the crossbar), centre lines cross the stem axis at y=392.9 and y=849.8; white gaps baseline/between/crossbar = (198.4, 317.4, 277.7) (default)
+uni20AE (U+20AE): heaviest master (opsz=+1,wght=+1, heavy rule): thickness 276.1 (0.765 x crossbar), 20 deg, x 203..1077 (protrudes 228.8 past the stem), gaps (41.0, 91.2, 91.2); family internal gaps {'euro': 148.0, 'yen': 76.0, 'e': 160.8} -> rule minimum 91.2
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (549, 737), 'T_crossbar': (1322, 1490), 'stroke_thickness': 131.0, 'thickness_ratio': 0.78, 'stroke_vertical': 139.4, 'rise': 249.6, 'angle': 20, 'stroke_x': (300, 986), 'protrusion': 248.9, 'lower_centre_y': 392.9, 'upper_centre_y': 849.8, 'gaps': (198.4, 317.4, 277.7)}
+    uni20AE @ {'opsz': 0.333313}: {'mode': 'solver', 'T_stem': (535, 719), 'T_crossbar': (1326, 1490), 'stroke_thickness': 127.9, 'thickness_ratio': 0.78, 'stroke_vertical': 136.1, 'rise': 251.8, 'angle': 20, 'stroke_x': (281, 973), 'protrusion': 254.0, 'lower_centre_y': 394.5, 'upper_centre_y': 851.4, 'gaps': (200.5, 320.8, 280.7)}
+    uni20AE @ {'opsz': 1.0}: {'mode': 'solver', 'T_stem': (508, 683), 'T_crossbar': (1333, 1490), 'stroke_thickness': 122.5, 'thickness_ratio': 0.78, 'stroke_vertical': 130.3, 'rise': 256.8, 'angle': 20, 'stroke_x': (243, 948), 'protrusion': 265.3, 'lower_centre_y': 397.5, 'upper_centre_y': 854.0, 'gaps': (203.9, 326.2, 285.4)}
+    uni20AE @ {'wght': -1.0}: {'mode': 'solver', 'T_stem': (589, 635), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 222.7, 'angle': 20, 'stroke_x': (306, 918), 'protrusion': 283.0, 'lower_centre_y': 416.7, 'upper_centre_y': 915.0, 'gaps': (280.8, 449.3, 393.2)}
+    uni20AE @ {'wght': 0.359985}: {'mode': 'solver', 'T_stem': (525, 789), 'T_crossbar': (1265, 1490), 'stroke_thickness': 175.5, 'thickness_ratio': 0.78, 'stroke_vertical': 186.8, 'rise': 263.1, 'angle': 20, 'stroke_x': (296, 1018), 'protrusion': 229.5, 'lower_centre_y': 382.0, 'upper_centre_y': 820.1, 'gaps': (157.1, 251.3, 219.9)}
+    uni20AE @ {'wght': 1.0}: {'mode': 'solver', 'T_stem': (484, 883), 'T_crossbar': (1164, 1490), 'stroke_thickness': 254.3, 'thickness_ratio': 0.78, 'stroke_vertical': 270.6, 'rise': 287.3, 'angle': 20, 'stroke_x': (289, 1078), 'protrusion': 195.1, 'lower_centre_y': 362.8, 'upper_centre_y': 767.6, 'gaps': (83.9, 134.2, 117.4)}
+    uni20AE @ {'ROND': -1.0}: {'mode': 'solver', 'T_stem': (549, 737), 'T_crossbar': (1322, 1490), 'stroke_thickness': 131.0, 'thickness_ratio': 0.78, 'stroke_vertical': 139.4, 'rise': 249.6, 'angle': 20, 'stroke_x': (300, 986), 'protrusion': 248.9, 'lower_centre_y': 392.9, 'upper_centre_y': 849.8, 'gaps': (198.4, 317.4, 277.7)}
+    uni20AE @ {'ROND': 1.0}: {'mode': 'solver', 'T_stem': (549, 737), 'T_crossbar': (1322, 1490), 'stroke_thickness': 131.0, 'thickness_ratio': 0.78, 'stroke_vertical': 139.4, 'rise': 249.6, 'angle': 20, 'stroke_x': (300, 986), 'protrusion': 248.9, 'lower_centre_y': 392.9, 'upper_centre_y': 849.8, 'gaps': (198.4, 317.4, 277.7)}
+    uni20AE @ {'opsz': 0.333313, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (576, 622), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 230.6, 'angle': 20, 'stroke_x': (282, 916), 'protrusion': 293.8, 'lower_centre_y': 418.7, 'upper_centre_y': 913.8, 'gaps': (278.9, 446.2, 390.4)}
+    uni20AE @ {'opsz': 1.0, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (549, 595), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 246.6, 'angle': 20, 'stroke_x': (233, 911), 'protrusion': 315.8, 'lower_centre_y': 422.7, 'upper_centre_y': 911.4, 'gaps': (274.9, 439.8, 384.8)}
+    uni20AE @ {'opsz': 0.333313, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (511, 774), 'T_crossbar': (1263, 1490), 'stroke_thickness': 177.1, 'thickness_ratio': 0.78, 'stroke_vertical': 188.4, 'rise': 263.6, 'angle': 20, 'stroke_x': (280, 1004), 'protrusion': 230.8, 'lower_centre_y': 381.6, 'upper_centre_y': 819.1, 'gaps': (155.6, 249.0, 217.9)}
+    uni20AE @ {'opsz': 0.333313, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (466, 871), 'T_crossbar': (1152, 1490), 'stroke_thickness': 263.6, 'thickness_ratio': 0.78, 'stroke_vertical': 280.6, 'rise': 284.1, 'angle': 20, 'stroke_x': (278, 1059), 'protrusion': 187.8, 'lower_centre_y': 359.0, 'upper_centre_y': 762.3, 'gaps': (76.7, 122.7, 107.4)}
+    uni20AE @ {'opsz': 1.0, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (480, 742), 'T_crossbar': (1260, 1490), 'stroke_thickness': 179.4, 'thickness_ratio': 0.78, 'stroke_vertical': 190.9, 'rise': 264.7, 'angle': 20, 'stroke_x': (247, 975), 'protrusion': 232.6, 'lower_centre_y': 381.2, 'upper_centre_y': 817.5, 'gaps': (153.4, 245.4, 214.7)}
+    uni20AE @ {'opsz': 1.0, 'wght': 1.0}: {'mode': 'heavy rule', 'T_stem': (432, 848), 'T_crossbar': (1129, 1490), 'stroke_thickness': 276.1, 'thickness_ratio': 0.765, 'stroke_vertical': 293.8, 'rise': 318.0, 'angle': 20, 'stroke_x': (203, 1077), 'protrusion': 228.8, 'lower_centre_y': 346.9, 'upper_centre_y': 731.9, 'gaps': (41.0, 91.2, 91.2), 'family_gaps': {'euro': 148.0, 'yen': 76.0, 'e': 160.8}, 'min_internal_gap': 91.2}
+    uni20AE @ {'ROND': -1.0, 'opsz': 0.333313}: {'mode': 'solver', 'T_stem': (535, 719), 'T_crossbar': (1326, 1490), 'stroke_thickness': 127.9, 'thickness_ratio': 0.78, 'stroke_vertical': 136.1, 'rise': 251.8, 'angle': 20, 'stroke_x': (281, 973), 'protrusion': 254.0, 'lower_centre_y': 394.5, 'upper_centre_y': 851.4, 'gaps': (200.5, 320.8, 280.7)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 1.0}: {'mode': 'solver', 'T_stem': (508, 683), 'T_crossbar': (1333, 1490), 'stroke_thickness': 122.5, 'thickness_ratio': 0.78, 'stroke_vertical': 130.3, 'rise': 256.8, 'angle': 20, 'stroke_x': (243, 948), 'protrusion': 265.3, 'lower_centre_y': 397.5, 'upper_centre_y': 854.0, 'gaps': (203.9, 326.2, 285.4)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 1.0}: {'mode': 'solver', 'T_stem': (508, 683), 'T_crossbar': (1333, 1490), 'stroke_thickness': 122.5, 'thickness_ratio': 0.78, 'stroke_vertical': 130.3, 'rise': 256.8, 'angle': 20, 'stroke_x': (243, 948), 'protrusion': 265.3, 'lower_centre_y': 397.5, 'upper_centre_y': 854.0, 'gaps': (203.9, 326.2, 285.4)}
+    uni20AE @ {'ROND': -1.0, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (589, 635), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 222.7, 'angle': 20, 'stroke_x': (306, 918), 'protrusion': 283.0, 'lower_centre_y': 416.7, 'upper_centre_y': 915.0, 'gaps': (280.8, 449.3, 393.2)}
+    uni20AE @ {'ROND': 1.0, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (589, 635), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 222.7, 'angle': 20, 'stroke_x': (306, 918), 'protrusion': 283.0, 'lower_centre_y': 416.7, 'upper_centre_y': 915.0, 'gaps': (280.8, 449.3, 393.2)}
+    uni20AE @ {'ROND': -1.0, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (525, 789), 'T_crossbar': (1265, 1490), 'stroke_thickness': 175.5, 'thickness_ratio': 0.78, 'stroke_vertical': 186.8, 'rise': 263.1, 'angle': 20, 'stroke_x': (296, 1018), 'protrusion': 229.5, 'lower_centre_y': 382.0, 'upper_centre_y': 820.1, 'gaps': (157.1, 251.3, 219.9)}
+    uni20AE @ {'ROND': -1.0, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (484, 883), 'T_crossbar': (1164, 1490), 'stroke_thickness': 254.3, 'thickness_ratio': 0.78, 'stroke_vertical': 270.6, 'rise': 287.3, 'angle': 20, 'stroke_x': (289, 1078), 'protrusion': 195.1, 'lower_centre_y': 362.8, 'upper_centre_y': 767.6, 'gaps': (83.9, 134.2, 117.4)}
+    uni20AE @ {'ROND': 1.0, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (525, 789), 'T_crossbar': (1265, 1490), 'stroke_thickness': 175.5, 'thickness_ratio': 0.78, 'stroke_vertical': 186.8, 'rise': 263.1, 'angle': 20, 'stroke_x': (296, 1018), 'protrusion': 229.5, 'lower_centre_y': 382.0, 'upper_centre_y': 820.1, 'gaps': (157.1, 251.3, 219.9)}
+    uni20AE @ {'ROND': 1.0, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (484, 883), 'T_crossbar': (1164, 1490), 'stroke_thickness': 254.3, 'thickness_ratio': 0.78, 'stroke_vertical': 270.6, 'rise': 287.3, 'angle': 20, 'stroke_x': (289, 1078), 'protrusion': 195.1, 'lower_centre_y': 362.8, 'upper_centre_y': 767.6, 'gaps': (83.9, 134.2, 117.4)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (576, 622), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 230.7, 'angle': 20, 'stroke_x': (282, 916), 'protrusion': 293.9, 'lower_centre_y': 418.7, 'upper_centre_y': 913.8, 'gaps': (278.8, 446.2, 390.4)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 1.0, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (549, 595), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 246.6, 'angle': 20, 'stroke_x': (233, 911), 'protrusion': 315.8, 'lower_centre_y': 422.7, 'upper_centre_y': 911.4, 'gaps': (274.9, 439.8, 384.8)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 1.0, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (549, 595), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 246.6, 'angle': 20, 'stroke_x': (233, 911), 'protrusion': 315.8, 'lower_centre_y': 422.7, 'upper_centre_y': 911.4, 'gaps': (274.9, 439.8, 384.8)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (466, 871), 'T_crossbar': (1152, 1490), 'stroke_thickness': 263.6, 'thickness_ratio': 0.78, 'stroke_vertical': 280.6, 'rise': 284.1, 'angle': 20, 'stroke_x': (278, 1059), 'protrusion': 187.8, 'lower_centre_y': 359.0, 'upper_centre_y': 762.3, 'gaps': (76.7, 122.7, 107.4)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (480, 742), 'T_crossbar': (1260, 1490), 'stroke_thickness': 179.4, 'thickness_ratio': 0.78, 'stroke_vertical': 190.9, 'rise': 264.7, 'angle': 20, 'stroke_x': (247, 975), 'protrusion': 232.6, 'lower_centre_y': 381.2, 'upper_centre_y': 817.5, 'gaps': (153.4, 245.4, 214.7)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 1.0, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (432, 848), 'T_crossbar': (1129, 1490), 'stroke_thickness': 281.6, 'thickness_ratio': 0.78, 'stroke_vertical': 299.7, 'rise': 278.2, 'angle': 20, 'stroke_x': (258, 1022), 'protrusion': 174.2, 'lower_centre_y': 351.8, 'upper_centre_y': 752.0, 'gaps': (62.9, 100.6, 88.0)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (511, 774), 'T_crossbar': (1263, 1490), 'stroke_thickness': 177.1, 'thickness_ratio': 0.78, 'stroke_vertical': 188.4, 'rise': 263.6, 'angle': 20, 'stroke_x': (280, 1004), 'protrusion': 230.8, 'lower_centre_y': 381.6, 'upper_centre_y': 819.1, 'gaps': (155.6, 249.0, 217.9)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (466, 871), 'T_crossbar': (1152, 1490), 'stroke_thickness': 263.6, 'thickness_ratio': 0.78, 'stroke_vertical': 280.6, 'rise': 284.1, 'angle': 20, 'stroke_x': (278, 1059), 'protrusion': 187.8, 'lower_centre_y': 359.0, 'upper_centre_y': 762.3, 'gaps': (76.7, 122.7, 107.4)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (480, 742), 'T_crossbar': (1260, 1490), 'stroke_thickness': 179.4, 'thickness_ratio': 0.78, 'stroke_vertical': 190.9, 'rise': 264.7, 'angle': 20, 'stroke_x': (247, 975), 'protrusion': 232.6, 'lower_centre_y': 381.2, 'upper_centre_y': 817.5, 'gaps': (153.4, 245.4, 214.7)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 1.0, 'wght': 1.0}: {'mode': 'solver', 'T_stem': (432, 848), 'T_crossbar': (1129, 1490), 'stroke_thickness': 281.6, 'thickness_ratio': 0.78, 'stroke_vertical': 299.7, 'rise': 278.2, 'angle': 20, 'stroke_x': (258, 1022), 'protrusion': 174.2, 'lower_centre_y': 351.8, 'upper_centre_y': 752.0, 'gaps': (62.9, 100.6, 88.0)}
+    uni20AE @ {'opsz': -1.0}: {'mode': 'solver', 'T_stem': (566, 754), 'T_crossbar': (1322, 1490), 'stroke_thickness': 131.0, 'thickness_ratio': 0.78, 'stroke_vertical': 139.4, 'rise': 249.6, 'angle': 20, 'stroke_x': (317, 1003), 'protrusion': 248.9, 'lower_centre_y': 392.9, 'upper_centre_y': 849.8, 'gaps': (198.4, 317.4, 277.7)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 0.333313}: {'mode': 'solver', 'T_stem': (535, 719), 'T_crossbar': (1326, 1490), 'stroke_thickness': 127.9, 'thickness_ratio': 0.78, 'stroke_vertical': 136.1, 'rise': 251.8, 'angle': 20, 'stroke_x': (281, 973), 'protrusion': 254.0, 'lower_centre_y': 394.5, 'upper_centre_y': 851.4, 'gaps': (200.5, 320.8, 280.7)}
+    uni20AE @ {'ROND': 1.0, 'opsz': 0.333313, 'wght': -1.0}: {'mode': 'solver', 'T_stem': (576, 622), 'T_crossbar': (1444, 1490), 'stroke_thickness': 46.0, 'thickness_ratio': 1.0, 'stroke_vertical': 49.0, 'rise': 230.6, 'angle': 20, 'stroke_x': (282, 916), 'protrusion': 293.8, 'lower_centre_y': 418.7, 'upper_centre_y': 913.8, 'gaps': (278.9, 446.2, 390.4)}
+    uni20AE @ {'ROND': -1.0, 'opsz': 0.333313, 'wght': 0.359985}: {'mode': 'solver', 'T_stem': (511, 774), 'T_crossbar': (1263, 1490), 'stroke_thickness': 177.1, 'thickness_ratio': 0.78, 'stroke_vertical': 188.4, 'rise': 263.8, 'angle': 20, 'stroke_x': (280, 1005), 'protrusion': 231.1, 'lower_centre_y': 381.5, 'upper_centre_y': 819.0, 'gaps': (155.7, 249.1, 217.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (15/22 look-alike pairs kern alike (Y+n -79 vs Y+uni043D 0; n+Y -149 vs uni043D+Y 0; Y+r -79 vs Y+uni0433 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (2 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (6 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (4 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 39 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE+four capped: T+four -> per-master values [-69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69]
+kern: uni20AE+four.ss01 capped: T+four.ss01 -> per-master values [-69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69, -69]
+kern: uni20AE+four.subs capped: T+four.subs -> per-master values [-126, -126, -126, -126, -81, 0.0, -126, -126, -126, -126, -81, 0.0, -81, 0.0, -126, -126, -126, -126, -126, -81, 0.0, -81, 0.0, -126, -126, -126, 0.0, -81, 0.0, -81, 0.0, -81, 0.0, -126, -126, -126, -81]
+kern: uni20AE digit/punctuation pairs from T: 71 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (3 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+name 0: 'Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter). Cyrillic: AlloRU (https://github.com/0nigiris/AlloRU)' -> 'Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter). Cyrillic: AlloRU (https://github.com/0nigiris/AlloRU). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'AlloRU Variable' -> 'Allo MN'
+name 3: 'AlloRU Variable Regular' -> 'AlloRU Variable Regular;MN0.1'
+name 4: 'AlloRU Variable Regular' -> 'Allo MN Regular'
+name 5: 'Version 1.003' -> 'Version 1.003;MN 0.1'
+name 6: 'AlloRUVariable-Regular' -> 'AlloMN-Regular'
+saved build\AlloMN\AlloMN-Regular.ttf

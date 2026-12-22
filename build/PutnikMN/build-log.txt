@@ -1,0 +1,27 @@
+source: sources/putnik/Putnik.ttf (v1.022, 92 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 2 parts on 'uni0422'
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from uni0423 (0 subtables)
+mark: uni04AF base anchors cloned from uni0443 (0 subtables)
+name 0: 'Copyright (c) 2020, la-ninpre' -> 'Copyright (c) 2020, la-ninpre. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Putnik' -> 'Putnik MN'
+name 3: '1.022;PfEd;Putnik' -> '1.022;MN0.1;PfEd;PutnikMN'
+name 4: 'Putnik Regular' -> 'Putnik MN Regular'
+name 5: 'Version 1.022' -> 'Version 1.022;MN 0.1'
+name 6: 'Putnik' -> 'PutnikMN'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\PutnikMN\PutnikMN-Regular.ttf

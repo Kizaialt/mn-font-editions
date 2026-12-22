@@ -1,0 +1,16 @@
+source: sources/fsdpixel/FSDPixel-Regular.ttf (v1.000, 177 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (64 units), 14 rows from y=896
+uni04E9 (U+04E9): set on the font's pixel grid (64 units), 14 rows from y=896
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,0)
+uni20AE (U+20AE): set on the font's pixel grid (64 units), 14 rows from y=896
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2026 Mexanik95 (F.S.D.). Pixel letters from the F.S.D. menu.' -> 'Copyright 2026 Mexanik95 (F.S.D.). Pixel letters from the F.S.D. menu. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'FSD Pixel' -> 'FSD Pixel MN'
+name 3: 'FSD Pixel Regular 1.000' -> 'FSD Pixel Regular 1.000;MN0.1'
+name 4: 'FSD Pixel Regular' -> 'FSD Pixel MN Regular'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'FSDPixel-Regular' -> 'FSDPixelMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\FSDPixelMN\FSDPixelMN-Regular.ttf
