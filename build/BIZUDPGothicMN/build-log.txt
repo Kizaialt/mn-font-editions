@@ -1,0 +1,20 @@
+source: sources/bizudpgothic/BIZUDPGothic-Regular-prop.ttf (v1.051, 13932 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 160.0, centre y=778.0, x 203..1558 (default)
+    uni04E8 @ default: {'bar_thickness': 160.0, 'bar_center': 778.0, 'bar_x': (203, 1558)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 164.0, centre y=551.0, x 194..1198 (default)
+    uni04E9 @ default: {'bar_thickness': 164.0, 'bar_center': 551.0, 'bar_x': (194, 1198)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 186, x=594, down to y=-244
+    uni04AF @ default: {'stem_width': 186.0, 'stem_x': 594.5, 'descender': -244}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 131.0 (= 0.78 x crossbar 168), angle 20 deg, x 288..1146 (62% of the crossbar), centre lines cross the stem axis at y=399.8 and y=899.2; white gaps baseline/between/crossbar = (224.9, 359.9, 314.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (625, 809), 'T_crossbar': (1440, 1608), 'stroke_thickness': 131.0, 'thickness_ratio': 0.78, 'stroke_vertical': 139.4, 'rise': 312.3, 'angle': 20, 'stroke_x': (288, 1146), 'protrusion': 337.0, 'lower_centre_y': 399.8, 'upper_centre_y': 899.2, 'gaps': (224.9, 359.9, 314.9)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2022 The BIZ UDGothic Project Authors (https://github.com/googlefonts/morisawa-biz-ud-gothic)' -> 'Copyright 2022 The BIZ UDGothic Project Authors (https://github.com/googlefonts/morisawa-biz-ud-gothic). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'BIZ UDPGothic' -> 'BIZ UDPGothic MN'
+name 3: '001;MRSW;BIZ-UDPGothic' -> '001;MN0.2;MRSW;BIZ-UDPGothic'
+name 4: 'BIZ UDPGothic' -> 'BIZ UDPGothic MN'
+name 5: 'Version 1.051' -> 'Version 1.051;MN 0.2'
+name 6: 'BIZUDPGothic-Regular' -> 'BIZUDPGothicMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\BIZUDPGothicMN\BIZUDPGothicMN-Regular.ttf

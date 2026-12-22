@@ -1,0 +1,36 @@
+source: sources/librecaslontext/LibreCaslonTextCyrillic-Regular.ttf (v1.203, 647 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 40.0, centre y=385.0, x 118..718 (default)
+    uni04E8 @ default: {'bar_thickness': 40.0, 'bar_center': 385.0, 'bar_x': (118, 718)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 39.0, centre y=265.0, x 98..518 (default)
+    uni04E9 @ default: {'bar_thickness': 39.0, 'bar_center': 265.0, 'bar_x': (98, 518)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 95, x=285, down to y=-250
+    uni04AF @ default: {'stem_width': 95.0, 'stem_x': 284.8, 'descender': -250}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 31.2 (= 0.78 x crossbar 40), angle 20 deg, x 150..607 (62% of the crossbar), centre lines cross the stem axis at y=224.0 and y=456.2; white gaps baseline/between/crossbar = (124.4, 199.0, 174.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (326, 431), 'T_crossbar': (730, 770), 'stroke_thickness': 31.2, 'thickness_ratio': 0.78, 'stroke_vertical': 33.2, 'rise': 166.1, 'angle': 20, 'stroke_x': (150, 607), 'protrusion': 175.7, 'lower_centre_y': 224.0, 'upper_centre_y': 456.2, 'gaps': (124.4, 199.0, 174.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/25 look-alike pairs kern alike (Y+A -74 vs Y+uni0410 0; A+Y -78 vs uni0410+Y 0; Y+O -40 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (22 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (8 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (15 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (9 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (11 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (11 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (10 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (17 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 41 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE+four capped: T+four -> per-master values [-22]
+kern: uni20AE+four.oldstyle capped: T+four.oldstyle -> per-master values [-25]
+kern: uni20AE digit/punctuation pairs from T: 50 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2012, Impallari Type (www.impallari.com)' -> 'Copyright (c) 2012, Impallari Type (www.impallari.com). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Libre Caslon Text Cyrillic' -> 'Libre Caslon Text MN'
+name 3: 'Version 1.203;BRBA;LibreCaslonTextCyrillic-Reg;2025;FL720' -> 'Version 1.203;MN0.1;BRBA;LibreCaslonTextMN-Reg;2025;FL720'
+name 4: 'Libre Caslon Text Cyrillic' -> 'Libre Caslon Text MN'
+name 5: 'Version 1.203' -> 'Version 1.203;MN 0.1'
+name 6: 'LibreCaslonTextCyrillic-Regular' -> 'LibreCaslonTextMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\LibreCaslonTextMN\LibreCaslonTextMN-Regular.ttf

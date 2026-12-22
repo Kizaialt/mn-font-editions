@@ -1,0 +1,19 @@
+source: sources/permanentmarker/PermanentMarker-Regular.ttf (v1.000, 303 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.3099; using 0.3099
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' merged with a bar (union): thickness 124, centre y=376, x 139..676
+    uni04E8 @ default: {'bar_thickness': 124.1, 'bar_center': 376.0, 'bar_x': (139, 676)}
+uni04E9 (U+04E9): 'uni043E' merged with a bar (union): thickness 124, centre y=376, x 139..676
+    uni04E9 @ default: {'bar_thickness': 124.1, 'bar_center': 376.0, 'bar_x': (139, 676)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 120.9 (= 0.69 x crossbar 175), angle 20 deg, x -81..418 (62% of the crossbar), centre lines cross the stem axis at y=159.9 and y=329.8; white gaps baseline/between/crossbar = (25.7, 41.2, 36.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (93, 245), 'T_crossbar': (521, 696), 'stroke_thickness': 120.9, 'thickness_ratio': 0.692, 'stroke_vertical': 128.7, 'rise': 181.6, 'angle': 20, 'stroke_x': (-81, 418), 'protrusion': 173.3, 'lower_centre_y': 159.9, 'upper_centre_y': 329.8, 'gaps': (25.7, 41.2, 36.0)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2010 by Font Diner, Inc. All rights reserved.' -> 'Copyright (c) 2010 by Font Diner, Inc. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Permanent Marker' -> 'Permanent Marker MN'
+name 3: 'Version 0.001;XXXX;PermanentMarkerRegular;2022;FL801' -> 'Version 0.001;MN0.1;XXXX;PermanentMarkerMNRegular;2022;FL801'
+name 4: 'Permanent Marker' -> 'Permanent Marker MN'
+name 5: 'Version 0.001' -> 'Version 0.001;MN 0.1'
+name 6: 'PermanentMarker-Regular' -> 'PermanentMarkerMN-Regular'
+saved build\PermanentMarkerMN\PermanentMarkerMN-Regular.ttf

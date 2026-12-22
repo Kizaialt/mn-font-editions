@@ -1,0 +1,20 @@
+source: sources/neuesoviet/PTFNeueSoviet-Regular.ttf (v2.000, 228 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 119.0, centre y=271.0, x 89..467 (default)
+    uni04E8 @ default: {'bar_thickness': 119.0, 'bar_center': 271.0, 'bar_x': (89, 467)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 119.0, centre y=271.0, x 89..467 (default)
+    uni04E9 @ default: {'bar_thickness': 119.0, 'bar_center': 271.0, 'bar_x': (89, 467)}
+uni04AE (U+04AE): 'V' merged with a straight stem (union) from uni0440: width 151, x=286, down to y=-204
+    uni04AE @ default: {'stem_width': 151.0, 'stem_x': 285.5, 'descender': -204}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 151, x=286, down to y=-204
+    uni04AF @ default: {'stem_width': 151.0, 'stem_x': 285.5, 'descender': -204}
+uni20AE (U+20AE): put together from 4 parts
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2023 Boris Zhuravlev, Copyright (c) 2016-2020 The Inter Project Authors' -> 'Copyright (c) 2023 Boris Zhuravlev, Copyright (c) 2016-2020 The Inter Project Authors. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'PTF Neue Soviet' -> 'Uildver MN'
+name 3: '2.000;PTF;PTFNeueSoviet-Regular' -> '2.000;MN0.1;PTF;UildverMN-Regular'
+name 4: 'PTF Neue Soviet' -> 'Uildver MN'
+name 5: 'Version 2.000' -> 'Version 2.000;MN 0.1'
+name 6: 'PTFNeueSoviet-Regular' -> 'UildverMN-Regular'
+name 13: 'SIL Open Font License v1.1' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\UildverMN\UildverMN-Regular.ttf

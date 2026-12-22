@@ -1,0 +1,15 @@
+source: sources/px512x16serif/512x16Serif.ttf (v1.000, 709 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (64 units), 12 rows from y=768
+uni04E9 (U+04E9): set on the font's pixel grid (64 units), 8 rows from y=512
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (64 units), 10 rows from y=512
+uni20AE (U+20AE): set on the font's pixel grid (64 units), 12 rows from y=768
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'unnamed' -> 'unnamed. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: '512x16Serif' -> '512x16 Serif MN'
+name 3: 'unnamed:512x16Serif' -> 'unnamed:512x16Serif;MN0.1'
+name 4: '512x16Serif' -> '512x16 Serif MN'
+name 5: 'Version 001.000 ' -> 'Version 001.000;MN 0.1'
+name 6: '512x16Serif-Regular' -> '512x16SerifMN-Regular'
+saved build\512x16SerifMN\512x16SerifMN-Regular.ttf

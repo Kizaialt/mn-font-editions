@@ -1,0 +1,39 @@
+source: sources/stixtwotext/STIXTwoText-Regular.ttf (v2.130, 2221 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 39.0, centre y=328.5, x 103..634 (default)
+    uni04E8 @ default: {'bar_thickness': 39.0, 'bar_center': 328.5, 'bar_x': (103, 634)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 36.0, centre y=237.5, x 81..434 (default)
+    uni04E9 @ default: {'bar_thickness': 36.0, 'bar_center': 237.5, 'bar_x': (81, 434)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 83, x=241, down to y=-220
+    uni04AF @ default: {'stem_width': 83.0, 'stem_x': 241.2, 'descender': -220}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 38.2 (= 0.78 x crossbar 49), angle 20 deg, x 124..479 (62% of the crossbar), centre lines cross the stem axis at y=184.3 and y=384.0; white gaps baseline/between/crossbar = (99.4, 159.1, 139.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (255, 348), 'T_crossbar': (608, 657), 'stroke_thickness': 38.2, 'thickness_ratio': 0.78, 'stroke_vertical': 40.6, 'rise': 129.1, 'angle': 20, 'stroke_x': (124, 479), 'protrusion': 130.8, 'lower_centre_y': 184.3, 'upper_centre_y': 384.0, 'gaps': (99.4, 159.1, 139.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/15 look-alike pairs kern alike (Y+A -90 vs Y+uni0410 0; A+Y -90 vs uni0410+Y 0; Y+O -40 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (11 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (11 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (55 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (38 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (13 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (17 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (17 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (62 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 25 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE+four.sups capped: T+four.sups -> per-master values [20]
+kern: uni20AE digit/punctuation pairs from T: 67 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (4 subtables)
+mark: uni04E9 base anchors cloned from uni043E (4 subtables)
+mark: uni04AE base anchors cloned from Y (4 subtables)
+mark: uni04AF base anchors cloned from v (4 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['3:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['3:Back']
+name 0: 'Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)' -> 'Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'STIX Two Text' -> 'Tomyo MN'
+name 3: '2.13 b171;STIX;STIXTwoText' -> '2.13 b171;MN0.1;STIX;TomyoMN'
+name 4: 'STIX Two Text' -> 'Tomyo MN'
+name 5: 'Version 2.13 b171' -> 'Version 2.13;MN 0.1'
+name 6: 'STIXTwoText' -> 'TomyoMN'
+name 7: 'STIX Fonts and STIX Two are trademarks of The Institute of Electrical and Electronics Engineers, Inc.' -> 'Tomyo MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 25: 'STIXTwoTextRoman' -> 'TomyoMNRoman'
+saved build\TomyoMN\TomyoMN-Regular.ttf

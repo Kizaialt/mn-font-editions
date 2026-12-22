@@ -1,0 +1,19 @@
+source: sources/kobzamono/KobzaMono-Regular.ttf (v0.100, 747 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 158.0, centre y=711.0, x 237..869 (default)
+    uni04E8 @ default: {'bar_thickness': 158.0, 'bar_center': 711.0, 'bar_x': (237, 869)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 158.0, centre y=553.0, x 237..869 (default)
+    uni04E9 @ default: {'bar_thickness': 158.0, 'bar_center': 553.0, 'bar_x': (237, 869)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 158, x=553, down to y=-474
+    uni04AF @ default: {'stem_width': 158.0, 'stem_x': 553.0, 'descender': -474}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 123.2 (= 0.78 x crossbar 158), angle 20 deg, x 308..798 (62% of the crossbar), centre lines cross the stem axis at y=360.6 and y=821.1; white gaps baseline/between/crossbar = (205.9, 329.4, 288.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (474, 632), 'T_crossbar': (1264, 1422), 'stroke_thickness': 123.2, 'thickness_ratio': 0.78, 'stroke_vertical': 131.1, 'rise': 178.3, 'angle': 20, 'stroke_x': (308, 798), 'protrusion': 165.9, 'lower_centre_y': 360.6, 'upper_centre_y': 821.1, 'gaps': (205.9, 329.4, 288.2)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2006-2023, Damien Guard https://damieng.com, with Reserved Font Name "Envy Code R". Cyrillic additions Copyright (c) 2026, The Kobza Mono Authors (https://github.com/vitalii4reva/kobza-mono)' -> 'Copyright (c) 2006-2023, Damien Guard https://damieng.com, with Reserved Font Name "Envy Code R". Cyrillic additions Copyright (c) 2026, The Kobza Mono Authors (https://github.com/vitalii4reva/kobza-mono). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Kobza Mono' -> 'Kobza Mono MN'
+name 3: 'KobzaMono-Regular;0.100' -> 'KobzaMonoMN-Regular;MN0.1;0.100'
+name 4: 'Kobza Mono Regular' -> 'Kobza Mono MN Regular'
+name 5: 'Version 0.100' -> 'Version 0.100;MN 0.1'
+name 6: 'KobzaMono-Regular' -> 'KobzaMonoMN-Regular'
+saved build\KobzaMonoMN\KobzaMonoMN-Regular.ttf
