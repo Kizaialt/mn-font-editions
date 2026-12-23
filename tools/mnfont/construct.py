@@ -784,6 +784,12 @@ def _union(*shapes):
     return shape
 
 
+def _self_overlap(shape):
+    import pathops
+    p = _shape_to_path(shape)
+    return abs(abs(p.area) - abs(pathops.simplify(p, fix_winding=True).area))
+
+
 def _static_only(locs, name, method):
     if len(locs) != 1 or locs[0]:
         raise ValueError(f"{name}: method {method} works on static fonts only")
@@ -1074,7 +1080,12 @@ def build_parts(gs, locs, name, spec):
         area = sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))
         merged.append(c if area > 0 else c[::-1])
     b = Built(name, "simple", metrics_base=base)
-    b.shapes[()] = round_shape(merged)
+    shape = round_shape(merged)
+    for _ in range(6):         # rounding to whole units can make neighbouring edges cross by a hair: merge again until they don't
+        if _self_overlap(shape) < 1:
+            break
+        shape = round_shape([c for c in _union(shape, shape) if abs(sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))) >= 40])
+    b.shapes[()] = shape
     b.notes.append(spec.get("note") or f"put together from {len(shapes)} parts" + (f" on '{base}'" if spec.get("keep_base", True) else ""))
     return b
 

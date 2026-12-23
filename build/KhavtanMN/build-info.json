@@ -1,0 +1,85 @@
+{
+ "family": "Khavtan MN",
+ "fonts": [
+  {
+   "file": "KhavtanMN-Regular.ttf",
+   "source": "sources/catdyfa/CAT_DyFa.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "Ocyril",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "ocyril",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "ucyril",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "Ocyril",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "ocyril",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "clone",
+     "base": "Ucyril",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "ucyril",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04E8": "Ocyril",
+    "uni04E9": "ocyril",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

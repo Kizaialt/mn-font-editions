@@ -1,0 +1,35 @@
+source: sources/kanalisirung/Kanalisirung.ttf (v1.000, 463 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 95.0, centre y=396.0, x 98..390 (default)
+    uni04E8 @ default: {'bar_thickness': 95.0, 'bar_center': 396.0, 'bar_x': (98, 390)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 95.0, centre y=396.0, x 98..390 (default)
+    uni04E9 @ default: {'bar_thickness': 95.0, 'bar_center': 396.0, 'bar_x': (98, 390)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 74.9 (= 0.78 x crossbar 96), angle 20 deg, x 122..352 (62% of the crossbar), centre lines cross the stem axis at y=202.0 and y=451.5; white gaps baseline/between/crossbar = (106.2, 169.9, 148.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (189, 285), 'T_crossbar': (682, 778), 'stroke_thickness': 74.9, 'thickness_ratio': 0.78, 'stroke_vertical': 79.7, 'rise': 83.9, 'angle': 20, 'stroke_x': (122, 352), 'protrusion': 67.3, 'lower_centre_y': 202.0, 'upper_centre_y': 451.5, 'gaps': (106.2, 169.9, 148.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/3 look-alike pairs kern alike (Y+a -148 vs Y+afii10065 0; Y+c -71 vs Y+afii10083 0; Y+r -31 vs Y+afii10068 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 3 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 1 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2014 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2014 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Kanalisirung' -> 'Gudamj MN'
+name 3: 'PeterWiegel: Kanalisirung: 2014' -> 'PeterWiegel: Kanalisirung: 2014;MN0.1'
+name 4: 'Kanalisirung' -> 'Gudamj MN'
+name 5: '1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Kanalisirung-Regular' -> 'GudamjMN-Regular'
+name 7: 'Not So Good is a trademark of Peter Wiegel.' -> 'Gudamj MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'under SIL OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Kanalisirung' -> 'Gudamj MN'
+saved build\GudamjMN\GudamjMN-Regular.ttf

@@ -1,0 +1,35 @@
+source: sources/tschichold/Tschichold Bold.ttf (v1.000, 482 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyril' + bar from En crossbar: thickness 120.0, centre y=350.0, x 111..356 (default)
+    uni04E8 @ default: {'bar_thickness': 120.0, 'bar_center': 350.0, 'bar_x': (111, 356)}
+uni04E9 (U+04E9): 'ocyril' + bar from en crossbar: thickness 120.0, centre y=250.0, x 111..352 (default)
+    uni04E9 @ default: {'bar_thickness': 120.0, 'bar_center': 250.0, 'bar_x': (111, 352)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from er: width 122, x=210, down to y=-190
+    uni04AF @ default: {'stem_width': 122.0, 'stem_x': 210.0, 'descender': -190}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 93.6 (= 0.78 x crossbar 120), angle 20 deg, x 70..296 (62% of the crossbar), centre lines cross the stem axis at y=165.6 and y=384.5; white gaps baseline/between/crossbar = (74.5, 119.3, 104.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (122, 244), 'T_crossbar': (580, 700), 'stroke_thickness': 93.6, 'thickness_ratio': 0.78, 'stroke_vertical': 99.6, 'rise': 82.6, 'angle': 20, 'stroke_x': (70, 296), 'protrusion': 52.5, 'lower_centre_y': 165.6, 'upper_centre_y': 384.5, 'gaps': (74.5, 119.3, 104.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/17 look-alike pairs kern alike (Y+A -52 vs Y+Acyril 0; A+Y -59 vs Acyril+Y 0; Y+a -63 vs Y+acyril 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyril (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from ocyril (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyril (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyril (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyril (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from ocyril (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyril (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyril (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from Ocyril (0 subtables)
+mark: uni04E9 base anchors cloned from ocyril (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2009 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2009 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Tschichold' -> 'Zokhiomj MN'
+name 3: 'PeterWiegel: Tschichold: 2015' -> 'PeterWiegel: Tschichold: 2015;MN0.1'
+name 4: 'Tschichold' -> 'Zokhiomj MN'
+name 5: 'Version 1.000; ttfautohint (v1.3)' -> 'Version 1.000;MN 0.1'
+name 6: 'Tschichold-Regular' -> 'ZokhiomjMN-Regular'
+name 7: 'Tschichold is a trademark of Peter Wiegel.' -> 'Zokhiomj MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Tschichold Bold' -> 'Zokhiomj MN Bold'
+saved build\ZokhiomjMN\ZokhiomjMN-Regular.ttf

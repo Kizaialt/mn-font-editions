@@ -1,0 +1,35 @@
+source: sources/aurachheavy/Aurach Heavy.ttf (v1.002, 368 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 138.0, centre y=380.0, x 98..369 (default)
+    uni04E8 @ default: {'bar_thickness': 138.0, 'bar_center': 380.0, 'bar_x': (98, 369)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 136.8, centre y=288.5, x 98..369 (default)
+    uni04E9 @ default: {'bar_thickness': 136.8, 'bar_center': 288.5, 'bar_x': (98, 369)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 138, x=235, down to y=-184
+    uni04AF @ default: {'stem_width': 138.0, 'stem_x': 235.0, 'descender': -184}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 107.6 (= 0.78 x crossbar 138), angle 20 deg, x 92..344 (62% of the crossbar), centre lines cross the stem axis at y=178.4 and y=413.5; white gaps baseline/between/crossbar = (75.3, 120.5, 105.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (149, 287), 'T_crossbar': (622, 760), 'stroke_thickness': 107.6, 'thickness_ratio': 0.78, 'stroke_vertical': 114.5, 'rise': 91.6, 'angle': 20, 'stroke_x': (92, 344), 'protrusion': 56.9, 'lower_centre_y': 178.4, 'upper_centre_y': 413.5, 'gaps': (75.3, 120.5, 105.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (8 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (7 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (5 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Aurach Heavy' -> 'Baavgai MN'
+name 3: 'PeterWiegel: Aurach Heavy: 2018' -> 'PeterWiegel: Aurach Heavy: 2018;MN0.1'
+name 4: 'Aurach Heavy' -> 'Baavgai MN'
+name 5: 'Version 1.002' -> 'Version 1.002;MN 0.1'
+name 6: 'AurachHeavy-Regular' -> 'BaavgaiMN-Regular'
+name 7: 'Aurach Heavy is a trademark of Peter Wiegel.' -> 'Baavgai MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\BaavgaiMN\BaavgaiMN-Regular.ttf

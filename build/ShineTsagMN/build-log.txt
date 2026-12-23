@@ -1,0 +1,35 @@
+source: sources/catneuzeit/CATNeuzeit.ttf (v1.001, 680 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 106.0, centre y=360.5, x 103..640 (default)
+    uni04E8 @ default: {'bar_thickness': 106.0, 'bar_center': 360.5, 'bar_x': (103, 640)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 95.0, centre y=255.0, x 94..509 (default)
+    uni04E9 @ default: {'bar_thickness': 95.0, 'bar_center': 255.0, 'bar_x': (94, 509)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 136, x=242, down to y=-210
+    uni04AF @ default: {'stem_width': 136.0, 'stem_x': 242.5, 'descender': -210}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 82.7 (= 0.78 x crossbar 106), angle 20 deg, x 86..364 (62% of the crossbar), centre lines cross the stem axis at y=178.9 and y=401.5; white gaps baseline/between/crossbar = (84.1, 134.6, 117.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (148, 302), 'T_crossbar': (614, 720), 'stroke_thickness': 82.7, 'thickness_ratio': 0.78, 'stroke_vertical': 88.0, 'rise': 101.5, 'angle': 20, 'stroke_x': (86, 364), 'protrusion': 62.5, 'lower_centre_y': 178.9, 'upper_centre_y': 401.5, 'gaps': (84.1, 134.6, 117.8)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/2 look-alike pairs kern alike (Y+A -109 vs Y+uni0410 0; A+Y -117 vs uni0410+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 2 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2014 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2014 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'CAT Neuzeit' -> 'Shine Tsag MN'
+name 3: 'PeterWiegel: CAT Neuzeit: 2016' -> 'PeterWiegel: CAT Neuzeit: 2016;MN0.1'
+name 4: 'CAT Neuzeit' -> 'Shine Tsag MN'
+name 5: 'Version 1.001; ttfautohint (v1.3)' -> 'Version 1.001;MN 0.1'
+name 6: 'CATNeuzeit-Regular' -> 'ShineTsagMN-Regular'
+name 7: 'CAT Neuzeit is a trademark of Peter Wiegel.' -> 'Shine Tsag MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'CAT Neuzeit' -> 'Shine Tsag MN'
+saved build\ShineTsagMN\ShineTsagMN-Regular.ttf

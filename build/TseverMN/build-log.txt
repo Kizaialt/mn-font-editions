@@ -1,0 +1,37 @@
+source: sources/nathan/Nathan.ttf (v1.001, 321 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 102.0, centre y=684.5, x 99..1024 (default)
+    uni04E8 @ default: {'bar_thickness': 102.0, 'bar_center': 684.5, 'bar_x': (99, 1024)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 101.0, centre y=447.5, x 99..783 (default)
+    uni04E9 @ default: {'bar_thickness': 101.0, 'bar_center': 447.5, 'bar_x': (99, 783)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 102, x=586
+    uni04AE @ default: {'stem_width': 102.0, 'stem_x': 586.4, 'split': 0.45}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 102, x=478, down to y=-264
+    uni04AF @ default: {'stem_width': 102.0, 'stem_x': 477.8, 'descender': -264}
+uni20AE (U+20AE): put together from 3 parts
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/1 look-alike pairs kern alike (A+V -277 vs afii10017+V 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from V: 1 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2009 by Peter Wiegel,  Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2009 by Peter Wiegel,  Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Nathan' -> 'Tsever MN'
+name 3: 'PeterWiegel: Nethan: 2009' -> 'PeterWiegel: Nethan: 2009;MN0.1'
+name 4: 'Nathan' -> 'Tsever MN'
+name 5: 'Version 1.001 2009' -> 'Version 1.001;MN 0.1'
+name 6: 'Nathan-Regular' -> 'TseverMN-Regular'
+name 7: 'Nathan is a free font of Peter Wiegel' -> 'Tsever MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Nathan' -> 'Tsever MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\TseverMN\TseverMN-Regular.ttf

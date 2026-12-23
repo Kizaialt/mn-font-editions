@@ -1,0 +1,101 @@
+{
+ "family": "Khuus MN",
+ "fonts": [
+  {
+   "file": "KhuusMN-Regular.ttf",
+   "source": "sources/balticbubbles/Baltic Bubbles.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "composite",
+     "metrics_base": "Theta",
+     "components": [
+      "Theta"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04E9": {
+     "kind": "composite",
+     "metrics_base": "Theta",
+     "components": [
+      "Theta"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Upsilon",
+     "components": [
+      "Upsilon"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "composite",
+     "metrics_base": "Upsilon",
+     "components": [
+      "Upsilon"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "clone",
+     "base": "Ucyr",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "legacy_kern": true,
+   "dropped_tables": [
+    "hdmx",
+    "LTSH"
+   ]
+  }
+ ]
+}

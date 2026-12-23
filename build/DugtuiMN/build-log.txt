@@ -1,0 +1,32 @@
+source: sources/lichtepostbus/LichtePostBusPro.ttf (v1.001, 610 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'Theta' (offset 0,0)
+uni04E9 (U+04E9): composite of 'Theta' (offset 0,0)
+uni04AE (U+04AE): composite of 'Upsilon' (offset 0,0)
+uni04AF (U+04AF): composite of 'Upsilon' (offset 0,0)
+uni20AE (U+20AE): put together from 2 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (14/19 look-alike pairs kern alike (Y+O -94 vs Y+afii10032 0; e+Y -47 vs afii10070+Y 0; o+Y -79 vs afii10080+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (3 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 23 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018 Peter Wiegel' -> 'Copyright (c) 2018 Peter Wiegel. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Lichte PostBus' -> 'Dugtui MN'
+name 3: 'CATG: PostBus: 2017' -> 'CATG: PostBus: 2017;MN0.1'
+name 4: 'Lichte PostBus' -> 'Dugtui MN'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'LichtePostBus-Regular' -> 'DugtuiMN-Regular'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\DugtuiMN\DugtuiMN-Regular.ttf

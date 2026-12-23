@@ -1,0 +1,32 @@
+source: sources/bernardocontrast/Bernardo Moda contrast.ttf (v2.001, 510 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 36.0, centre y=692.0, x 165..1994 (default)
+    uni04E8 @ default: {'bar_thickness': 36.0, 'bar_center': 692.0, 'bar_x': (165, 1994)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 36.0, centre y=287.0, x 109..672 (default)
+    uni04E9 @ default: {'bar_thickness': 36.0, 'bar_center': 287.0, 'bar_x': (109, 672)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 157, x=351, down to y=-389
+    uni04AF @ default: {'stem_width': 157.0, 'stem_x': 351.0, 'descender': -389}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 28.9 (= 0.78 x crossbar 37), angle 20 deg, x 268..1153 (62% of the crossbar), centre lines cross the stem axis at y=291.9 and y=894.2; white gaps baseline/between/crossbar = (357.3, 571.6, 500.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (632, 789), 'T_crossbar': (1571, 1608), 'stroke_thickness': 28.9, 'thickness_ratio': 0.78, 'stroke_vertical': 30.7, 'rise': 322.5, 'angle': 20, 'stroke_x': (268, 1153), 'protrusion': 364.5, 'lower_centre_y': 291.9, 'upper_centre_y': 894.2, 'gaps': (357.3, 571.6, 500.2)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from afii10032 (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from afii10080 (6 pairs)
+kern table: uni04AE as 2nd glyph cloned from afii10037 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from afii10085 (5 pairs)
+kern table: uni04E8 as 1st glyph cloned from afii10032 (1 pairs)
+kern table: uni04E9 as 1st glyph cloned from afii10080 (0 pairs)
+kern table: uni04AE as 1st glyph cloned from afii10037 (46 pairs)
+kern table: uni04AF as 1st glyph cloned from afii10085 (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 24 pairs
+name 0: 'Copyright (c) 2017 Peter Wiegel' -> 'Copyright (c) 2017 Peter Wiegel. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Bernardo Moda Contrast' -> 'Goyol MN'
+name 3: 'BernhardFashion UNZ: 2013' -> 'BernhardFashion UNZ: 2013;MN0.1'
+name 4: 'Bernardo Moda Contrast' -> 'Goyol MN'
+name 5: 'Version 2.001' -> 'Version 2.001;MN 0.1'
+name 6: 'BernardoModaContrast-Regular' -> 'GoyolMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\GoyolMN\GoyolMN-Regular.ttf

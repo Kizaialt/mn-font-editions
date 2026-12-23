@@ -1,0 +1,33 @@
+source: sources/fundamental/Fundamental Brigade.ttf (v0.000, 351 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041e' + bar from uni041d crossbar: thickness 94.0, centre y=357.0, x 76..699 (default)
+    uni04E8 @ default: {'bar_thickness': 94.0, 'bar_center': 357.0, 'bar_x': (76, 699)}
+uni04E9 (U+04E9): 'uni043e' + bar from uni043d crossbar: thickness 91.0, centre y=224.5, x 72..435 (default)
+    uni04E9 @ default: {'bar_thickness': 91.0, 'bar_center': 224.5, 'bar_x': (72, 435)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 90, x=201, down to y=-149
+    uni04AF @ default: {'stem_width': 90.0, 'stem_x': 200.5, 'descender': -149}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 78.8 (= 0.78 x crossbar 101), angle 20 deg, x 98..371 (62% of the crossbar), centre lines cross the stem axis at y=179.8 and y=401.7; white gaps baseline/between/crossbar = (86.3, 138.0, 120.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (184, 285), 'T_crossbar': (614, 715), 'stroke_thickness': 78.8, 'thickness_ratio': 0.78, 'stroke_vertical': 83.8, 'rise': 99.3, 'angle': 20, 'stroke_x': (98, 371), 'protrusion': 85.9, 'lower_centre_y': 179.8, 'upper_centre_y': 401.7, 'gaps': (86.3, 138.0, 120.8)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041e (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043e (0 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041e (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043e (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 0 pairs
+name 0: 'Copyright (c) 2012  by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2012  by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Fundamental Brigade' -> 'Suuri MN'
+name 3: 'Fundamentale Brigade' -> 'Fundamentale Brigade;MN0.1'
+name 4: 'Fundamental Brigade' -> 'Suuri MN'
+name 5: 'Version 0.000 2012 initial release' -> 'Version 0.000;MN 0.1'
+name 6: 'FundamentalBrigade-Regular' -> 'SuuriMN-Regular'
+name 7: 'Fundamental Brigade is a trademark of Peter Wiegel.' -> 'Suuri MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\SuuriMN\SuuriMN-Regular.ttf

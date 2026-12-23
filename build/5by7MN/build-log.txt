@@ -1,0 +1,18 @@
+source: sources/cat5by7/5by7.ttf (v1.000, 401 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 100.0, centre y=350.0, x 100..500 (default)
+    uni04E8 @ default: {'bar_thickness': 100.0, 'bar_center': 350.0, 'bar_x': (100, 500)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 100.0, centre y=250.0, x 100..500 (default)
+    uni04E9 @ default: {'bar_thickness': 100.0, 'bar_center': 250.0, 'bar_x': (100, 500)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 2 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2013 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2013 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: '5by7' -> '5by7 MN'
+name 3: 'pyrs: 5by7: ' -> 'pyrs: 5by7: ;MN0.1'
+name 4: '5by7' -> '5by7 MN'
+name 6: '5by7-Regular' -> '5by7MN-Regular'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\5by7MN\5by7MN-Regular.ttf

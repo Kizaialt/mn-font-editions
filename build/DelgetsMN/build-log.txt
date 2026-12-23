@@ -1,0 +1,37 @@
+source: sources/tokeely/Tokeely_Brookings.ttf (v2.001, 400 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 100.0, centre y=250.0, x 150..550 (default)
+    uni04E8 @ default: {'bar_thickness': 100.0, 'bar_center': 250.0, 'bar_x': (150, 550)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 100.0, centre y=250.0, x 150..550 (default)
+    uni04E9 @ default: {'bar_thickness': 100.0, 'bar_center': 250.0, 'bar_x': (150, 550)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 78.0 (= 0.78 x crossbar 100), angle 20 deg, x 164..536 (62% of the crossbar), centre lines cross the stem axis at y=133.8 and y=256.3; white gaps baseline/between/crossbar = (24.6, 39.4, 34.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (250, 450), 'T_crossbar': (400, 500), 'stroke_thickness': 78.0, 'thickness_ratio': 0.78, 'stroke_vertical': 83.0, 'rise': 135.4, 'angle': 20, 'stroke_x': (164, 536), 'protrusion': 86.0, 'lower_centre_y': 133.8, 'upper_centre_y': 256.3, 'gaps': (24.6, 39.4, 34.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/2 look-alike pairs kern alike (Y+a -23 vs Y+uni0430 0; Y+c -23 vs Y+uni0441 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 2 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 3 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2020 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2020 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Tokeely Brookings' -> 'Delgets MN'
+name 3: 'PeterWiegel: Tokeely Brookings: 2014' -> 'PeterWiegel: Tokeely Brookings: 2014;MN0.1'
+name 4: 'Tokeely Brookings' -> 'Delgets MN'
+name 5: 'Version 2.001' -> 'Version 2.001;MN 0.1'
+name 6: 'TokeelyBrookings-Regular' -> 'DelgetsMN-Regular'
+name 7: 'Tokeely Brookings is a trademark of Peter Wiegel.' -> 'Delgets MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'Licensed under SIL Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Tokeely Brookings' -> 'Delgets MN'
+OS/2 ulUnicodeRange bits added: [9]
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\DelgetsMN\DelgetsMN-Regular.ttf

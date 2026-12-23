@@ -1,0 +1,35 @@
+source: sources/sowjetschablone/Sowjetschablone.ttf (v0.001, 286 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyril' + bar from En crossbar: thickness 129.0, centre y=357.5, x 127..382 (default)
+    uni04E8 @ default: {'bar_thickness': 129.0, 'bar_center': 357.5, 'bar_x': (127, 382)}
+uni04E9 (U+04E9): 'ocyril' + bar from en crossbar: thickness 129.0, centre y=357.5, x 127..382 (default)
+    uni04E9 @ default: {'bar_thickness': 129.0, 'bar_center': 357.5, 'bar_x': (127, 382)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 99.8 (= 0.78 x crossbar 128), angle 20 deg, x 138..376 (62% of the crossbar), centre lines cross the stem axis at y=168.4 and y=389.8; white gaps baseline/between/crossbar = (72.0, 115.1, 100.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (193, 321), 'T_crossbar': (587, 715), 'stroke_thickness': 99.8, 'thickness_ratio': 0.78, 'stroke_vertical': 106.2, 'rise': 86.7, 'angle': 20, 'stroke_x': (138, 376), 'protrusion': 55.0, 'lower_centre_y': 168.4, 'upper_centre_y': 389.8, 'gaps': (72.0, 115.1, 100.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyril (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from ocyril (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyril (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyril (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyril (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from ocyril (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyril (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyril (0 pair records/classes)
+mark: uni04E8 base anchors cloned from Ocyril (0 subtables)
+mark: uni04E9 base anchors cloned from ocyril (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 20154 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 20154 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Sowjetschablone' -> 'Zavod MN'
+name 3: 'PeterWiegel: Sowjetschablone: 2015' -> 'PeterWiegel: Sowjetschablone: 2015;MN0.1'
+name 4: 'Sowjetschablone' -> 'Zavod MN'
+name 5: 'Version 0.001' -> 'Version 0.001;MN 0.1'
+name 6: 'Sowjetschablone-Regular' -> 'ZavodMN-Regular'
+name 7: 'Sowjetschablone  is a trademark of Peter Wiegel.' -> 'Zavod MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Sowjetschablone' -> 'Zavod MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\ZavodMN\ZavodMN-Regular.ttf

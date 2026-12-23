@@ -1,0 +1,39 @@
+source: sources/catrhythmus/CATRhythmus.ttf (v1.000, 585 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyril' + bar from En crossbar: thickness 152.0, centre y=351.0, x 134..736 (default)
+    uni04E8 @ default: {'bar_thickness': 152.0, 'bar_center': 351.0, 'bar_x': (134, 736)}
+uni04E9 (U+04E9): 'ocyril' + bar from en crossbar: thickness 83.2, centre y=189.5, x 112..412 (default)
+    uni04E9 @ default: {'bar_thickness': 83.2, 'bar_center': 189.5, 'bar_x': (112, 412)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from er: width 176, x=236, down to y=-180
+    uni04AF @ default: {'stem_width': 176.1, 'stem_x': 236.4, 'descender': -180}
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 113.1 (= 0.78 x crossbar 145), angle 20 deg, x 106..392 (62% of the crossbar), centre lines cross the stem axis at y=165.5 and y=371.2; white gaps baseline/between/crossbar = (53.3, 85.3, 74.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (156, 342), 'T_crossbar': (558, 703), 'stroke_thickness': 113.1, 'thickness_ratio': 0.78, 'stroke_vertical': 120.4, 'rise': 104.0, 'angle': 20, 'stroke_x': (106, 392), 'protrusion': 49.9, 'lower_centre_y': 165.5, 'upper_centre_y': 371.2, 'gaps': (53.3, 85.3, 74.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/24 look-alike pairs kern alike (Y+A -167 vs Y+Acyril 0; A+Y -167 vs Acyril+Y 0; Y+O -73 vs Y+Ocyril 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyril (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from ocyril (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyril (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyril (2 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyril (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from ocyril (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyril (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyril (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 34 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 3 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from Ocyril (0 subtables)
+mark: uni04E9 base anchors cloned from ocyril (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015 by . All rights reserved.' -> 'Copyright (c) 2015 by . All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'CAT Rhythmus' -> 'Khemnel MN'
+name 3: 'CATG: CAT Rhythmus: 2015' -> 'CATG: CAT Rhythmus: 2015;MN0.1'
+name 4: 'CAT Rhythmus' -> 'Khemnel MN'
+name 5: '1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'CATRhythmus-Regular' -> 'KhemnelMN-Regular'
+name 7: 'CAT Rhythmus is a trademark of CAT-Fonts' -> 'Khemnel MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'CAT Rhythmus' -> 'Khemnel MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\KhemnelMN\KhemnelMN-Regular.ttf

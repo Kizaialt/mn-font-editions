@@ -1,0 +1,37 @@
+source: sources/nathanexpandet/NathanE.ttf (v0.001, 320 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 102.0, centre y=684.5, x 182..1571 (default)
+    uni04E8 @ default: {'bar_thickness': 102.0, 'bar_center': 684.5, 'bar_x': (182, 1571)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 101.0, centre y=447.5, x 184..1209 (default)
+    uni04E9 @ default: {'bar_thickness': 101.0, 'bar_center': 447.5, 'bar_x': (184, 1209)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 103, x=880
+    uni04AE @ default: {'stem_width': 103.0, 'stem_x': 879.8, 'split': 0.45}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 113, x=717, down to y=-264
+    uni04AF @ default: {'stem_width': 113.0, 'stem_x': 717.2, 'descender': -264}
+uni20AE (U+20AE): put together from 3 parts
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/5 look-alike pairs kern alike (V+A -132 vs V+afii10017 0; A+V -416 vs afii10017+V 0; O+V -156 vs afii10032+V 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from V: 6 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2009 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2009 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Nathan Expandet' -> 'Uudam MN'
+name 3: 'PeterWiegel: Nethan: 2009' -> 'PeterWiegel: Nethan: 2009;MN0.1'
+name 4: 'Nathan Expandet' -> 'Uudam MN'
+name 5: 'Version 0.001 2009' -> 'Version 0.001;MN 0.1'
+name 6: 'NathanExpandet-Regular' -> 'UudamMN-Regular'
+name 7: 'Nathan is a trademark of Peter Wiegel.' -> 'Uudam MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 18: 'Nathan Expanded Regular' -> 'Uudam MN Expanded Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\UudamMN\UudamMN-Regular.ttf

@@ -1,0 +1,35 @@
+source: sources/doergon/Doergon.ttf (v1.000, 508 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 295.0, centre y=787.5, x 176..987 (default)
+    uni04E8 @ default: {'bar_thickness': 295.0, 'bar_center': 787.5, 'bar_x': (176, 987)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 295.0, centre y=787.5, x 176..987 (default)
+    uni04E9 @ default: {'bar_thickness': 295.0, 'bar_center': 787.5, 'bar_x': (176, 987)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 280.0 (= 0.62 x crossbar 450), angle 20 deg, x 285..1056 (62% of the crossbar), centre lines cross the stem axis at y=353.9 and y=747.2; white gaps baseline/between/crossbar = (59.6, 95.3, 83.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (523, 818), 'T_crossbar': (1120, 1570), 'stroke_thickness': 280.0, 'thickness_ratio': 0.622, 'stroke_vertical': 298.0, 'rise': 280.7, 'angle': 20, 'stroke_x': (285, 1056), 'protrusion': 238.1, 'lower_centre_y': 353.9, 'upper_centre_y': 747.2, 'gaps': (59.6, 95.3, 83.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/4 look-alike pairs kern alike (Y+A -252 vs Y+afii10017 0; A+Y -240 vs afii10017+Y 0; Y+a -264 vs Y+afii10065 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 4 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 20109 by Peter Wiegel  Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 20109 by Peter Wiegel  Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Doergon' -> 'Lantuu MN'
+name 3: 'PeterWiegel: Doergon: 2010' -> 'PeterWiegel: Doergon: 2010;MN0.1'
+name 4: 'Doergon' -> 'Lantuu MN'
+name 5: 'Version 1.000 2010 initial release' -> 'Version 1.000;MN 0.1'
+name 6: 'Doergon-Regular' -> 'LantuuMN-Regular'
+name 7: 'Doergon is a free font of Peter Wiegel' -> 'Lantuu MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 18: 'Doergon' -> 'Lantuu MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\LantuuMN\LantuuMN-Regular.ttf

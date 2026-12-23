@@ -277,7 +277,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
                     g["kern_like"] = {"glyph": "@Т"}
             if g["build"]["base"] in ("@V", "@v") and "anchor_base" in g:
                 g["anchor_base"] = g["build"]["base"]
-            if g["build"]["base"] == "@V" and "kern_lookalike" in g:
+            if g["build"]["base"] == "@V" and g.get("kern_lookalike"):
                 g["kern_lookalike"]["latin_twin"] = "@V"
         full = is_fullwidth(f) or opts.get("full_width")
         if full:

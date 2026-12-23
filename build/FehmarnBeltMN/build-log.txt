@@ -1,0 +1,37 @@
+source: sources/fehmarnbelt/Baltic Belt.ttf (v1.005, 393 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyr' + bar from En crossbar: thickness 167.0, centre y=349.5, x 121..553 (default)
+    uni04E8 @ default: {'bar_thickness': 167.0, 'bar_center': 349.5, 'bar_x': (121, 553)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 167.0, centre y=349.5, x 121..553 (default)
+    uni04E9 @ default: {'bar_thickness': 167.0, 'bar_center': 349.5, 'bar_x': (121, 553)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 128.7 (= 0.78 x crossbar 165), angle 20 deg, x 109..391 (62% of the crossbar), centre lines cross the stem axis at y=159.5 and y=359.7; white gaps baseline/between/crossbar = (39.5, 63.3, 55.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (162, 338), 'T_crossbar': (535, 700), 'stroke_thickness': 128.7, 'thickness_ratio': 0.78, 'stroke_vertical': 137.0, 'rise': 102.9, 'angle': 20, 'stroke_x': (109, 391), 'protrusion': 53.4, 'lower_centre_y': 159.5, 'upper_centre_y': 359.7, 'gaps': (39.5, 63.3, 55.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/5 look-alike pairs kern alike (A+Y -187 vs Acyr+Y -208; O+Y -83 vs Ocyr+Y 0; C+Y -84 vs Es+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyr (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (4 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyr (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyr (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (3 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyr (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (3 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 7 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from Ocyr (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2020 by CAT-Fonts Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2020 by CAT-Fonts Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Fehmarn Belt' -> 'Fehmarn Belt MN'
+name 3: 'CAT-FontsPeterWiegel: Fehmarn Belt: 2020' -> 'CAT-FontsPeterWiegel: Fehmarn Belt: 2020;MN0.1'
+name 4: 'Fehmarn Belt' -> 'Fehmarn Belt MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'FehmarnBelt-Regular' -> 'FehmarnBeltMN-Regular'
+name 7: 'Fehmarn Sundl is a trademark of CAT-Fonts Peter Wiegel.' -> 'Fehmarn Belt MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font is under SIL Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\FehmarnBeltMN\FehmarnBeltMN-Regular.ttf

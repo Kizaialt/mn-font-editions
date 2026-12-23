@@ -1,0 +1,17 @@
+source: sources/lampen10/10mal12Lampen.ttf (v1.000, 362 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'Ocyril'
+uni04E9 (U+04E9): put together from 2 parts on 'Ocyril'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): put together from 2 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: '10mal12Lampen' -> '10mal12 Lampen MN'
+name 3: 'PeterWiegel: 10mal12Lampen: 2018' -> 'PeterWiegel: 10mal12Lampen: 2018;MN0.1'
+name 4: '10mal12Lampen' -> '10mal12 Lampen MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: '10mal12Lampen-Regular' -> '10mal12LampenMN-Regular'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\10mal12LampenMN\10mal12LampenMN-Regular.ttf

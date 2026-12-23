@@ -1,0 +1,38 @@
+source: sources/googee/googee.ttf (v1.000, 550 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 71.0, centre y=290.0, x 56..340 (default)
+    uni04E8 @ default: {'bar_thickness': 71.0, 'bar_center': 290.0, 'bar_x': (56, 340)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 71.0, centre y=177.5, x 57..338 (default)
+    uni04E9 @ default: {'bar_thickness': 71.0, 'bar_center': 177.5, 'bar_x': (57, 338)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 71, x=227, down to y=-224
+    uni04AF @ default: {'stem_width': 71.0, 'stem_x': 226.9, 'descender': -224}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 64.7 (= 0.78 x crossbar 83), angle 20 deg, x 116..430 (62% of the crossbar), centre lines cross the stem axis at y=149.1 and y=310.0; white gaps baseline/between/crossbar = (57.5, 92.1, 80.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (237, 309), 'T_crossbar': (482, 565), 'stroke_thickness': 64.7, 'thickness_ratio': 0.78, 'stroke_vertical': 68.8, 'rise': 114.2, 'angle': 20, 'stroke_x': (116, 430), 'protrusion': 120.9, 'lower_centre_y': 149.1, 'upper_centre_y': 310.0, 'gaps': (57.5, 92.1, 80.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (3 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (3 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 5 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018 by CATFonts Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2018 by CATFonts Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Googee' -> 'Shoo MN'
+name 3: 'CATFontsPeterWiegel: Googee: 2018' -> 'CATFontsPeterWiegel: Googee: 2018;MN0.1'
+name 4: 'Googee' -> 'Shoo MN'
+name 5: '1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Googee-Regular' -> 'ShooMN-Regular'
+name 7: 'Googee is a trademark of CATFonts Peter Wiegel.' -> 'Shoo MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'Font under SIL OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Googee' -> 'Shoo MN'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\ShooMN\ShooMN-Regular.ttf

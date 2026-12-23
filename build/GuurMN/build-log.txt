@@ -1,0 +1,38 @@
+source: sources/luxembourg1910/Luxembourg_1910.ttf (v2.000, 324 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 121.0, centre y=651.0, x 135..782 (default)
+    uni04E8 @ default: {'bar_thickness': 121.0, 'bar_center': 651.0, 'bar_x': (135, 782)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 121.0, centre y=547.0, x 135..605 (default)
+    uni04E9 @ default: {'bar_thickness': 121.0, 'bar_center': 547.0, 'bar_x': (135, 605)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 135, x=355, down to y=-206
+    uni04AF @ default: {'stem_width': 135.0, 'stem_x': 355.0, 'descender': -206}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 105.3 (= 0.78 x crossbar 135), angle 20 deg, x 178..541 (62% of the crossbar), centre lines cross the stem axis at y=324.8 and y=761.1; white gaps baseline/between/crossbar = (202.7, 324.3, 283.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (292, 427), 'T_crossbar': (1167, 1302), 'stroke_thickness': 105.3, 'thickness_ratio': 0.78, 'stroke_vertical': 112.1, 'rise': 132.2, 'angle': 20, 'stroke_x': (178, 541), 'protrusion': 114.2, 'lower_centre_y': 324.8, 'upper_centre_y': 761.1, 'gaps': (202.7, 324.3, 283.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -121 vs Y+afii10017 0; A+Y -171 vs afii10017+Y 0; Y+O -80 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (9 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (23 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (17 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (7 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (14 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (33 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (10 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (14 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2009 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2009 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Luxembourg 1910' -> 'Guur MN'
+name 3: 'PeterWiegel: Luxembourg 1910: 2009' -> 'PeterWiegel: Luxembourg 1910: 2009;MN0.1'
+name 4: 'Luxembourg 1910' -> 'Guur MN'
+name 5: 'Version 2.000 2010' -> 'Version 2.000;MN 0.1'
+name 6: 'Luxembourg1910-Regular' -> 'GuurMN-Regular'
+name 7: 'Luxembourg 1910  is a trademark of Peter Wiegel.' -> 'Guur MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Luxembourg 1910' -> 'Guur MN'
+OS/2 ulUnicodeRange bits added: [33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\GuurMN\GuurMN-Regular.ttf

@@ -1,0 +1,37 @@
+source: sources/kkbahn/KKBahn.ttf (v1.003, 529 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 70.0, centre y=300.0, x 65..225 (default)
+    uni04E8 @ default: {'bar_thickness': 70.0, 'bar_center': 300.0, 'bar_x': (65, 225)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 63.0, centre y=190.0, x 60..180 (default)
+    uni04E9 @ default: {'bar_thickness': 63.0, 'bar_center': 190.0, 'bar_x': (60, 180)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 2 parts on 'v'
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 54.6 (= 0.78 x crossbar 70), angle 20 deg, x 74..216 (62% of the crossbar), centre lines cross the stem axis at y=145.5 and y=348.3; white gaps baseline/between/crossbar = (90.5, 144.8, 126.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (110, 180), 'T_crossbar': (530, 600), 'stroke_thickness': 54.6, 'thickness_ratio': 0.78, 'stroke_vertical': 58.1, 'rise': 51.9, 'angle': 20, 'stroke_x': (74, 216), 'protrusion': 36.3, 'lower_centre_y': 145.5, 'upper_centre_y': 348.3, 'gaps': (90.5, 144.8, 126.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -82 vs Y+afii10017 0; A+Y -73 vs afii10017+Y 0; O+Y -21 vs afii10032+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (3 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (2 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (5 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (6 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (5 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 19 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 6 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'KKBahn' -> 'Tumur Zam MN'
+name 3: 'PeterWiegel: KKBahn: 2018' -> 'PeterWiegel: KKBahn: 2018;MN0.1'
+name 4: 'KKBahn' -> 'Tumur Zam MN'
+name 5: 'Version 1.003' -> 'Version 1.003;MN 0.1'
+name 6: 'KKBahn-Regular' -> 'TumurZamMN-Regular'
+name 7: 'KKBahn is a trademark of Peter Wiegel.' -> 'Tumur Zam MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License, whatever fits your request' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'KKBahn' -> 'Tumur Zam MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\TumurZamMN\TumurZamMN-Regular.ttf

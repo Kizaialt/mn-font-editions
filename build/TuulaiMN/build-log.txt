@@ -1,0 +1,36 @@
+source: sources/osterbar/Osterbar.ttf (v1.004, 838 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyril' + bar from En crossbar: thickness 90.0, centre y=359.5, x 93..335 (default)
+    uni04E8 @ default: {'bar_thickness': 90.0, 'bar_center': 359.5, 'bar_x': (93, 335)}
+uni04E9 (U+04E9): 'ocyril' + bar from en crossbar: thickness 95.0, centre y=243.0, x 81..267 (default)
+    uni04E9 @ default: {'bar_thickness': 95.0, 'bar_center': 243.0, 'bar_x': (81, 267)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from er: width 95, x=152, down to y=-138
+    uni04AF @ default: {'stem_width': 95.0, 'stem_x': 152.0, 'descender': -138}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (9/13 look-alike pairs kern alike (Y+p -82 vs Y+er 0; p+Y -93 vs er+Y 0; n+Y -88 vs en+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyril (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from ocyril (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyril (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyril (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyril (3 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from ocyril (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyril (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyril (3 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 16 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from Ocyril (0 subtables)
+mark: uni04E9 base anchors cloned from ocyril (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2018 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF) 2026, Font Shuugch project.'
+name 1: 'Osterbar' -> 'Tuulai MN'
+name 3: 'PeterWiegel: Osterbar: 2018' -> 'PeterWiegel: Osterbar: 2018;MN0.1'
+name 4: 'Osterbar' -> 'Tuulai MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'Osterbar-Regular' -> 'TuulaiMN-Regular'
+name 7: 'Osterbar iis a trademark of Peter Wiegel.' -> 'Tuulai MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Osterbar' -> 'Tuulai MN'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\TuulaiMN\TuulaiMN-Regular.ttf

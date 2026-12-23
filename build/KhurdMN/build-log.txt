@@ -1,0 +1,31 @@
+source: sources/rueck/Rueck right.ttf (v1.002, 535 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.2123; using 0.2123
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyril' + bar from En crossbar: thickness 121.0, centre y=302.5, x 144..498 (default)
+    uni04E8 @ default: {'bar_thickness': 121.0, 'bar_center': 302.5, 'bar_x': (144, 498)}
+uni04E9 (U+04E9): 'ocyril' + bar from en crossbar: thickness 96.0, centre y=242.0, x 119..403 (default)
+    uni04E9 @ default: {'bar_thickness': 96.0, 'bar_center': 242.0, 'bar_x': (119, 403)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 89.1 (= 0.78 x crossbar 114), angle 20 deg, x 108..403 (62% of the crossbar), centre lines cross the stem axis at y=148.3 and y=317.2; white gaps baseline/between/crossbar = (46.3, 74.0, 64.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (195, 317), 'T_crossbar': (483, 597), 'stroke_thickness': 89.1, 'thickness_ratio': 0.78, 'stroke_vertical': 94.9, 'rise': 107.2, 'angle': 20, 'stroke_x': (108, 403), 'protrusion': 86.3, 'lower_centre_y': 148.3, 'upper_centre_y': 317.2, 'gaps': (46.3, 74.0, 64.8)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from Ocyril (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from ocyril (0 pairs)
+kern table: uni04AE as 2nd glyph cloned from Ucyril (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from ucyril (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from Ocyril (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from ocyril (0 pairs)
+kern table: uni04AE as 1st glyph cloned from Ucyril (0 pairs)
+kern table: uni04AF as 1st glyph cloned from ucyril (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 0 pairs
+name 0: 'Copyright (c) 2014 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2014 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Rueck' -> 'Khurd MN'
+name 3: 'PeterWiegel: Rueck Italic: 2014' -> 'PeterWiegel: Rueck Italic: 2014;MN0.1'
+name 4: 'Rueck' -> 'Khurd MN'
+name 5: 'Version 1.002' -> 'Version 1.002;MN 0.1'
+name 6: 'Rueck-Regular' -> 'KhurdMN-Regular'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\KhurdMN\KhurdMN-Regular.ttf
