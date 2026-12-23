@@ -1,0 +1,18 @@
+source: sources/brutalitarus/BrutalitaRus.ttf (v1.000, 165 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): '' + bar from  crossbar: thickness 151.0, centre y=679.5, x 228..828 (default)
+    uni04E8 @ default: {'bar_thickness': 151.0, 'bar_center': 679.5, 'bar_x': (228, 828)}
+uni04E9 (U+04E9): '>.1' + bar from =.1 crossbar: thickness 151.0, centre y=528.5, x 235..821 (default)
+    uni04E9 @ default: {'bar_thickness': 151.0, 'bar_center': 528.5, 'bar_x': (235, 821)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on '".1'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2021, Javier Bórquez (Brutalita). Cyrillic: q3vub1h (Brutalita Rus).' -> 'Copyright (c) 2021, Javier Bórquez (Brutalita). Cyrillic: q3vub1h (Brutalita Rus). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Brutalita Rus Mono' -> 'Ontsog MN'
+name 3: ' : Brutalita Rus Mono Regular' -> ' : Brutalita Rus Mono Regular;MN0.1'
+name 4: 'Brutalita Rus Mono' -> 'Ontsog MN'
+name 5: 'Version 0.1' -> 'Version 0.1;MN 0.1'
+name 6: 'BrutalitaRusMono-Regular' -> 'OntsogMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\OntsogMN\OntsogMN-Regular.ttf

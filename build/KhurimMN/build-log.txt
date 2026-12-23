@@ -1,0 +1,13 @@
+source: sources/civil/civil.ttf (v1.000, 212 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025, Tseko Tsekov (https://github.com/tsekov7), with Reserved Font Name "Civil Manuscript"' -> 'Copyright (c) 2025, Tseko Tsekov (https://github.com/tsekov7), with Reserved Font Name "Civil Manuscript". Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Civil Manuscript' -> 'Khurim MN'
+name 5: 'Version 1.004' -> 'Version 1.004;MN 0.1'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\KhurimMN\KhurimMN-Regular.ttf

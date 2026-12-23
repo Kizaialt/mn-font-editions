@@ -1,0 +1,33 @@
+source: sources/yfm/YFM.ttf (v2.200, 192 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 78.8, centre y=344.9, x 65..533 (default)
+    uni04E8 @ default: {'bar_thickness': 78.8, 'bar_center': 344.9, 'bar_x': (65, 533)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 78.8, centre y=344.9, x 65..533 (default)
+    uni04E9 @ default: {'bar_thickness': 78.8, 'bar_center': 344.9, 'bar_x': (65, 533)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 69.6 (= 0.78 x crossbar 89), angle 20 deg, x 119..485 (62% of the crossbar), centre lines cross the stem axis at y=175.2 and y=366.6; white gaps baseline/between/crossbar = (73.3, 117.3, 102.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (253, 352), 'T_crossbar': (573, 662), 'stroke_thickness': 69.6, 'thickness_ratio': 0.78, 'stroke_vertical': 74.1, 'rise': 133.2, 'angle': 20, 'stroke_x': (119, 485), 'protrusion': 133.6, 'lower_centre_y': 175.2, 'upper_centre_y': 366.6, 'gaps': (73.3, 117.3, 102.7)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], uni041D [0], uni041E [0, 1], uni0423 [0], uni043D [0], uni043E [0, 1]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/2 look-alike pairs kern alike (Y+A -161 vs Y+uni0410 0; A+Y -77 vs uni0410+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (5 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (5 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (7 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (7 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (9 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (9 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (10 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (10 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 7 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2026, naymert. Git hub - https://github.com/naymert/Y.F.M---Ukrainian-font-for-manga' -> 'Copyright (c) 2026, naymert. Git hub - https://github.com/naymert/Y.F.M---Ukrainian-font-for-manga. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Y.F.M' -> 'Zurgan Nom MN'
+name 3: 'FontForge 2.0 : Y.F.M : 3-3-2026' -> 'FontForge 2.0 : Y.F.M : 3-3-2026;MN0.1'
+name 4: 'Y.F.M' -> 'Zurgan Nom MN'
+name 5: 'Version 002.200' -> 'Version 002.200;MN 0.1'
+name 6: 'Y.F.M-Regular' -> 'ZurganNomMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\ZurganNomMN\ZurganNomMN-Regular.ttf

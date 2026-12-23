@@ -1,0 +1,193 @@
+{
+ "family": "Common Sans Expanded Black MN",
+ "fonts": [
+  {
+   "file": "CommonSansExpandedBlackMN-Regular.ttf",
+   "source": "sources/commonsansexp/CommonSans-ExpandedBlack.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ү ү ₮",
+   "glyphs": {
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": [
+      "v",
+      [
+       [
+        6,
+        1
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        8,
+        3
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        10,
+        5
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "edges",
+       "stem": 213.7,
+       "p_stem": 190.0,
+       "widened": true,
+       "stem_x": [
+        238,
+        452
+       ],
+       "join_y": -50.0,
+       "descender": -200.0,
+       "split_y": -80.0
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        185,
+        383
+       ],
+       "T_crossbar": [
+        520,
+        680
+       ],
+       "stroke_thickness": 124.8,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 132.8,
+       "rise": 123.7,
+       "angle": 20,
+       "stroke_x": [
+        114,
+        454
+       ],
+       "protrusion": 70.9,
+       "lower_centre_y": 160.9,
+       "upper_centre_y": 346.0,
+       "gaps": [
+        32.7,
+        52.3,
+        45.8
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "uni0423",
+     "lookalike": {
+      "latin_twin": "Y",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

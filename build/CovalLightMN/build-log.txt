@@ -1,0 +1,8 @@
+source: sources/covallight/Coval-Light.ttf (v1.000, 1639 glyphs, static)
+masters (normalized): default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 42.9 (= 0.78 x crossbar 55), angle 20 deg, x 144..546 (62% of the crossbar), centre lines cross the stem axis at y=195.9 and y=401.2; white gaps baseline/between/crossbar = (99.8, 159.7, 139.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (310, 380), 'T_crossbar': (637, 692), 'stroke_thickness': 42.9, 'thickness_ratio': 0.78, 'stroke_vertical': 45.7, 'rise': 146.5, 'angle': 20, 'stroke_x': (144, 546), 'protrusion': 166.2, 'lower_centre_y': 195.9, 'upper_centre_y': 401.2, 'gaps': (99.8, 159.7, 139.7)}
+name 0: 'Copyright \\(c\\) 2015 by Context Ltd. All rights reserved.' -> 'Copyright \\(c\\) 2015 by Context Ltd. All rights reserved. Mongolian additions (U+20AE) 2026, Font Shuugch project.'
+name 1: 'Coval Light' -> 'Coval Light MN'
+name 5: 'Version 2.510' -> 'Version 2.510;MN 0.1'
+saved build\CovalLightMN\CovalLightMN-Regular.ttf

@@ -1,0 +1,187 @@
+{
+ "family": "Ezerovo Bold MN",
+ "fonts": [
+  {
+   "file": "EzerovoBoldMN-Regular.ttf",
+   "source": "sources/ezerovobold/Ezerovo-Bold.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "₮",
+   "glyphs": {
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        18,
+        18
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        22,
+        22
+       ],
+       [
+        23,
+        23
+       ],
+       [
+        24,
+        24
+       ],
+       [
+        25,
+        25
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        27,
+        27
+       ],
+       [
+        28,
+        28
+       ],
+       [
+        29,
+        29
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        223,
+        373
+       ],
+       "T_crossbar": [
+        593,
+        650
+       ],
+       "stroke_thickness": 44.6,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 47.4,
+       "rise": 126.1,
+       "angle": 20,
+       "stroke_x": [
+        125,
+        471
+       ],
+       "protrusion": 98.3,
+       "lower_centre_y": 179.7,
+       "upper_centre_y": 375.9,
+       "gaps": [
+        93.0,
+        148.7,
+        130.1
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {},
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {},
+   "statics": []
+  }
+ ]
+}

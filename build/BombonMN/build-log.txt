@@ -1,0 +1,20 @@
+source: sources/apl386/APL386.ttf (v2.001, 1071 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 87.0, centre y=337.0, x 81..516 (default)
+    uni04E8 @ default: {'bar_thickness': 87.0, 'bar_center': 337.0, 'bar_x': (81, 516)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 88.0, centre y=236.5, x 118..481 (default)
+    uni04E9 @ default: {'bar_thickness': 88.0, 'bar_center': 236.5, 'bar_x': (118, 481)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 67.9 (= 0.78 x crossbar 87), angle 20 deg, x 155..446 (62% of the crossbar), centre lines cross the stem axis at y=168.5 and y=375.8; white gaps baseline/between/crossbar = (84.4, 135.1, 118.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (257, 343), 'T_crossbar': (583, 670), 'stroke_thickness': 67.9, 'thickness_ratio': 0.78, 'stroke_vertical': 72.2, 'rise': 105.8, 'angle': 20, 'stroke_x': (155, 446), 'protrusion': 102.2, 'lower_centre_y': 168.5, 'upper_centre_y': 375.8, 'gaps': (84.4, 135.1, 118.2)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], afii10031 [0], afii10032 [0, 1], afii10079 [0], afii10080 [0, 1], v [0]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Public Domain' -> 'Public Domain. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'APL386 Unicode' -> 'Bombon MN'
+name 3: 'FontForge : APL386 Unicode : 10-1-2024' -> 'FontForge : APL386 Unicode : 10-1-2024;MN0.1'
+name 4: 'APL386 Unicode' -> 'Bombon MN'
+name 5: 'April-20 2013' -> 'Version 2.001;MN 0.1'
+name 6: 'APL386Unicode-Regular' -> 'BombonMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\BombonMN\BombonMN-Regular.ttf

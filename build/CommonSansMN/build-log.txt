@@ -1,0 +1,18 @@
+source: sources/commonsans/CommonSans-Regular.ttf (v1.000, 1001 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' outline with a straight stem and 'uni0440''s terminal: stem width 103.1 ('uni0440' 92.0, deslanted), down to y=-200.0; outer arm edges extended to meet a stem of 'uni0440''s width at y=-50.0; stem widened where the join would sit deeper than 0.25 x descender
+    uni04AF @ default: {'mode': 'edges', 'stem': 103.1, 'p_stem': 92.0, 'widened': True, 'stem_x': (178, 281), 'join_y': -50.0, 'descender': -200.0, 'split_y': -80.0}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 70.2 (= 0.78 x crossbar 90), angle 20 deg, x 97..383 (62% of the crossbar), centre lines cross the stem axis at y=173.5 and y=382.9; white gaps baseline/between/crossbar = (84.2, 134.7, 117.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (190, 290), 'T_crossbar': (590, 680), 'stroke_thickness': 70.2, 'thickness_ratio': 0.78, 'stroke_vertical': 74.7, 'rise': 103.8, 'angle': 20, 'stroke_x': (97, 383), 'protrusion': 92.6, 'lower_centre_y': 173.5, 'upper_centre_y': 382.9, 'gaps': (84.2, 134.7, 117.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2015-2025 Common Sans Project Authors (https://github.com/StefanPeev/Common-Sans). All rights reserved.' -> 'Copyright 2015-2025 Common Sans Project Authors (https://github.com/StefanPeev/Common-Sans). All rights reserved. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Common Sans' -> 'Common Sans MN'
+name 5: 'Version 1.206' -> 'Version 1.206;MN 0.1'
+saved build\CommonSansMN\CommonSansMN-Regular.ttf

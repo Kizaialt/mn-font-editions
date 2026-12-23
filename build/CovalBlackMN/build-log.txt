@@ -1,0 +1,8 @@
+source: sources/covalblack/Coval-Black.ttf (v1.000, 1639 glyphs, static)
+masters (normalized): default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 94.4 (= 0.78 x crossbar 121), angle 20 deg, x 134..541 (62% of the crossbar), centre lines cross the stem axis at y=179.0 and y=367.1; white gaps baseline/between/crossbar = (54.8, 87.7, 76.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (256, 419), 'T_crossbar': (568, 689), 'stroke_thickness': 94.4, 'thickness_ratio': 0.78, 'stroke_vertical': 100.4, 'rise': 147.8, 'angle': 20, 'stroke_x': (134, 541), 'protrusion': 121.6, 'lower_centre_y': 179.0, 'upper_centre_y': 367.1, 'gaps': (54.8, 87.7, 76.8)}
+name 0: 'Copyright \\(c\\) 2015 by Context Ltd. All rights reserved.' -> 'Copyright \\(c\\) 2015 by Context Ltd. All rights reserved. Mongolian additions (U+20AE) 2026, Font Shuugch project.'
+name 1: 'Coval Black' -> 'Coval Black MN'
+name 5: 'Version 2.510' -> 'Version 2.510;MN 0.1'
+saved build\CovalBlackMN\CovalBlackMN-Regular.ttf
