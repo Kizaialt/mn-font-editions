@@ -1,0 +1,14 @@
+source: sources/jollylodger/jolly-lodger-cyrillic.ttf (v1.000, 321 glyphs, static)
+masters (normalized): default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 77.8 (= 0.78 x crossbar 100), angle 20 deg, x 21..286 (62% of the crossbar), centre lines cross the stem axis at y=174.1 and y=413.1; white gaps baseline/between/crossbar = (97.6, 156.2, 136.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (111, 197), 'T_crossbar': (639, 739), 'stroke_thickness': 77.8, 'thickness_ratio': 0.78, 'stroke_vertical': 82.8, 'rise': 96.4, 'angle': 20, 'stroke_x': (21, 286), 'protrusion': 89.4, 'lower_centre_y': 174.1, 'upper_centre_y': 413.1, 'gaps': (97.6, 156.2, 136.6)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2012 by Font Diner, Inc (diner@fontdiner.com) with Reseved Font Name "Jolly Lodger". Copyright (c) 2021 Cyrillic set by Denis Ignatov (denis@mutno.me)' -> 'Copyright (c) 2012 by Font Diner, Inc (diner@fontdiner.com) with Reseved Font Name "Jolly Lodger". Copyright (c) 2021 Cyrillic set by Denis Ignatov (denis@mutno.me). Mongolian additions (U+20AE) 2026, Font Shuugch project.'
+name 1: 'Jolly Lodger' -> 'Shulam MN'
+name 3: 'Jolly Lodger Cyrillic:Version 1.00' -> 'Jolly Lodger Cyrillic:Version 1.00;MN0.1'
+name 4: 'Jolly Lodger' -> 'Shulam MN'
+name 5: 'Version 1.00 July 22, 2021, initial release' -> 'Version 1.00;MN 0.1'
+name 6: 'JollyLodger-Regular' -> 'ShulamMN-Regular'
+name 7: 'Jolly Lodger is a trademark of Font Diner, Inc.' -> 'Shulam MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\ShulamMN\ShulamMN-Regular.ttf

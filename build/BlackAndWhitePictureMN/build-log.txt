@@ -1,0 +1,18 @@
+source: sources/bwpicture/black-and-white-picture-cyrillic.ttf (v1.640, 168 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 107.2, centre y=313.5, x 71..487 (default)
+    uni04E8 @ default: {'bar_thickness': 107.2, 'bar_center': 313.5, 'bar_x': (71, 487)}
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts on 'v'
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 93.7 (= 0.78 x crossbar 120), angle 20 deg, x 46..334 (62% of the crossbar), centre lines cross the stem axis at y=158.4 and y=351.8; white gaps baseline/between/crossbar = (58.5, 93.6, 81.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (139, 240), 'T_crossbar': (536, 656), 'stroke_thickness': 93.7, 'thickness_ratio': 0.78, 'stroke_vertical': 99.7, 'rise': 104.7, 'angle': 20, 'stroke_x': (46, 334), 'protrusion': 93.2, 'lower_centre_y': 158.4, 'upper_centre_y': 351.8, 'gaps': (58.5, 93.6, 81.9)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 1992-2018 AsiaSoft Inc. Seoul Korea All Rights Reserved. Copyright (c) 2020 Denis Ignatov' -> 'Copyright (c) 1992-2018 AsiaSoft Inc. Seoul Korea All Rights Reserved. Copyright (c) 2020 Denis Ignatov. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Black And White Picture' -> 'Black And White Picture MN'
+name 3: 'Black And White Picture:Version 1.64' -> 'Black And White Picture:Version 1.64;MN0.1'
+name 4: 'Black And White Picture' -> 'Black And White Picture MN'
+name 5: 'Version 1.64 August 13, 2020' -> 'Version 1.64;MN 0.1'
+name 6: 'BlackAndWhitePicture-Regular' -> 'BlackAndWhitePictureMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\BlackAndWhitePictureMN\BlackAndWhitePictureMN-Regular.ttf

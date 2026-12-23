@@ -1,0 +1,31 @@
+source: sources/linetoline/linetoline.ttf (v1.000, 163 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 56.2 (= 0.78 x crossbar 72), angle 20 deg, x 269..822 (62% of the crossbar), centre lines cross the stem axis at y=331.8 and y=713.7; white gaps baseline/between/crossbar = (201.4, 322.2, 281.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (407, 684), 'T_crossbar': (1126, 1198), 'stroke_thickness': 56.2, 'thickness_ratio': 0.78, 'stroke_vertical': 59.8, 'rise': 201.1, 'angle': 20, 'stroke_x': (269, 822), 'protrusion': 137.7, 'lower_centre_y': 331.8, 'upper_centre_y': 713.7, 'gaps': (201.4, 322.2, 281.9)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], V [0], uni041E [0, 1], uni043E [0, 1, 2], v [0, 1]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/4 look-alike pairs kern alike (C+V -55 vs uni0421+V 0; e+V -71 vs uni0435+V 0; c+V -55 vs uni0441+V 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from V: 4 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: '© 2018, Denis Ignatov (https://mutno.me/fonts)' -> '© 2018, Denis Ignatov (https://mutno.me/fonts). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Linetoline' -> 'Linetoline MN'
+name 3: 'Linetoline:Version 1.00' -> 'LinetolineMN:Version 1.00;MN0.1'
+name 4: 'Linetoline' -> 'Linetoline MN'
+name 5: 'Version 1.00 February 7, 2019, initial release' -> 'Version 1.00;MN 0.1'
+name 6: 'Linetoline-Regular' -> 'LinetolineMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\LinetolineMN\LinetolineMN-Regular.ttf

@@ -1,0 +1,18 @@
+source: sources/gugi/gugi-cyrillic.ttf (v3.100, 168 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 166.0, centre y=396.5, x 138..560 (default)
+    uni04E8 @ default: {'bar_thickness': 166.0, 'bar_center': 396.5, 'bar_x': (138, 560)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 94.0, centre y=301.0, x 126..496 (default)
+    uni04E9 @ default: {'bar_thickness': 94.0, 'bar_center': 301.0, 'bar_x': (126, 496)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 78.8 (= 0.78 x crossbar 101), angle 20 deg, x 119..456 (62% of the crossbar), centre lines cross the stem axis at y=197.9 and y=446.0; white gaps baseline/between/crossbar = (102.7, 164.3, 143.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (228, 347), 'T_crossbar': (693, 794), 'stroke_thickness': 78.8, 'thickness_ratio': 0.78, 'stroke_vertical': 83.8, 'rise': 122.6, 'angle': 20, 'stroke_x': (119, 456), 'protrusion': 108.9, 'lower_centre_y': 197.9, 'upper_centre_y': 446.0, 'gaps': (102.7, 164.3, 143.8)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2017 by TAE System & Typefaces Co.. All rights reserved. Copyright (c) 2020, Cyrillic set by Denis Ignatov (http://mutno.me/fonts)' -> 'Copyright (c) 2017 by TAE System & Typefaces Co.. All rights reserved. Copyright (c) 2020, Cyrillic set by Denis Ignatov (http://mutno.me/fonts). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Gugi' -> 'Gugi MN'
+name 3: 'Version 3.10 September 15, 2020;SWAP;GugiCyrillic;2017;FLVI-701' -> 'Version 3.10 September 15, 2020;MN0.1;SWAP;GugiMNCyrillic;2017;FLVI-701'
+name 4: 'Gugi' -> 'Gugi MN'
+name 5: 'Version 3.10 September 15, 2020' -> 'Version 3.10;MN 0.1'
+name 6: 'Gugi-Regular' -> 'GugiMN-Regular'
+saved build\GugiMN\GugiMN-Regular.ttf

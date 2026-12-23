@@ -1,0 +1,36 @@
+source: sources/gochihand/gochi-hand-cyrillic.ttf (v1.000, 310 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I -0.0766; using -0.0766
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 184.1, centre y=403.5, x 163..1080 (default)
+    uni04E8 @ default: {'bar_thickness': 184.1, 'bar_center': 403.5, 'bar_x': (163, 1080)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 218.6, centre y=361.5, x 201..908 (default)
+    uni04E9 @ default: {'bar_thickness': 218.6, 'bar_center': 361.5, 'bar_x': (201, 908)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 216, x=572, down to y=-670
+    uni04AF @ default: {'stem_width': 216.4, 'stem_x': 571.6, 'descender': -670}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 139.0 (= 0.78 x crossbar 178), angle 20 deg, x 172..772 (62% of the crossbar), centre lines cross the stem axis at y=182.6 and y=486.2; white gaps baseline/between/crossbar = (97.3, 155.7, 136.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (366, 578), 'T_crossbar': (806, 984), 'stroke_thickness': 139.0, 'thickness_ratio': 0.78, 'stroke_vertical': 148.0, 'rise': 218.6, 'angle': 20, 'stroke_x': (172, 772), 'protrusion': 194.5, 'lower_centre_y': 182.6, 'upper_centre_y': 486.2, 'gaps': (97.3, 155.7, 136.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/13 look-alike pairs kern alike (V+A -118 vs V+uni0410 0; A+V -76 vs uni0410+V 0; V+O -68 vs V+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from V: 15 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2011, Huerta Tipografica (www.huertatipografica.com.ar); (c) 2018, Denis Ignatov (mutno.me/fonts)' -> 'Copyright (c) 2011, Huerta Tipografica (www.huertatipografica.com.ar); (c) 2018, Denis Ignatov (mutno.me/fonts). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Gochi Hand' -> 'Zurvas MN'
+name 3: 'Gochi Hand Cyrillic:Version 1.00' -> 'Gochi Hand Cyrillic:Version 1.00;MN0.1'
+name 4: 'Gochi Hand' -> 'Zurvas MN'
+name 5: 'Version 1.00 June 29, 2018, initial release' -> 'Version 1.00;MN 0.1'
+name 6: 'GochiHand-Regular' -> 'ZurvasMN-Regular'
+name 7: 'Gochi Hand is a trademark of Juan Pablo del Peral.' -> 'Zurvas MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Gochi Hand Cyrillic' -> 'Zurvas MN Hand Cyrillic'
+saved build\ZurvasMN\ZurvasMN-Regular.ttf

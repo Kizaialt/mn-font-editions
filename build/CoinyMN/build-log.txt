@@ -1,0 +1,37 @@
+source: sources/coiny/coiny-cyrillic.ttf (v1.001, 765 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 150.0, centre y=342.5, x 178..626 (default)
+    uni04E8 @ default: {'bar_thickness': 150.0, 'bar_center': 342.5, 'bar_x': (178, 626)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 117.7, centre y=238.5, x 154..478 (default)
+    uni04E9 @ default: {'bar_thickness': 117.7, 'bar_center': 238.5, 'bar_x': (154, 478)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 122.7 (= 0.71 x crossbar 172), angle 20 deg, x 175..579 (62% of the crossbar), centre lines cross the stem axis at y=164.9 and y=337.2; white gaps baseline/between/crossbar = (26.1, 41.8, 36.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (262, 492), 'T_crossbar': (513, 685), 'stroke_thickness': 122.7, 'thickness_ratio': 0.712, 'stroke_vertical': 130.6, 'rise': 146.9, 'angle': 20, 'stroke_x': (175, 579), 'protrusion': 86.7, 'lower_centre_y': 164.9, 'upper_centre_y': 337.2, 'gaps': (26.1, 41.8, 36.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/16 look-alike pairs kern alike (Y+A -50 vs Y+uni0410 0; A+Y -50 vs uni0410+Y 0; Y+O -40 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 4 explicit pairs in a new first subtable of lookup 3
+kern: uni04AE look-alike pairs from Y: 8 explicit pairs in a new first subtable of lookup 5
+kern: uni04AE look-alike pairs from Y: 4 explicit pairs in a new first subtable of lookup 6
+kern: uni04AE look-alike pairs from Y: 10 explicit pairs in a new first subtable of lookup 7
+kern: uni20AE digit/punctuation pairs from T: 7 explicit pairs in a new first subtable of lookup 3
+kern: uni20AE digit/punctuation pairs from T: 2 explicit pairs in a new first subtable of lookup 7
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015, Marcelo Magalhaes. (c) 2018, Denis Ignatov.' -> 'Copyright (c) 2015, Marcelo Magalhaes. (c) 2018, Denis Ignatov. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Coiny' -> 'Coiny MN'
+name 3: 'Coiny Cyrillic:Version 1.001' -> 'CoinyMN Cyrillic:Version 1.001;MN0.1'
+name 4: 'Coiny' -> 'Coiny MN'
+name 5: 'Version 1.001 July 11, 2018' -> 'Version 1.001;MN 0.1'
+name 6: 'Coiny-Regular' -> 'CoinyMN-Regular'
+saved build\CoinyMN\CoinyMN-Regular.ttf

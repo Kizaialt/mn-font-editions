@@ -1,0 +1,17 @@
+source: sources/creepster/creepster-cyrillic.ttf (v1.000, 317 glyphs, static)
+masters (normalized): default
+uni20AE (U+20AE): WARNING: tugrik strokes forced below thickness_min at default
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 134.9 (= 0.43 x crossbar 314), angle 15 deg, x 72..328 (62% of the crossbar), centre lines cross the stem axis at y=110.0 and y=294.3; white gaps baseline/between/crossbar = (27.9, 44.7, 39.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (129, 272), 'T_crossbar': (438, 752), 'stroke_thickness': 134.9, 'thickness_ratio': 0.429, 'stroke_vertical': 139.6, 'rise': 68.6, 'angle': 15, 'stroke_x': (72, 328), 'protrusion': 56.4, 'lower_centre_y': 110.0, 'upper_centre_y': 294.3, 'gaps': (27.9, 44.7, 39.1)}
+kern: uni20AE digit/punctuation pairs from T: 4 explicit pairs in a new first subtable of lookup 0
+name 0: 'Copyright (c) 2011, Font Diner, Inc (diner@fontdiner.com), with Reserved Font Names "Creepster". (c) 2022, Cyrillic set by Denis Ignatov (denis@mutno.me)' -> 'Copyright (c) 2011, Font Diner, Inc (diner@fontdiner.com), with Reserved Font Names "Creepster". (c) 2022, Cyrillic set by Denis Ignatov (denis@mutno.me). Mongolian additions (U+20AE) 2026, Font Shuugch project.'
+name 1: 'Creepster' -> 'Mangas MN'
+name 3: 'Creepster Cyrillic:Version 1.00' -> 'MangasMN Cyrillic:Version 1.00;MN0.1'
+name 4: 'Creepster' -> 'Mangas MN'
+name 5: 'Version 1.00 March 1, 2022, initial release' -> 'Version 1.00;MN 0.1'
+name 6: 'Creepster-Regular' -> 'MangasMN-Regular'
+name 7: 'Creepster is a trademark of Font Diner, Inc.' -> 'Mangas MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 10: 'Copyright (c) 2011, Font Diner, Inc (diner@fontdiner.com), with Reserved Font Names Creepster. (c) 2022, Cyrillic set by Denis Ignatov (denis@mutno.me)' -> 'Copyright (c) 2011, Font Diner, Inc (diner@fontdiner.com), with Reserved Font Names Mangas MN. (c) 2022, Cyrillic set by Denis Ignatov (denis@mutno.me)'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\MangasMN\MangasMN-Regular.ttf

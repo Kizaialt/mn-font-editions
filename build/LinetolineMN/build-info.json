@@ -1,0 +1,288 @@
+{
+ "family": "Linetoline MN",
+ "fonts": [
+  {
+   "file": "LinetolineMN-Regular.ttf",
+   "source": "sources/linetoline/linetoline.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "uni041E",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "uni043E",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AE": {
+     "kind": "simple",
+     "metrics_base": "V",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        29
+       ],
+       [
+        2,
+        28
+       ],
+       [
+        3,
+        27
+       ],
+       [
+        4,
+        26
+       ],
+       [
+        5,
+        25
+       ],
+       [
+        6,
+        24
+       ],
+       [
+        7,
+        23
+       ],
+       [
+        8,
+        22
+       ],
+       [
+        9,
+        21
+       ],
+       [
+        10,
+        20
+       ],
+       [
+        11,
+        19
+       ],
+       [
+        12,
+        18
+       ],
+       [
+        13,
+        17
+       ],
+       [
+        14,
+        16
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        18,
+        12
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        20,
+        10
+       ],
+       [
+        21,
+        9
+       ],
+       [
+        22,
+        8
+       ],
+       [
+        23,
+        7
+       ],
+       [
+        24,
+        6
+       ],
+       [
+        25,
+        5
+       ],
+       [
+        26,
+        4
+       ],
+       [
+        27,
+        3
+       ],
+       [
+        28,
+        2
+       ],
+       [
+        29,
+        1
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        407,
+        684
+       ],
+       "T_crossbar": [
+        1126,
+        1198
+       ],
+       "stroke_thickness": 56.2,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 59.8,
+       "rise": 201.1,
+       "angle": 20,
+       "stroke_x": [
+        269,
+        822
+       ],
+       "protrusion": 137.7,
+       "lower_centre_y": 331.8,
+       "upper_centre_y": 713.7,
+       "gaps": [
+        201.4,
+        322.2,
+        281.9
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "uni0423",
+     "lookalike": {
+      "latin_twin": "V",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "V",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "normalized_direction": {
+    "T": [
+     0
+    ],
+    "V": [
+     0
+    ],
+    "uni041E": [
+     0,
+     1
+    ],
+    "uni043E": [
+     0,
+     1,
+     2
+    ],
+    "v": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}

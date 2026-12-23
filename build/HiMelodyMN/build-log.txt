@@ -1,0 +1,19 @@
+source: sources/himelody/hi-melody-cyrillic.ttf (v0.900, 243 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 56.1, centre y=259.0, x 65..368 (default)
+    uni04E8 @ default: {'bar_thickness': 56.1, 'bar_center': 259.0, 'bar_x': (65, 368)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 61.4, centre y=163.5, x 61..316 (default)
+    uni04E9 @ default: {'bar_thickness': 61.4, 'bar_center': 163.5, 'bar_x': (61, 316)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 58, x=210, down to y=-181
+    uni04AF @ default: {'stem_width': 57.8, 'stem_x': 209.5, 'descender': -181}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 44.8 (= 0.77 x crossbar 58), angle 20 deg, x 112..329 (62% of the crossbar), centre lines cross the stem axis at y=133.1 and y=290.8; white gaps baseline/between/crossbar = (68.8, 110.0, 96.3) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (190, 251), 'T_crossbar': (450, 508), 'stroke_thickness': 44.8, 'thickness_ratio': 0.78, 'stroke_vertical': 47.7, 'rise': 79.0, 'angle': 20, 'stroke_x': (112, 329), 'protrusion': 78.4, 'lower_centre_y': 133.1, 'upper_centre_y': 290.8, 'gaps': (68.8, 110.0, 96.3)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'YoonDesign Inc., Denis Ignatov' -> 'YoonDesign Inc., Denis Ignatov. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hi Melody' -> 'Hi Melody MN'
+name 3: 'Hi Melody Cyrillic:Version 0.90' -> 'Hi Melody Cyrillic:Version 0.90;MN0.1'
+name 4: 'Hi Melody' -> 'Hi Melody MN'
+name 5: 'Version 0.90 April 10, 2018' -> 'Version 0.90;MN 0.1'
+name 6: 'HiMelody-Regular' -> 'HiMelodyMN-Regular'
+saved build\HiMelodyMN\HiMelodyMN-Regular.ttf

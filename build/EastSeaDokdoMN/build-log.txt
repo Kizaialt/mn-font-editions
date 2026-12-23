@@ -1,0 +1,17 @@
+source: sources/eastseadokdo/east-sea-dokdo-cyrillic.ttf (v1.000, 302 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.1832; using 0.1832
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 51.6 (= 0.78 x crossbar 66), angle 20 deg, x 52..283 (62% of the crossbar), centre lines cross the stem axis at y=48.1 and y=185.3; white gaps baseline/between/crossbar = (51.5, 82.4, 72.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (111, 224), 'T_crossbar': (327, 393), 'stroke_thickness': 51.6, 'thickness_ratio': 0.78, 'stroke_vertical': 54.9, 'rise': 84.2, 'angle': 20, 'stroke_x': (52, 283), 'protrusion': 59.3, 'lower_centre_y': 48.1, 'upper_centre_y': 185.3, 'gaps': (51.5, 82.4, 72.1)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) YoonDesign Inc. (c) Denis Ignatov. All Rights Reserved.' -> 'Copyright (c) YoonDesign Inc. (c) Denis Ignatov. All Rights Reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'East Sea Dokdo' -> 'East Sea Dokdo MN'
+name 3: 'East Sea Dokdo Cyrillic:Version 1.00' -> 'East Sea Dokdo Cyrillic:Version 1.00;MN0.1'
+name 4: 'East Sea Dokdo' -> 'East Sea Dokdo MN'
+name 5: 'Version 1.00 July 4, 2018, initial release' -> 'Version 1.00;MN 0.1'
+name 6: 'EastSeaDokdo-Regular' -> 'EastSeaDokdoMN-Regular'
+saved build\EastSeaDokdoMN\EastSeaDokdoMN-Regular.ttf
