@@ -1,0 +1,16 @@
+source: sources/pixelcode/PixelCode.ttf (v2.002, 1928 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (112 units), 7 rows from y=784
+uni04E9 (U+04E9): set on the font's pixel grid (112 units), 5 rows from y=560
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (112 units), 7 rows from y=560
+uni20AE (U+20AE): set on the font's pixel grid (112 units), 7 rows from y=784
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) Qwerasd 2024' -> 'Copyright (c) Qwerasd 2024. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Pixel Code' -> 'Pixel Code MN'
+name 3: '2.2;qwer;PixelCode-' -> '2.2;MN0.1;qwer;PixelCodeMN-'
+name 4: 'Pixel Code' -> 'Pixel Code MN'
+name 5: 'Version 2.2' -> 'Version 2.2;MN 0.1'
+name 6: 'PixelCode-Regular' -> 'PixelCodeMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\PixelCodeMN\PixelCodeMN-Regular.ttf

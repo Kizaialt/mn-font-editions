@@ -331,6 +331,8 @@ def verify_font(cfg, fc, finfo, var_path, src_path, statics, ots, baseline):
                     else:
                         s2 = bch + p if side == "L" else p + bch
                     a, c = kern_adjust(hb, s1, kfeat), kern_adjust(hb, s2, kfeat)
+                    if a != c and len(hb.shape(s2, kfeat)[0]) == 1:     # the original joins this pair into one ligature: compare the plain letters
+                        c = kern_adjust(hb, s2, {**(kfeat or {}), "liga": False})
                     if a != c:
                         mism.append(f"{w}:{s1!r}~{s2!r} {a[0][0]}/{c[0][0]}")
         what = {"clone": base, "twin": f"Latin twin {base} (shared kerning)",

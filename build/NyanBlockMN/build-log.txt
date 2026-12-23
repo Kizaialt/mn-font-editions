@@ -1,0 +1,16 @@
+source: sources/nyanblock/NyanBlockFont-Light.ttf (v0.020, 12710 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0813; using 0.0813
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'u041E'
+uni04E9 (U+04E9): put together from 2 parts on 'u043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'u0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Meowco 2026' -> 'Meowco 2026. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'NyanBlockFont' -> 'NyanBlock MN'
+name 3: 'NyanBlockFont Light:Version 0.020' -> 'NyanBlockMN Light:Version 0.020;MN0.1'
+name 4: 'NyanBlockFont' -> 'NyanBlock MN'
+name 5: 'Version 0.020;November 19, 2026;FontCreator 15.0.0.2927 64-bit' -> 'Version 0.020;MN 0.1'
+name 6: 'NyanBlockFont-Regular' -> 'NyanBlockMN-Regular'
+saved build\NyanBlockMN\NyanBlockMN-Regular.ttf

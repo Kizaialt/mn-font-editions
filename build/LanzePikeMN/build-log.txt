@@ -1,0 +1,33 @@
+source: sources/lanzepike/LanzePike-Regular.ttf (v0.001, 219 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 40.0, centre y=410.0, x 38..118 (default)
+    uni04E8 @ default: {'bar_thickness': 40.0, 'bar_center': 410.0, 'bar_x': (38, 118)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 40.0, centre y=320.0, x 36..116 (default)
+    uni04E9 @ default: {'bar_thickness': 40.0, 'bar_center': 320.0, 'bar_x': (36, 116)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 40, x=78, down to y=-180
+    uni04AF @ default: {'stem_width': 40.0, 'stem_x': 78.0, 'descender': -180}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 31.2 (= 0.78 x crossbar 40), angle 20 deg, x 32..108 (62% of the crossbar), centre lines cross the stem axis at y=202.0 and y=509.4; white gaps baseline/between/crossbar = (171.4, 274.2, 240.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (50, 90), 'T_crossbar': (780, 820), 'stroke_thickness': 31.2, 'thickness_ratio': 0.78, 'stroke_vertical': 33.2, 'rise': 28.0, 'angle': 20, 'stroke_x': (32, 108), 'protrusion': 18.4, 'lower_centre_y': 202.0, 'upper_centre_y': 509.4, 'gaps': (171.4, 274.2, 240.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (13/14 look-alike pairs kern alike (n+Y -8 vs uni043D+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (2 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (2 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (2 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 29 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 37 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Dmitry Grenev, Rodion Ilyukhin' -> 'Dmitry Grenev, Rodion Ilyukhin. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Lanze Pike' -> 'Lanze Pike MN'
+name 3: '0.001;UKWN;LanzeVariable-Pike' -> '0.001;MN0.1;UKWN;LanzeVariable-Pike'
+name 4: 'Lanze Pike' -> 'Lanze Pike MN'
+name 5: 'Version 0.001;Glyphs 3.2.3 (3260)' -> 'Version 0.001;MN 0.1'
+name 6: 'LanzePike-Regular' -> 'LanzePikeMN-Regular'
+saved build\LanzePikeMN\LanzePikeMN-Regular.ttf

@@ -1,0 +1,36 @@
+source: sources/elastre/Elastre-Regular.ttf (v1.000, 466 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 205.0, centre y=896.0, x 227..2097 (default)
+    uni04E8 @ default: {'bar_thickness': 205.0, 'bar_center': 896.0, 'bar_x': (227, 2097)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 200.0, centre y=640.0, x 205..1624 (default)
+    uni04E9 @ default: {'bar_thickness': 200.0, 'bar_center': 640.0, 'bar_x': (205, 1624)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 204, x=861, down to y=-512
+    uni04AF @ default: {'stem_width': 204.0, 'stem_x': 861.4, 'descender': -512}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 159.9 (= 0.78 x crossbar 205), angle 20 deg, x 406..1532 (62% of the crossbar), centre lines cross the stem axis at y=499.1 and y=1004.1; white gaps baseline/between/crossbar = (209.3, 334.8, 293.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (864, 1074), 'T_crossbar': (1587, 1792), 'stroke_thickness': 159.9, 'thickness_ratio': 0.78, 'stroke_vertical': 170.2, 'rise': 409.6, 'angle': 20, 'stroke_x': (406, 1532), 'protrusion': 457.6, 'lower_centre_y': 499.1, 'upper_centre_y': 1004.1, 'gaps': (209.3, 334.8, 293.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (16/16 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 20 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (4 subtables)
+mark: uni04E9 base anchors cloned from uni043E (4 subtables)
+mark: uni04AE base anchors cloned from Y (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['4:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['4:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['20:Back']
+name 0: 'Copyright 2025 The Elastre Project Authors (https://github.com/hofaschen/elastre)' -> 'Copyright 2025 The Elastre Project Authors (https://github.com/hofaschen/elastre). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Elastre' -> 'Elastre MN'
+name 3: '1.000;VLRY;Elastre-SuperNeutral' -> '1.000;MN0.1;VLRY;ElastreMN-SuperNeutral'
+name 4: 'Elastre' -> 'Elastre MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Elastre-Regular' -> 'ElastreMN-Regular'
+name 25: 'Elastre' -> 'ElastreMN'
+saved build\ElastreMN\ElastreMN-Regular.ttf

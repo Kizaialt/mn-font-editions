@@ -1,0 +1,24 @@
+source: sources/loranthus/Loranthus.ttf (v1.000, 700 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from er-cyrl: width 99, x=254, down to y=-315
+    uni04AF @ default: {'stem_width': 99.5, 'stem_x': 254.4, 'descender': -315}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 74.4 (= 0.78 x crossbar 96), angle 20 deg, x 116..453 (62% of the crossbar), centre lines cross the stem axis at y=180.6 and y=417.4; white gaps baseline/between/crossbar = (98.5, 157.6, 137.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (234, 335), 'T_crossbar': (656, 752), 'stroke_thickness': 74.4, 'thickness_ratio': 0.78, 'stroke_vertical': 79.1, 'rise': 123.0, 'angle': 20, 'stroke_x': (116, 453), 'protrusion': 118.5, 'lower_centre_y': 180.6, 'upper_centre_y': 417.4, 'gaps': (98.5, 157.6, 137.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/19 look-alike pairs kern alike (Y+A -77 vs Y+A-cyrl 0; A+Y -84 vs A-cyrl+Y 0; Y+O -33 vs Y+O-cyrl 0)); mode auto
+kern: uni04AE as 1st glyph cloned from U-cyrl (49 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from u-cyrl (1 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from U-cyrl (44 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from u-cyrl (6 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 34 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 24 explicit pairs in a new first subtable of lookup 0
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright(c) 2024, MKLabs Co., Ltd., with Reserved Font Name _Loranthus_.' -> 'Copyright(c) 2024, MKLabs Co., Ltd., with Reserved Font Name _Loranthus_. Mongolian additions (Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Loranthus' -> 'Tsetsgen MN'
+name 3: 'Loranthus:Version 1.00' -> 'TsetsgenMN:Version 1.00;MN0.1'
+name 4: 'Loranthus' -> 'Tsetsgen MN'
+name 5: 'Version 1.00;October 31, 2024;FontCreator 13.0.0.2683 64-bit' -> 'Version 1.00;MN 0.1'
+name 6: 'Loranthus-Regular' -> 'TsetsgenMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\TsetsgenMN\TsetsgenMN-Regular.ttf

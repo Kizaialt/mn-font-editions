@@ -1063,6 +1063,11 @@ def build_parts(gs, locs, name, spec):
             shapes.append([_dot(q["left"] + (x + .5) * px, q["top"] - (y + .5) * px, r)
                            for y, row in enumerate(q["dots"]) for x, ch in enumerate(row) if ch == "#"])
     merged = _union(*shapes)
+    if len(shapes) == 1:        # one borrowed glyph whose own pieces overlap (shattered letters): merge those too
+        import pathops
+        p = _shape_to_path(merged)
+        if abs(abs(p.area) - abs(pathops.simplify(p, fix_winding=True).area)) >= 1:
+            merged = _union(merged, merged)
     merged = [c for c in merged if abs(sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c)))) >= 40]     # slivers where rough outlines meet
     for q in spec.get("holes", []):            # white slots, cut out of the merged letter
         c = [(x, y, True) for x, y in q]

@@ -1,0 +1,22 @@
+source: sources/rishaneo/RishaNeo.ttf (v1.000, 176 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 252.0, centre y=768.0, x 191..1465 (default)
+    uni04E8 @ default: {'bar_thickness': 252.0, 'bar_center': 768.0, 'bar_x': (191, 1465)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 252.0, centre y=768.0, x 210..851 (default)
+    uni04E9 @ default: {'bar_thickness': 252.0, 'bar_center': 768.0, 'bar_x': (210, 851)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 252, x=694
+    uni04AE @ default: {'stem_width': 252.0, 'stem_x': 693.5, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 252, x=500
+    uni04AF @ default: {'stem_width': 252.0, 'stem_x': 500.0, 'split': 0.45}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 196.6 (= 0.78 x crossbar 252), angle 20 deg, x 323..1105 (62% of the crossbar), centre lines cross the stem axis at y=392.1 and y=833.8; white gaps baseline/between/crossbar = (145.3, 232.5, 203.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (588, 840), 'T_crossbar': (1284, 1536), 'stroke_thickness': 196.6, 'thickness_ratio': 0.78, 'stroke_vertical': 209.2, 'rise': 284.3, 'angle': 20, 'stroke_x': (323, 1105), 'protrusion': 264.6, 'lower_centre_y': 392.1, 'upper_centre_y': 833.8, 'gaps': (145.3, 232.5, 203.5)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: I [0], T [0], V [0], uni041D [0], uni043D [0], v [0]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2023 IsamiRi (https://isamiri.ru)' -> 'Copyright (c) 2023 IsamiRi (https://isamiri.ru). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Risha Neo' -> 'Risha Neo MN'
+name 3: '1.000;XXXX;RishaNeoUwU;2091;TR4-4.0.1.5095' -> '1.000;MN0.1;XXXX;RishaNeoMNUwU;2091;TR4-4.0.1.5095'
+name 4: 'Risha Neo' -> 'Risha Neo MN'
+name 5: 'Version 1.00;October 8, 2025;FontCreator 13.0.0.2643 64-bit' -> 'Version 1.00;MN 0.1'
+name 6: 'RishaNeo-Regular' -> 'RishaNeoMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\RishaNeoMN\RishaNeoMN-Regular.ttf

@@ -1,0 +1,24 @@
+source: sources/ntsomic/NTSomic-Regular.ttf (v0.007, 445 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 81, x=254, down to y=-200
+    uni04AF @ default: {'stem_width': 81.0, 'stem_x': 254.0, 'descender': -200}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 63.2 (= 0.78 x crossbar 81), angle 20 deg, x 137..458 (62% of the crossbar), centre lines cross the stem axis at y=184.0 and y=398.2; white gaps baseline/between/crossbar = (91.9, 147.0, 128.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (254, 341), 'T_crossbar': (619, 700), 'stroke_thickness': 63.2, 'thickness_ratio': 0.78, 'stroke_vertical': 67.2, 'rise': 117.1, 'angle': 20, 'stroke_x': (137, 458), 'protrusion': 117.4, 'lower_centre_y': 184.0, 'upper_centre_y': 398.2, 'gaps': (91.9, 147.0, 128.6)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], uni0440 [0, 1], v [0]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (17/30 look-alike pairs kern alike (Y+O -38 vs Y+uni04E8 0; O+Y -38 vs uni04E8+Y 0; Y+o -96 vs Y+uni04E9 0)); mode auto
+kern: uni04AE as 1st glyph cloned from uni0423 (34 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (11 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from uni0423 (19 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (15 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 23 explicit pairs in a new first subtable of lookup 0
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2023 The NT Somic project' -> 'Copyright 2023 The NT Somic project. Mongolian additions (Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'NT Somic' -> 'NT Somic MN'
+name 3: 'Version 0.7;NNTT;NTSomic-Regular;2023;FL842' -> 'Version 0.7;MN0.1;NNTT;NTSomicMN-Regular;2023;FL842'
+name 4: 'NT Somic' -> 'NT Somic MN'
+name 5: 'Version 0.7' -> 'Version 0.7;MN 0.1'
+name 6: 'NTSomic-Regular' -> 'NTSomicMN-Regular'
+name 25: 'NTSomic' -> 'NTSomicMN'
+saved build\NTSomicMN\NTSomicMN-Regular.ttf

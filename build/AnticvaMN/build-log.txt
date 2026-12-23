@@ -1,0 +1,42 @@
+source: sources/anticva/Anticva-Regular.ttf (v1.000, 258 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 28.0, centre y=399.5, x 92..822 (default)
+    uni04E8 @ default: {'bar_thickness': 28.0, 'bar_center': 399.5, 'bar_x': (92, 822)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 28.0, centre y=399.5, x 92..822 (default)
+    uni04E9 @ default: {'bar_thickness': 28.0, 'bar_center': 399.5, 'bar_x': (92, 822)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 30.5 (= 0.78 x crossbar 39), angle 20 deg, x 171..599 (62% of the crossbar), centre lines cross the stem axis at y=227.0 and y=470.4; white gaps baseline/between/crossbar = (131.8, 210.9, 184.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (335, 435), 'T_crossbar': (749, 788), 'stroke_thickness': 30.5, 'thickness_ratio': 0.78, 'stroke_vertical': 32.4, 'rise': 155.9, 'angle': 20, 'stroke_x': (171, 599), 'protrusion': 164.5, 'lower_centre_y': 227.0, 'upper_centre_y': 470.4, 'gaps': (131.8, 210.9, 184.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -150 vs Y+afii10017 0; A+Y -100 vs afii10017+Y 0; Y+O -100 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (6 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (6 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (9 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (9 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 1 explicit pairs in a new first subtable of lookup 5
+kern: uni04AE look-alike pairs from Y: 6 explicit pairs in a new first subtable of lookup 7
+kern: uni04AE look-alike pairs from Y: 1 explicit pairs in a new first subtable of lookup 9
+kern: uni04AE look-alike pairs from Y: 2 explicit pairs in a new first subtable of lookup 12
+kern: uni04AE look-alike pairs from Y: 9 explicit pairs in a new first subtable of lookup 13
+kern: uni04AE look-alike pairs from Y: 2 explicit pairs in a new first subtable of lookup 14
+kern: uni04AE look-alike pairs from Y: 1 explicit pairs in a new first subtable of lookup 16
+kern: uni04AE look-alike pairs from Y: 8 explicit pairs in a new first subtable of lookup 17
+kern: uni04AE look-alike pairs from Y: 4 explicit pairs in a new first subtable of lookup 18
+kern: uni04AE look-alike pairs from Y: 1 explicit pairs in a new first subtable of lookup 20
+kern: uni04AE look-alike pairs from Y: 1 explicit pairs in a new first subtable of lookup 23
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2021, Konstantin Krastev' -> 'Copyright (c) 2021, Konstantin Krastev. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Anticva' -> 'Anticva MN'
+name 3: 'FontForge 2.0 : Anticva : 22-3-2021' -> 'FontForge 2.0 : Anticva : 22-3-2021;MN0.1'
+name 4: 'Anticva' -> 'Anticva MN'
+name 5: 'Version 1.000 ' -> 'Version 1.000;MN 0.1'
+name 6: 'Anticva-Regular' -> 'AnticvaMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\AnticvaMN\AnticvaMN-Regular.ttf

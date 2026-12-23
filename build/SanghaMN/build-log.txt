@@ -1,0 +1,35 @@
+source: sources/sangha/sangha.ttf (v1.000, 263 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 238.8, centre y=656.0, x 275..1467 (default)
+    uni04E8 @ default: {'bar_thickness': 238.8, 'bar_center': 656.0, 'bar_x': (275, 1467)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 239.0, centre y=447.5, x 217..966 (default)
+    uni04E9 @ default: {'bar_thickness': 239.0, 'bar_center': 447.5, 'bar_x': (217, 966)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 185.6 (= 0.78 x crossbar 238), angle 20 deg, x 403..1226 (62% of the crossbar), centre lines cross the stem axis at y=347.1 and y=702.4; white gaps baseline/between/crossbar = (98.6, 157.8, 138.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (695, 934), 'T_crossbar': (1089, 1327), 'stroke_thickness': 185.6, 'thickness_ratio': 0.78, 'stroke_vertical': 197.6, 'rise': 299.5, 'angle': 20, 'stroke_x': (403, 1226), 'protrusion': 291.9, 'lower_centre_y': 347.1, 'upper_centre_y': 702.4, 'gaps': (98.6, 157.8, 138.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/15 look-alike pairs kern alike (Y+A -130 vs Y+uni0410 0; Y+O -130 vs Y+uni041E 0; O+Y -130 vs uni041E+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (27 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (24 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (16 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (14 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (28 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (51 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (29 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (16 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 18 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 2 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2014 by Seslavinskaya Anna. All rights reserved.' -> 'Copyright (c) 2014 by Seslavinskaya Anna. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Sangha' -> 'Sangha MN'
+name 3: 'SeslavinskayaAnna: Sangha: 2014' -> 'SeslavinskayaAnna: Sangha: 2014;MN0.1'
+name 4: 'Sangha' -> 'Sangha MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Sangha-Regular' -> 'SanghaMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\SanghaMN\SanghaMN-Regular.ttf

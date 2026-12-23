@@ -1,0 +1,34 @@
+source: sources/knyuanmo/KNYuanmo-Regular.ttf (v0.074, 9495 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'u041E' + bar from u041D crossbar: thickness 175.9, centre y=332.0, x 172..654 (default)
+    uni04E8 @ default: {'bar_thickness': 175.9, 'bar_center': 332.0, 'bar_x': (172, 654)}
+uni04E9 (U+04E9): 'u043E' + bar from u043D crossbar: thickness 96.8, centre y=241.0, x 162..544 (default)
+    uni04E9 @ default: {'bar_thickness': 96.8, 'bar_center': 241.0, 'bar_x': (162, 544)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from u0440: width 231, x=354, down to y=-247
+    uni04AF @ default: {'stem_width': 231.0, 'stem_x': 353.9, 'descender': -247}
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 149.0 (= 0.67 x crossbar 223), angle 20 deg, x 136..522 (62% of the crossbar), centre lines cross the stem axis at y=140.0 and y=349.3; white gaps baseline/between/crossbar = (31.7, 50.7, 44.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (207, 451), 'T_crossbar': (543, 766), 'stroke_thickness': 149.0, 'thickness_ratio': 0.668, 'stroke_vertical': 158.5, 'rise': 140.1, 'angle': 20, 'stroke_x': (136, 522), 'protrusion': 70.5, 'lower_centre_y': 140.0, 'upper_centre_y': 349.3, 'gaps': (31.7, 50.7, 44.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/16 look-alike pairs kern alike (Y+A -157 vs Y+u0410 0; A+Y -153 vs u0410+Y 0; Y+O -79 vs Y+u041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from u041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from u043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from u0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from u0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from u041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from u043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from u0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from u0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from u041E (0 subtables)
+mark: uni04E9 base anchors cloned from u043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2021-2024 The Yuanmo Project Authors (https://github.com/maoken-fonts/KNYuanmo)' -> 'Copyright 2021-2024 The Yuanmo Project Authors (https://github.com/maoken-fonts/KNYuanmo). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'KN Yuanmo SC' -> 'KN Yuanmo MN'
+name 3: 'KN Yuanmo SC:Version 0.74' -> 'KN Yuanmo SC:Version 0.74;MN0.1'
+name 4: 'KN Yuanmo SC' -> 'KN Yuanmo MN'
+name 5: 'Version 0.74;May 15, 2024' -> 'Version 0.74;MN 0.1'
+name 6: 'KNYuanmoSC-Regular' -> 'KNYuanmoMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\KNYuanmoMN\KNYuanmoMN-Regular.ttf

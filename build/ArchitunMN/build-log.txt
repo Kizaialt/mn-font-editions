@@ -1,0 +1,20 @@
+source: sources/architun/ArchitunMedium.ttf (v1.000, 1145 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 112, x=229
+    uni04AE @ default: {'stem_width': 111.8, 'stem_x': 229.4, 'split': 0.45}
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 105, x=182, down to y=-180
+    uni04AF @ default: {'stem_width': 105.2, 'stem_x': 181.6, 'descender': -180}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2022, Sayhone' -> 'Copyright (c) 2022, Sayhone. Mongolian additions (U+04AE U+04AF) 2026, Font Shuugch project.'
+name 1: 'Architun' -> 'Architun MN'
+name 3: 'FontForge 2.0 : Architun Medium : 29-10-2022' -> 'FontForge 2.0 : Architun Medium : 29-10-2022;MN0.1'
+name 4: 'Architun' -> 'Architun MN'
+name 5: 'Version 1.0.1' -> 'Version 1.0;MN 0.1'
+name 6: 'Architun-Regular' -> 'ArchitunMN-Regular'
+saved build\ArchitunMN\ArchitunMN-Regular.ttf

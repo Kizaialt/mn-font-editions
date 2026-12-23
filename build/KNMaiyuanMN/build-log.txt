@@ -1,0 +1,21 @@
+source: sources/knmaiyuan/KNMaiyuan-Regular.ttf (v1.002, 17491 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0299; using 0.0299
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 99.0, centre y=316.5, x 105..471 (default)
+    uni04E8 @ default: {'bar_thickness': 99.0, 'bar_center': 316.5, 'bar_x': (105, 471)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 97.5, centre y=214.5, x 92..399 (default)
+    uni04E9 @ default: {'bar_thickness': 97.5, 'bar_center': 214.5, 'bar_x': (92, 399)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 98, x=191, down to y=-178
+    uni04AF @ default: {'stem_width': 98.2, 'stem_x': 191.4, 'descender': -178}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 76.4 (= 0.78 x crossbar 98), angle 20 deg, x 102..379 (62% of the crossbar), centre lines cross the stem axis at y=137.2 and y=351.6; white gaps baseline/between/crossbar = (83.2, 133.1, 116.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (189, 292), 'T_crossbar': (559, 657), 'stroke_thickness': 76.4, 'thickness_ratio': 0.78, 'stroke_vertical': 81.3, 'rise': 100.7, 'angle': 20, 'stroke_x': (102, 379), 'protrusion': 86.9, 'lower_centre_y': 137.2, 'upper_centre_y': 351.6, 'gaps': (83.2, 133.1, 116.4)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2020-2022 The Maiyuan Project Authors (https://github.com/NightFurySL2001/KNMaiyuan)' -> 'Copyright 2020-2022 The Maiyuan Project Authors (https://github.com/NightFurySL2001/KNMaiyuan). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'KN Maiyuan' -> 'KN Maiyuan MN'
+name 3: 'KN Maiyuan:Version 1.20' -> 'KN Maiyuan:Version 1.20;MN0.1'
+name 4: 'KN Maiyuan' -> 'KN Maiyuan MN'
+name 5: 'Version 1.20;March 14, 2022' -> 'Version 1.20;MN 0.1'
+name 6: 'KNMaiyuan-Regular' -> 'KNMaiyuanMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\KNMaiyuanMN\KNMaiyuanMN-Regular.ttf

@@ -19,7 +19,7 @@ YUJI = {"cap": dict(s=64, r=60, d=30, t=40), "low": dict(s=78, r=68, d=40, t=45)
 # fonts whose Latin cannot serve as the model: (cap, low) gaps for straight / round / slanted / open sides
 GAPS = {"yujiboku": YUJI, "yujimai": YUJI, "yujisyuku": YUJI,
         "yomogi": {"cap": dict(s=78, r=58, d=28, t=32), "low": dict(s=76, r=52, d=28, t=32)}}      # half-width Latin
-PIXEL = {"dotgothic16": 62.5, "marumiya": 100, "cubic11": 100, "boutique9": 100, "boutique7": 256}       # pixel fonts: one pixel each side
+PIXEL = {"dotgothic16": 62.5, "shanwei16": 64, "marumiya": 100, "cubic11": 100, "boutique9": 100, "boutique7": 256}       # pixel fonts: one pixel each side
 FLUSH = {"boutique9", "boutique7"}      # their Latin starts at the edge and has its one pixel on the right only
 # sides of each letter: s straight, r round, d slanted, t open (T), f foot below the line, e open like C E
 SIDES = dict(zip("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",

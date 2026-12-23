@@ -1,0 +1,33 @@
+source: sources/besley/Besley-Regular.ttf (v4.000, 767 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 110.0, centre y=750.0, x 226..1434 (default)
+    uni04E8 @ default: {'bar_thickness': 110.0, 'bar_center': 750.0, 'bar_x': (226, 1434)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 110.0, centre y=520.0, x 212..954 (default)
+    uni04E9 @ default: {'bar_thickness': 110.0, 'bar_center': 520.0, 'bar_x': (212, 954)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 180, x=605, down to y=-500
+    uni04AF @ default: {'stem_width': 180.0, 'stem_x': 604.9, 'descender': -500}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 89.8 (= 0.78 x crossbar 115), angle 20 deg, x 356..1194 (62% of the crossbar), centre lines cross the stem axis at y=422.4 and y=873.6; white gaps baseline/between/crossbar = (222.2, 355.6, 311.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (680, 870), 'T_crossbar': (1385, 1500), 'stroke_thickness': 89.8, 'thickness_ratio': 0.78, 'stroke_vertical': 95.6, 'rise': 304.6, 'angle': 20, 'stroke_x': (356, 1194), 'protrusion': 323.5, 'lower_centre_y': 422.4, 'upper_centre_y': 873.6, 'gaps': (222.2, 355.6, 311.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (18/25 look-alike pairs kern alike (p+Y -200 vs uni0440+Y 0; x+Y -167 vs uni0445+Y 0; n+Y -167 vs uni043D+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 28 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 12 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+name 0: 'Copyright 2022 The Besley Project Authors (https://github.com/indestructibletype/Besley)' -> 'Copyright 2022 The Besley Project Authors (https://github.com/indestructibletype/Besley). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Besley' -> 'Besley MN'
+name 3: '4.000;it* ;Besley-Regular' -> '4.000;MN0.1;it* ;BesleyMN-Regular'
+name 4: 'Besley' -> 'Besley MN'
+name 5: 'Version 4.000; ttfautohint (v1.8.4.7-5d5b)' -> 'Version 4.000;MN 0.1'
+name 6: 'Besley-Regular' -> 'BesleyMN-Regular'
+saved build\BesleyMN\BesleyMN-Regular.ttf

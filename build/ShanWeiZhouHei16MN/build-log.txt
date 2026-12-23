@@ -1,0 +1,17 @@
+source: sources/shanwei16/ShanWeiZhouHei-16-prop.ttf (v1.000, 14145 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (64 units), 13 rows from y=816
+uni04E9 (U+04E9): set on the font's pixel grid (64 units), 9 rows from y=560
+uni04AE (U+04AE): set on the font's pixel grid (64 units), 13 rows from y=816
+uni04AE (U+04AE): side gaps 64: outline moved +0, advance 960
+uni04AF (U+04AF): set on the font's pixel grid (64 units), 10 rows from y=560
+uni04AF (U+04AF): side gaps 64: outline moved +0, advance 704
+uni20AE (U+20AE): set on the font's pixel grid (64 units), 12 rows from y=816
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2026, yzdnn (https://github.com/yzdnn), Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015' -> 'Copyright (c) 2026, yzdnn (https://github.com/yzdnn), Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'ShanWeiZhouHei 16' -> 'ShanWeiZhouHei 16 MN'
+name 3: 'ShanWeiZhouHei-16' -> 'ShanWeiZhouHei-16;MN0.2'
+name 4: 'ShanWeiZhouHei 16' -> 'ShanWeiZhouHei 16 MN'
+name 5: 'Version 1.0.0' -> 'Version 1.0;MN 0.2'
+name 6: 'ShanWeiZhouHei16-Regular' -> 'ShanWeiZhouHei16MN-Regular'
+saved build\ShanWeiZhouHei16MN\ShanWeiZhouHei16MN-Regular.ttf

@@ -1,0 +1,32 @@
+source: sources/shattered/HowlShatteredGrotesque-Regular.ttf (v1.000, 12794 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I -0.1519; using -0.1519
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'uni0059' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/24 look-alike pairs kern alike (uni0059+uni0041 -70 vs uni0059+uni0410 0; uni0041+uni0059 -70 vs uni0410+uni0059 0; uni0059+uni004F -50 vs uni0059+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (3 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (2 pair records/classes)
+kern: uni04AE look-alike pairs from uni0059: 3 explicit pairs in a new first subtable of lookup 9
+kern: uni04AE look-alike pairs from uni0059: 32 explicit pairs in a new first subtable of lookup 10
+kern: uni20AE digit/punctuation pairs from uni0054: 15 explicit pairs in a new first subtable of lookup 9
+kern: uni20AE digit/punctuation pairs from uni0054: 15 explicit pairs in a new first subtable of lookup 10
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from uni0059 (0 subtables)
+mark: uni04AF base anchors cloned from uni0076 (0 subtables)
+name 0: 'Copyright 2026 howlingFounts (https://github.com/howlingFounts). Copyright © 2025 The Flex Sans GB Project Authors (https://gitee.com/NightFurySL2001/flex-sc).' -> 'Copyright 2026 howlingFounts (https://github.com/howlingFounts). Copyright © 2025 The Flex Sans GB Project Authors (https://gitee.com/NightFurySL2001/flex-sc). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Howl Shattered Grotesque' -> 'Howl Shattered Grotesque MN'
+name 3: '1.000;howl;HowlShatteredGrotesque-Regular' -> '1.000;MN0.1;howl;HowlShatteredGrotesqueMN-Regular'
+name 4: 'Howl Shattered Grotesque' -> 'Howl Shattered Grotesque MN'
+name 5: 'Version 1.000;Glyphs 4.1.1 (4108)' -> 'Version 1.000;MN 0.1'
+name 6: 'HowlShatteredGrotesque-Regular' -> 'HowlShatteredGrotesqueMN-Regular'
+saved build\HowlShatteredGrotesqueMN\HowlShatteredGrotesqueMN-Regular.ttf
