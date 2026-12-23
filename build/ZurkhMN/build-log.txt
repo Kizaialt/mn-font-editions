@@ -1,0 +1,18 @@
+source: sources/manito/manito.ttf (v1.000, 12637 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0208; using 0.0208
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 79.5, centre y=415.5, x 81..512 (default)
+    uni04E8 @ default: {'bar_thickness': 79.5, 'bar_center': 415.5, 'bar_x': (81, 512)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 70.7, centre y=314.5, x 79..385 (default)
+    uni04E9 @ default: {'bar_thickness': 70.7, 'bar_center': 314.5, 'bar_x': (79, 385)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Manito' -> 'Zurkh MN'
+name 3: 'Hakgyoansim Manito R' -> 'Hakgyoansim Manito R;MN0.1'
+name 4: 'Hakgyoansim Manito' -> 'Zurkh MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimManito-Regular' -> 'ZurkhMN-Regular'
+saved build\ZurkhMN\ZurkhMN-Regular.ttf

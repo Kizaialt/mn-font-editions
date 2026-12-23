@@ -1,0 +1,19 @@
+source: sources/kidari/kidari.ttf (v1.000, 12637 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 32.0, centre y=419.5, x 57..342 (default)
+    uni04E8 @ default: {'bar_thickness': 32.0, 'bar_center': 419.5, 'bar_x': (57, 342)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 32.0, centre y=269.0, x 57..324 (default)
+    uni04E9 @ default: {'bar_thickness': 32.0, 'bar_center': 269.0, 'bar_x': (57, 324)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 54, x=194, down to y=-128
+    uni04AF @ default: {'stem_width': 54.0, 'stem_x': 194.5, 'descender': -128}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 25.0 (= 0.78 x crossbar 32), angle 20 deg, x 94..304 (62% of the crossbar), centre lines cross the stem axis at y=259.8 and y=495.0; white gaps baseline/between/crossbar = (130.4, 208.6, 182.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (172, 226), 'T_crossbar': (729, 761), 'stroke_thickness': 25.0, 'thickness_ratio': 0.78, 'stroke_vertical': 26.6, 'rise': 76.3, 'angle': 20, 'stroke_x': (94, 304), 'protrusion': 77.8, 'lower_centre_y': 259.8, 'upper_centre_y': 495.0, 'gaps': (130.4, 208.6, 182.6)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Kidaripungseon' -> 'Zegs MN'
+name 3: 'Hakgyoansim Kidaripungseon L' -> 'Hakgyoansim Kidaripungseon L;MN0.1'
+name 4: 'Hakgyoansim Kidaripungseon' -> 'Zegs MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimKidaripungseon-Regular' -> 'ZegsMN-Regular'
+saved build\ZegsMN\ZegsMN-Regular.ttf

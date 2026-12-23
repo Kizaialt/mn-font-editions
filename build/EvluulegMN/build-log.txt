@@ -1,0 +1,28 @@
+source: sources/puzzle/puzzle.ttf (v1.000, 12640 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'Theta' (offset 0,0)
+uni04E9 (U+04E9): put together from 1 parts
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/23 look-alike pairs kern alike (Y+A -80 vs Y+uni0410 0; A+Y -80 vs uni0410+Y 0; Y+C -40 vs Y+uni0421 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 27 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © KERIS. All rights reserved.' -> 'Copyright © KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Puzzle Black' -> 'Evluuleg MN'
+name 3: 'Version 1.00; Heummdeisgn; Hakgyoansim Puzzle TTF Black' -> 'Version 1.00;MN0.1; Heummdeisgn; Hakgyoansim Puzzle TTF Black'
+name 4: 'Hakgyoansim Puzzle Black' -> 'Evluuleg MN'
+name 5: 'Version 1.00' -> 'Version 1.00;MN 0.1'
+name 6: 'HakgyoansimPuzzleBlack-Regular' -> 'EvluulegMN-Regular'
+saved build\EvluulegMN\EvluulegMN-Regular.ttf

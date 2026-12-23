@@ -1,0 +1,35 @@
+source: sources/barunpen/NanumBarunpenB.ttf (v1.000, 18356 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): '_1035' + bar from _1034 crossbar: thickness 85.0, centre y=340.5, x 89..426 (default)
+    uni04E8 @ default: {'bar_thickness': 85.0, 'bar_center': 340.5, 'bar_x': (89, 426)}
+uni04E9 (U+04E9): '_1068' + bar from _1067 crossbar: thickness 79.0, centre y=182.5, x 85..365 (default)
+    uni04E9 @ default: {'bar_thickness': 79.0, 'bar_center': 182.5, 'bar_x': (85, 365)}
+uni04AE (U+04AE): composite of '_58' (offset 0,0)
+uni04AF (U+04AF): '_87' merged with a straight stem (union) from _1070: width 88, x=229, down to y=-270
+    uni04AF @ default: {'stem_width': 88.0, 'stem_x': 228.5, 'descender': -270}
+uni20AE (U+20AE): '_53' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 65.9 (= 0.78 x crossbar 84), angle 20 deg, x 87..362 (62% of the crossbar), centre lines cross the stem axis at y=123.7 and y=385.3; white gaps baseline/between/crossbar = (119.6, 191.4, 167.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (178, 270), 'T_crossbar': (638, 722), 'stroke_thickness': 65.9, 'thickness_ratio': 0.78, 'stroke_vertical': 70.2, 'rise': 100.0, 'angle': 20, 'stroke_x': (87, 362), 'protrusion': 91.4, 'lower_centre_y': 123.7, 'upper_centre_y': 385.3, 'gaps': (119.6, 191.4, 167.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/14 look-alike pairs kern alike (_58+_34 -40 vs _58+_1020 0; _34+_58 -50 vs _1020+_58 0; _58+_48 -10 vs _58+_1035 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from _1035 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from _1068 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from _1040 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from _1073 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from _1035 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from _1068 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from _1040 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from _1073 (0 pair records/classes)
+kern: uni04AE look-alike pairs from _58: 22 explicit pairs in a new first subtable of lookup 2
+kern: uni20AE digit/punctuation pairs from _53: 2 explicit pairs in a new first subtable of lookup 2
+mark: uni04E8 base anchors cloned from _1035 (0 subtables)
+mark: uni04E9 base anchors cloned from _1068 (0 subtables)
+mark: uni04AE base anchors cloned from _58 (0 subtables)
+mark: uni04AF base anchors cloned from _87 (0 subtables)
+name 0: 'Copyright © 2014 NHN Corporation. All rights reserved. Font designed by YoonDesign Inc.' -> 'Copyright © 2014 NHN Corporation. All rights reserved. Font designed by YoonDesign Inc. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'NanumBarunpen' -> 'Zakhidal MN'
+name 3: '1.000;YDI ;NanumBarunpen-Bold' -> '1.000;MN0.1;YDI ;ZakhidalMN-Bold'
+name 4: 'NanumBarunpen' -> 'Zakhidal MN'
+name 5: 'Version 1.000;Build 20140922' -> 'Version 1.000;MN 0.1'
+name 6: 'NanumBarunpen-Regular' -> 'ZakhidalMN-Regular'
+name 7: 'NanumBarunpen is a registered trademark of NHN Corporation' -> 'Zakhidal MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'NHN Corporation' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\ZakhidalMN\ZakhidalMN-Regular.ttf
