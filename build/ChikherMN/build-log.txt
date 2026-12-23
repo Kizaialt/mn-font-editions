@@ -1,0 +1,31 @@
+source: sources/sweisugar/swei-sugar.ttf (v1.000, 1983 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 57.0, centre y=368.5, x 115..664 (default)
+    uni04E8 @ default: {'bar_thickness': 57.0, 'bar_center': 368.5, 'bar_x': (115, 664)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 55.0, centre y=263.0, x 104..506 (default)
+    uni04E9 @ default: {'bar_thickness': 55.0, 'bar_center': 263.0, 'bar_x': (104, 506)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/26 look-alike pairs kern alike (Y+A -100 vs Y+uni0410 0; A+Y -99 vs uni0410+Y 0; Y+O -53 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (3 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (3 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (3 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (3 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 40 explicit pairs in a new first subtable of lookup 2
+kern: uni20AE digit/punctuation pairs from T: 58 explicit pairs in a new first subtable of lookup 2
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: "Copyright (c) 2020 Chun yu Yao (max32002). Based on Source Han Serif, Copyright 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'." -> "Copyright (c) 2020 Chun yu Yao (max32002). Based on Source Han Serif, Copyright 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Swei Sugar' -> 'Chikher MN'
+name 3: 'FontForge 2.0 : Swei Sugar CJKjp Bold : 8-10-2020' -> 'FontForge 2.0 : Swei Sugar CJKjp Bold : 8-10-2020;MN0.1'
+name 4: 'Swei Sugar' -> 'Chikher MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'SweiSugar-Regular' -> 'ChikherMN-Regular'
+saved build\ChikherMN\ChikherMN-Regular.ttf
