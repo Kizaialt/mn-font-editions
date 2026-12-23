@@ -1,0 +1,37 @@
+source: sources/styxround/StyxRoundBold.ttf (v1.000, 732 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 152.0, centre y=347.0, x 127..694 (default)
+    uni04E8 @ default: {'bar_thickness': 152.0, 'bar_center': 347.0, 'bar_x': (127, 694)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 105.0, centre y=230.5, x 113..477 (default)
+    uni04E9 @ default: {'bar_thickness': 105.0, 'bar_center': 230.5, 'bar_x': (113, 477)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 151, x=264, down to y=-220
+    uni04AF @ default: {'stem_width': 151.0, 'stem_x': 264.0, 'descender': -220}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 118.6 (= 0.78 x crossbar 152), angle 20 deg, x 109..453 (62% of the crossbar), centre lines cross the stem axis at y=168.3 and y=362.7; white gaps baseline/between/crossbar = (42.7, 68.3, 59.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (196, 366), 'T_crossbar': (548, 700), 'stroke_thickness': 118.6, 'thickness_ratio': 0.78, 'stroke_vertical': 126.2, 'rise': 125.0, 'angle': 20, 'stroke_x': (109, 453), 'protrusion': 86.7, 'lower_centre_y': 168.3, 'upper_centre_y': 362.7, 'gaps': (42.7, 68.3, 59.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (22/26 look-alike pairs kern alike (a+Y -80 vs uni0430+Y -100; n+Y -100 vs uni043D+Y -80; Y+u -80 vs Y+uni0439 -60)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (8 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (14 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (46 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (14 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (13 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (10 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (64 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (13 pair records/classes)
+kern: uni20AE+four capped: T+four -> per-master values [-35]
+kern: uni20AE digit/punctuation pairs from T: 41 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (3 subtables)
+mark: uni04E9 base anchors cloned from uni043E (3 subtables)
+mark: uni04AE base anchors cloned from Y (3 subtables)
+mark: uni04AF base anchors cloned from v (3 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['5:Back', '9:Back']
+GSUB context: uni04E9 added beside uni043E in lookups ['13:Back', '13:Look', '9:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['5:Back', '9:Back']
+GSUB context: uni04AF added beside uni0443 in lookups ['13:Back', '13:Look', '9:Back']
+name 0: 'Copyright 2026 styx (https://github.com/styxpilled/STYXTimeless); Copyright 2019 indestructible type* (https://github.com/indestructible-type)' -> 'Copyright 2026 styx (https://github.com/styxpilled/STYXTimeless); Copyright 2019 indestructible type* (https://github.com/indestructible-type). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'STYX Timeless Round Bold' -> 'STYX Timeless Round Bold MN'
+name 3: '1.000;STYX;STYXTimelessRound-Bold' -> '1.000;MN0.1;STYX;STYXTimelessRound-Bold'
+name 4: 'STYX Timeless Round Bold' -> 'STYX Timeless Round Bold MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'STYXTimelessRoundBold-Regular' -> 'STYXTimelessRoundBoldMN-Regular'
+saved build\STYXTimelessRoundBoldMN\STYXTimelessRoundBoldMN-Regular.ttf

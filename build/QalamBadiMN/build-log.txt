@@ -1,0 +1,8 @@
+source: sources/qalambadi/qalam-badi_QalamBadi-Regular.ttf (v1.000, 2320 glyphs, static)
+masters (normalized): default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 112.3 (= 0.78 x crossbar 144), angle 20 deg, x 228..716 (62% of the crossbar), centre lines cross the stem axis at y=297.6 and y=671.8; white gaps baseline/between/crossbar = (159.1, 254.6, 222.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (397, 547), 'T_crossbar': (1043, 1187), 'stroke_thickness': 112.3, 'thickness_ratio': 0.78, 'stroke_vertical': 119.5, 'rise': 177.4, 'angle': 20, 'stroke_x': (228, 716), 'protrusion': 168.7, 'lower_centre_y': 297.6, 'upper_centre_y': 671.8, 'gaps': (159.1, 254.6, 222.8)}
+name 0: 'Copyright 2026 The Qalam Badi Project Authors (https://github.com/LaPingvino/qalam-badi)' -> 'Copyright 2026 The Qalam Badi Project Authors (https://github.com/LaPingvino/qalam-badi). Mongolian additions (U+20AE) 2026, Font Shuugch project.'
+name 1: 'Qalam Badi' -> 'Qalam Badi MN'
+name 5: 'Version 1.010' -> 'Version 1.010;MN 0.1'
+saved build\QalamBadiMN\QalamBadiMN-Regular.ttf

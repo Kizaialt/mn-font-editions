@@ -1,0 +1,35 @@
+source: sources/hibana/Hibana.ttf (v26.001, 1480 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 90.0, centre y=379.0, x 101..701 (default)
+    uni04E8 @ default: {'bar_thickness': 90.0, 'bar_center': 379.0, 'bar_x': (101, 701)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 85.0, centre y=255.0, x 90..537 (default)
+    uni04E9 @ default: {'bar_thickness': 85.0, 'bar_center': 255.0, 'bar_x': (90, 537)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 92, x=292, down to y=-278
+    uni04AF @ default: {'stem_width': 92.0, 'stem_x': 292.0, 'descender': -278}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 70.2 (= 0.78 x crossbar 90), angle 20 deg, x 154..496 (62% of the crossbar), centre lines cross the stem axis at y=196.6 and y=426.6; white gaps baseline/between/crossbar = (97.1, 155.3, 135.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (278, 372), 'T_crossbar': (662, 752), 'stroke_thickness': 70.2, 'thickness_ratio': 0.78, 'stroke_vertical': 74.7, 'rise': 124.3, 'angle': 20, 'stroke_x': (154, 496), 'protrusion': 123.8, 'lower_centre_y': 196.6, 'upper_centre_y': 426.6, 'gaps': (97.1, 155.3, 135.9)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (14/16 look-alike pairs kern alike (Y+u -66 vs Y+uni0439 -73; Y+u -66 vs Y+uni0438 -73)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (2 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (3 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni20AE+four capped: T+four -> per-master values [-80]
+kern: uni20AE digit/punctuation pairs from T: 18 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (4 subtables)
+mark: uni04E9 base anchors cloned from uni043E (4 subtables)
+mark: uni04AE base anchors cloned from Y (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['5:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['5:Back']
+name 0: 'Copyright 2020-2026 The Hibana Project Authors (https://github.com/pygmalion-y/hibana)' -> 'Copyright 2020-2026 The Hibana Project Authors (https://github.com/pygmalion-y/hibana). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Hibana' -> 'Hibana MN'
+name 3: '26.001;PYGY;Hibana-Regular' -> '26.001;MN0.1;PYGY;HibanaMN-Regular'
+name 4: 'Hibana' -> 'Hibana MN'
+name 5: 'Version 26.001; ttfautohint (v1.8.4.16-eb64)' -> 'Version 26.001;MN 0.1'
+name 6: 'Hibana-Regular' -> 'HibanaMN-Regular'
+saved build\HibanaMN\HibanaMN-Regular.ttf

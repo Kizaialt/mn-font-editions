@@ -1,0 +1,12 @@
+source: sources/constrlight/construction_light.ttf (v1.000, 268 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'O-cy'
+uni04E9 (U+04E9): put together from 2 parts on 'o-cy'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 5 parts on 'Te-cy'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2019 Marijn van der Werf (marijn.vanderwerf@gmail.com)' -> 'Copyright (c) 2019 Marijn van der Werf (marijn.vanderwerf@gmail.com). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Construction Light' -> 'Construction Light MN'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+saved build\ConstructionLightMN\ConstructionLightMN-Regular.ttf

@@ -1,0 +1,195 @@
+{
+ "family": "Qalam Badi MN",
+ "fonts": [
+  {
+   "file": "QalamBadiMN-Regular.ttf",
+   "source": "sources/qalambadi/qalam-badi_QalamBadi-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "₮",
+   "glyphs": {
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        18,
+        18
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        22,
+        22
+       ],
+       [
+        23,
+        23
+       ],
+       [
+        24,
+        24
+       ],
+       [
+        25,
+        25
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        27,
+        27
+       ],
+       [
+        28,
+        28
+       ],
+       [
+        29,
+        29
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        31,
+        31
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        397,
+        547
+       ],
+       "T_crossbar": [
+        1043,
+        1187
+       ],
+       "stroke_thickness": 112.3,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 119.5,
+       "rise": 177.4,
+       "angle": 20,
+       "stroke_x": [
+        228,
+        716
+       ],
+       "protrusion": 168.7,
+       "lower_centre_y": 297.6,
+       "upper_centre_y": 671.8,
+       "gaps": [
+        159.1,
+        254.6,
+        222.8
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {},
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {},
+   "statics": []
+  }
+ ]
+}

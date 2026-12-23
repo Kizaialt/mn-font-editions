@@ -1,0 +1,14 @@
+source: sources/impactfulbits/Impactful.ttf (v1.000, 1002 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright SpicyGame Studios 2020' -> 'Copyright SpicyGame Studios 2020. Mongolian additions (Ө ө Ү ү) 2026, Font Shuugch project.'
+name 1: 'Impactful Bits' -> 'Impactful Bits MN'
+name 3: 'Impactful Bits' -> 'Impactful Bits;MN0.1'
+name 4: 'Impactful Bits' -> 'Impactful Bits MN'
+name 5: '5' -> 'Version 1.000;MN 0.1'
+name 6: 'ImpactfulBits-Regular' -> 'ImpactfulBitsMN-Regular'
+saved build\ImpactfulBitsMN\ImpactfulBitsMN-Regular.ttf

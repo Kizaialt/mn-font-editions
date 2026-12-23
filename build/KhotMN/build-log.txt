@@ -1,0 +1,17 @@
+source: sources/leutkirch/font-leutkirch_LeutkirchSans-Regular.ttf (v1.000, 327 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 66.0, centre y=357.5, x 85..572 (default)
+    uni04E8 @ default: {'bar_thickness': 66.0, 'bar_center': 357.5, 'bar_x': (85, 572)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 59.0, centre y=252.5, x 83..427 (default)
+    uni04E9 @ default: {'bar_thickness': 59.0, 'bar_center': 252.5, 'bar_x': (83, 427)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 64, x=243, down to y=-160
+    uni04AF @ default: {'stem_width': 64.0, 'stem_x': 243.2, 'descender': -160}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 53.8 (= 0.78 x crossbar 69), angle 20 deg, x 117..413 (62% of the crossbar), centre lines cross the stem axis at y=190.9 and y=412.1; white gaps baseline/between/crossbar = (102.5, 164.0, 143.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (227, 303), 'T_crossbar': (638, 707), 'stroke_thickness': 53.8, 'thickness_ratio': 0.78, 'stroke_vertical': 57.3, 'rise': 107.4, 'angle': 20, 'stroke_x': (117, 413), 'protrusion': 109.6, 'lower_centre_y': 190.9, 'upper_centre_y': 412.1, 'gaps': (102.5, 164.0, 143.5)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2020 The Leutkirch Project Authors (https://github.com/probonopd/font-leutkirch/). Portions Copyright 2011 Seoul Metropolitan Government. Based on a font designed by TypoDesign lab.inc.' -> 'Copyright 2020 The Leutkirch Project Authors (https://github.com/probonopd/font-leutkirch/). Portions Copyright 2011 Seoul Metropolitan Government. Based on a font designed by TypoDesign lab.inc. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Leutkirch Sans' -> 'Khot MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\KhotMN\KhotMN-Regular.ttf

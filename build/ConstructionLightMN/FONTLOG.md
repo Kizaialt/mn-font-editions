@@ -1,0 +1,32 @@
+# FONTLOG for Construction Light MN
+
+Construction Light MN is a modified version of **Construction Light** v1.000 (https://github.com/marijnvdwerf/construction), released under the SIL Open Font License 1.1 (see OFL.txt). It is renamed so that it never clashes with the original.
+
+No Reserved Font Name; the edition is still named 'Construction Light MN' so it never clashes with the original.
+
+## Changelog
+
+### 2026-12-23 - MN 0.1 - Font Shuugch project
+
+Added the letters Mongolian Cyrillic needs that the original lacks. The signs of RollerCoaster Tycoon. Compiled from the maker's UFO source; Ё ё are its Latin Ë ë.
+
+
+#### `ConstructionLightMN-Regular.ttf` (from `construction_light.ttf`)
+
+- U+04E8 Ө `uni04E8`: put together from 2 parts on 'O-cy'; kerning from `O-cy`; mark anchors from `O-cy`.
+- U+04E9 ө `uni04E9`: put together from 2 parts on 'o-cy'; kerning from `o-cy`; mark anchors from `o-cy`.
+- U+04AE Ү `uni04AE`: composite of 'Y' (offset 0,0); kerning: Latin `Y`'s values via the Latin look-alike of each partner, other partners from `U-cy`; mark anchors from `Y`.
+- U+04AF ү `uni04AF`: put together from 2 parts; kerning from `u-cy`; mark anchors from `v`.
+- U+20AE ₮ `uni20AE`: put together from 5 parts on 'Te-cy'; kerning: `T`'s values against digits and punctuation only (capped: four).
+
+## Method
+
+tools/build_mn.py with tools/families/constrlight.json (same pipeline and review rules as Unbounded MN): designer's own Ɵ/ɵ (or a full-bar Θ) when present, else О/о + a bar measured from Н/н; Ү = composite of Y; ү = v + the font's own р/p stem and terminal; ₮ = T + two diagonal strokes with the heaviest-master whitespace rule; kerning as listed.
+
+## Files
+
+- `ConstructionLightMN-Regular.ttf` - static font
+
+## Acknowledgements
+
+Original design: the Construction Light Project Authors. Mongolian additions: Font Shuugch project (kizaialt.github.io/mn-font-finder).

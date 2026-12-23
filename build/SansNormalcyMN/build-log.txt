@@ -1,0 +1,18 @@
+source: sources/normalcy/Normalcy.ttf (v0.100, 441 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 153.0, centre y=252.0, x 106..613 (default)
+    uni04E8 @ default: {'bar_thickness': 153.0, 'bar_center': 252.0, 'bar_x': (106, 613)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 113.6, centre y=174.5, x 103..494 (default)
+    uni04E9 @ default: {'bar_thickness': 113.6, 'bar_center': 174.5, 'bar_x': (103, 494)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2022, SYwaves' -> 'Copyright (c) 2022, SYwaves. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Sans Normalcy' -> 'Sans Normalcy MN'
+name 3: 'FontForge 2.0 : Sans Normalcy : 3-3-2022' -> 'FontForge 2.0 : Sans Normalcy : 3-3-2022;MN0.1'
+name 4: 'Sans Normalcy' -> 'Sans Normalcy MN'
+name 5: 'Version 0.1.7 ' -> 'Version 0.1;MN 0.1'
+name 6: 'SansNormalcy-Regular' -> 'SansNormalcyMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\SansNormalcyMN\SansNormalcyMN-Regular.ttf

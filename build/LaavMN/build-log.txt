@@ -1,0 +1,34 @@
+source: sources/pilowlava/Pilowlava.ttf (v1.002, 431 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.2467; using 0.2467
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni041E'
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+kern: uni04E8 as 1st glyph cloned from uni041E (4 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni041E (4 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (2 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0423 (2 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (3 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0423 (3 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 23 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE+four capped: T+four -> per-master values [-65]
+kern: uni20AE digit/punctuation pairs from T: 25 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni041E (1 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from V (0 subtables)
+GSUB context: uni04E8 added beside uni041E in lookups ['9:Back']
+GSUB context: uni04E9 added beside uni041E in lookups ['9:Back']
+GSUB context: uni04AE added beside uni0423 in lookups ['9:Back']
+GSUB context: uni04AF added beside uni0423 in lookups ['9:Back']
+name 0: '2019, Velvetyne' -> '2019, Velvetyne. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Pilowlava' -> 'Laav MN'
+name 3: '1.002;UKWN;Pilowlava-Regular' -> '1.002;MN0.1;UKWN;LaavMN-Regular'
+name 4: 'Pilowlava' -> 'Laav MN'
+name 5: 'Version 1.002;Glyphs 3.3 (3303)' -> 'Version 1.002;MN 0.1'
+name 6: 'Pilowlava-Regular' -> 'LaavMN-Regular'
+saved build\LaavMN\LaavMN-Regular.ttf
