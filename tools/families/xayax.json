@@ -135,5 +135,6 @@
   "name_overrides": {
     "7": "Khashaa MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.",
     "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
-  }
+  },
+  "spacing_note": "Ю was drawn backwards in the original and is mirrored here. No other letter was altered."
 }

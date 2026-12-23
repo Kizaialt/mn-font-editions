@@ -1,0 +1,35 @@
+source: sources/luxcontur/Luxembourg_1910_Contur.ttf (v2.000, 324 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts on 'afii10032'
+uni04E9 (U+04E9): put together from 1 parts on 'afii10080'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni04AF (U+04AF): side gaps 17: outline moved +0, advance 815
+uni20AE (U+20AE): put together from 2 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -121 vs Y+afii10017 0; A+Y -171 vs afii10017+Y 0; Y+O -80 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (9 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (23 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (17 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (7 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (14 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (33 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (10 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (14 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2009 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2009 by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Luxembourg 1910 Contur' -> 'Guur Khuree MN'
+name 3: 'PeterWiegel: Luxembourg 1910: 2009' -> 'PeterWiegel: Luxembourg 1910: 2009;MN0.1'
+name 4: 'Luxembourg 1910 Contur' -> 'Guur Khuree MN'
+name 5: 'Version 2.000 2010' -> 'Version 2.000;MN 0.1'
+name 6: 'Luxembourg1910Contur-Regular' -> 'GuurKhureeMN-Regular'
+name 7: 'Luxembourg 1910  is a trademark of Peter Wiegel.' -> 'Guur Khuree MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Luxembourg 1910 Contur' -> 'Guur Khuree MN Contur'
+OS/2 ulUnicodeRange bits added: [33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\GuurKhureeMN\GuurKhureeMN-Regular.ttf

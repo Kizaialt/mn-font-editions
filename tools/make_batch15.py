@@ -105,6 +105,23 @@ def widths(f):
     return True
 
 
+def flip_yu(f):
+    """Zschusch and XAYAX: Ю and ю are drawn backwards (the ring on the left): they are mirrored."""
+    g = f["glyf"]; N = {f.getBestCmap()[u] for u in (0x42E, 0x44E)}
+    for n in N:
+        q = g[n]; w = f["hmtx"][n][0]
+        if q.isComposite():
+            assert all(c.glyphName in N for c in q.components), n; continue
+        gc, ends, fl = q.getCoordinates(g); out, a = [], 0
+        for e in ends:               # mirrored outlines run the other way round: turn them back
+            out.append([(w - gc[k][0], gc[k][1], fl[k]) for k in range(e, a - 1, -1)]); a = e + 1
+        pen = TTGlyphPen(None)
+        for c in out:
+            _draw(pen, c)
+        g[n] = pen.glyph(); g[n].recalcBounds(g); f["hmtx"][n] = (w, g[n].xMin)
+    return True
+
+
 def short_y(f):
     """Via-A-Vis: Ы has a broken advance (64316 units); ы is the same drawing with a good one."""
     for t in f["cmap"].tables:
@@ -161,7 +178,7 @@ FAMS = {
     "lichtepostbus": cat(82, "Dugtui MN", tug((6, 0, 383, 720), 183), prep=owner("Copyright (c) 2018 Peter Wiegel")),
     "tokeelyschatten": cat(100, "Khairtsag MN", tug((40, -60, 710, 510), 170), prep=widths, note="A few rare signs had a broken width of about 64 000 units in the original; they now have a normal one. No letter was altered."),
     "viaavis": cat(103, "Zaag MN", GREEK, prep=short_y, note="Ы had a broken width in the original; it now uses the identical ы; _ had one too. No other letter was altered."),
-    "xayax": cat(108, "Khashaa MN", GREEK),
+    "xayax": cat(108, "Khashaa MN", GREEK, prep=flip_yu, note="Ю was drawn backwards in the original and is mirrored here. No other letter was altered."),
 }
 
 if __name__ == "__main__":

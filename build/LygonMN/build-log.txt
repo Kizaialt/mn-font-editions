@@ -1,0 +1,34 @@
+source: sources/lygon/Lygon-Regular.ttf (v1.000, 556 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 150.0, centre y=715.0, x 219..1446 (default)
+    uni04E8 @ default: {'bar_thickness': 150.0, 'bar_center': 715.0, 'bar_x': (219, 1446)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 150.0, centre y=525.0, x 194..1046 (default)
+    uni04E9 @ default: {'bar_thickness': 150.0, 'bar_center': 525.0, 'bar_x': (194, 1046)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 185, x=488, down to y=-380
+    uni04AF @ default: {'stem_width': 185.0, 'stem_x': 487.5, 'descender': -380}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 117.0 (= 0.78 x crossbar 150), angle 20 deg, x 256..929 (62% of the crossbar), centre lines cross the stem axis at y=381.2 and y=820.2; white gaps baseline/between/crossbar = (196.5, 314.5, 275.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (500, 685), 'T_crossbar': (1280, 1430), 'stroke_thickness': 117.0, 'thickness_ratio': 0.78, 'stroke_vertical': 124.5, 'rise': 244.8, 'angle': 20, 'stroke_x': (256, 929), 'protrusion': 243.9, 'lower_centre_y': 381.2, 'upper_centre_y': 820.2, 'gaps': (196.5, 314.5, 275.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/8 look-alike pairs kern alike (Y+A -100 vs Y+afii10017 0; A+Y -100 vs afii10017+Y 0; Y+a -90 vs Y+afii10065 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 11 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 8 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Copyright 2026 The Lygon Project Authors (https://github.com/lahdekorpi/lygon)' -> 'Copyright 2026 The Lygon Project Authors (https://github.com/lahdekorpi/lygon). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Lygon' -> 'Lygon MN'
+name 3: '1.000;NONE;Lygon-Regular' -> '1.000;MN0.1;NONE;LygonMN-Regular'
+name 4: 'Lygon' -> 'Lygon MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Lygon-Regular' -> 'LygonMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\LygonMN\LygonMN-Regular.ttf

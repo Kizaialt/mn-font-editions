@@ -8,7 +8,7 @@ RESERVED FONT NAME 'XAYAX': released as 'Khashaa MN', with every name record exc
 
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
-Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
+Added the letters Mongolian Cyrillic needs that the original lacks. Ю was drawn backwards in the original and is mirrored here. No other letter was altered.
 
 
 #### `KhashaaMN-Regular.ttf` (from `XAYAX.ttf`)

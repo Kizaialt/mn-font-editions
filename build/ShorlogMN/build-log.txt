@@ -1,0 +1,29 @@
+source: sources/enabbq/ENA-BBQ-Cyr-Regular.ttf (v1.000, 175 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 2 parts on 'v'
+uni20AE (U+20AE): put together from 5 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = True (10/10 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (2 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (49 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (2 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (8 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (8 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 8 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2025-2026 The ENA BBQ Cyr Project Authors (https://github.com/Fox-Novak/ENA-BBQ-Cyr)' -> 'Copyright 2025-2026 The ENA BBQ Cyr Project Authors (https://github.com/Fox-Novak/ENA-BBQ-Cyr). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'ENA BBQ Cyr' -> 'Shorlog MN'
+name 3: 'Version 1.000;PYRS;ENABBQCyr-Regular;2026;FL830' -> 'Version 1.000;MN0.1;PYRS;ShorlogMN-Regular;2026;FL830'
+name 4: 'ENA BBQ Cyr' -> 'Shorlog MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'ENABBQCyr-Regular' -> 'ShorlogMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\ShorlogMN\ShorlogMN-Regular.ttf

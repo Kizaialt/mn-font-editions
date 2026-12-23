@@ -1,8 +1,8 @@
 # Монгол хувилбар фонтууд · Mongolian font editions
 
-Нээлттэй лицензтэй 301 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
+Нээлттэй лицензтэй 321 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
 
-301 open-licensed fonts (SIL OFL, nine CC0, three MIT, five Apache, four BSD, one Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
+321 open-licensed fonts (SIL OFL, ten CC0, three MIT, five Apache, four BSD, one Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
 
 Part of [MonFont](https://monfont.space), where you can preview every edition.
 
@@ -38,6 +38,8 @@ Part of [MonFont](https://monfont.space), where you can preview every edition.
 
 ![Fifteenth batch: 41 more by Peter Wiegel, from shaded and patterned capitals to a railway sign](proofs/batch15-contact.png)
 
+![Sixteenth batch: 20 more, from double and triple lines to lamps, pixels and typewriters](proofs/batch16-contact.png)
+
 ## Download · Татах
 
 The first 17 families are zips on the [Releases page](https://github.com/Kizaialt/mn-font-editions/releases/latest), with their fonts, `OFL.txt` and `FONTLOG.md`. The others download from their folder in [`build/`](build/). On Windows, right-click the font files and choose **Install for all users**.
@@ -45,8 +47,10 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | Edition | Based on | Files | Styles |
 |---|---|---|---|
 | **10mal12 Lampen MN** | [10mal12Lampen](https://www.peter-wiegel.de/Fonts/10mal12Lampen.zip) by Peter Wiegel | 1 static | roman |
+| **24 LED MN** | [24 LED](https://www.peter-wiegel.de/Fonts/24LED.zip) by Peter Wiegel | 1 static | roman |
 | **512x16 Serif MN** | [512x16Serif](https://github.com/alexfru/512_8) by Alexey Frunze | 1 static | roman |
 | **5by7 MN** | [5by7](https://www.peter-wiegel.de/Fonts/5by7.zip) by Peter Wiegel | 1 static | roman |
+| **5mal6 Lampen MN** | [5mal6Lampen](https://www.peter-wiegel.de/Fonts/5mal6Lampen.zip) by Peter Wiegel | 1 static | roman |
 | **Acathist MN** | [Acathist](https://github.com/slavonic/Acathist) by Aleksandr Andreev | 1 static | roman |
 | **Allo MN** | [AlloRU](https://github.com/0nigiris/AlloRU) by Josh Puckett, 0nigiris | variable | roman |
 | **Alto Sans MN** | [Tenor Sans](https://github.com/googlefonts/googlefontdirectory-hg) by Denis Masharov | 1 static | roman |
@@ -67,6 +71,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Bellota MN** | [Bellota](https://fonts.google.com/specimen/Bellota) by Kemie Guaida | 1 static | roman |
 | **Bellota Text MN** | [Bellota Text](https://fonts.google.com/specimen/Bellota+Text) by Kemie Guaida | 1 static | roman |
 | **Besley MN** | [Besley](https://github.com/indestructible-type/Besley) by Owen Earl | 1 static | roman |
+| **Bichgiin Mashin MN** | [DSE Typewriter](https://github.com/dse/dse-typewriter-font) by Darren Embry | 1 static | roman |
 | **Bichig Script MN** | [Marck Script](https://fonts.google.com/specimen/Marck+Script) by Denis Masharov | 1 static | roman |
 | **Bichmel MN** | [TT2020 Style B](https://fontlibrary.org/en/font/tt2020-style-b) by Fredrick R. Brennan | 1 static | roman |
 | **BIZ UDPGothic MN** | [BIZ UDPGothic](https://fonts.google.com/specimen/BIZ+UDPGothic) by TypeBank, Morisawa | 1 static | roman |
@@ -135,7 +140,10 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Grana Padano MN** | [GranaPadano](https://fontlibrary.org/en/font/grana-padano) by Daniel Johnson | 1 static | roman |
 | **Great Vibes MN** | [Great Vibes](https://fonts.google.com/specimen/Great+Vibes) by Robert Leuschke, Viktoriya Grabowska | 1 static | roman |
 | **Gudamj MN** | [Kanalisirung](https://www.peter-wiegel.de/Fonts/Kanalisirung.zip) by Peter Wiegel | 1 static | roman |
+| **Gurvan Shugam MN** | [Aurach Tri](https://www.peter-wiegel.de/Fonts/Aurach_Tri.zip) by Peter Wiegel | 1 static | roman |
+| **Guur Khuree MN** | [Luxembourg 1910 Contur](https://www.peter-wiegel.de/Fonts/Luxembourg.zip) by Peter Wiegel | 1 static | roman |
 | **Guur MN** | [Luxembourg 1910](https://www.peter-wiegel.de/Fonts/Luxembourg.zip) by Peter Wiegel | 1 static | roman |
+| **Guur Suuder MN** | [Luxembourg 1910 Ombre](https://www.peter-wiegel.de/Fonts/Luxembourg.zip) by Peter Wiegel | 1 static | roman |
 | **Hachi Maru Pop MN** | [Hachi Maru Pop](https://fonts.google.com/specimen/Hachi+Maru+Pop) by Nonty | 1 static | roman |
 | **Hina Mincho MN** | [Hina Mincho](https://fonts.google.com/specimen/Hina+Mincho) by Satsuyako | 1 static | roman |
 | **Howl Shattered Grotesque MN** | [Howl Shattered Grotesque](https://github.com/howlingFounts/ShatteredGrotesque) by howlingFounts, Flex Sans GB Project | 1 static | roman |
@@ -155,6 +163,8 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Khar Shuvuu MN** | [FoglihtenBlackPcs](https://www.glukfonts.pl/font.php?font=FoglihtenBlackPcs) by gluk | 1 static | roman |
 | **Kharail MN** | [OT Chekharda](https://github.com/agasyanc/chekharda-font) by Evgeniy Agasyants | 1 static | roman |
 | **Kharankhui MN** | [Through The Black](https://fontlibrary.org/en/font/through-the-black) by Robert Jablonski (Cannot Into Space Fonts) | 1 static | roman |
+| **Khashaa Gerel MN** | [Lichte XAYAX](https://www.peter-wiegel.de/Fonts/XAYAX.zip) by Peter Wiegel | 1 static | roman |
+| **Khashaa Khuree MN** | [Contour XAYAX](https://www.peter-wiegel.de/Fonts/XAYAX.zip) by Peter Wiegel | 1 static | roman |
 | **Khashaa MN** | [XAYAX](https://www.peter-wiegel.de/Fonts/XAYAX.zip) by Peter Wiegel | 1 static | roman |
 | **Khatan MN** | [Elisabethische](https://fontlibrary.org/en/font/elisabethische) by Oleg Matison | 1 static | roman |
 | **Khavtan MN** | [CAT DyFa](https://www.peter-wiegel.de/Fonts/CATDyFa.zip) by Peter Wiegel | 1 static | roman |
@@ -162,10 +172,12 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Khemnel MN** | [CAT Rhythmus](https://www.peter-wiegel.de/Fonts/CATRhythmus.zip) by Peter Wiegel | 1 static | roman |
 | **Kherlen Slab MN** | [Kelly Slab](https://fonts.google.com/specimen/Kelly+Slab) by Denis Masharov | 1 static | roman |
 | **Khojim MN** | [Some Time Later](https://fontlibrary.org/en/font/some-time-later) by Fredrick R Brennan | 1 static | roman |
+| **Khos Shugam MN** | [Aurach Bi](https://www.peter-wiegel.de/Fonts/Aurach_Tri.zip) by Peter Wiegel | 1 static | roman |
 | **Khosgar MN** | [Ambidexter](https://github.com/egaindahouse/Ambidexter) by Egor Belozerov | 1 static | roman |
 | **Khoyor Utas MN** | [ZnikomitNo25](https://www.glukfonts.pl/font.php?font=ZnikomitNo25) by gluk | 1 static | roman |
 | **Khulan MN** | [Gputeks](https://www.glukfonts.pl/font.php?font=Gputeks) by gluk | 1 static | roman |
 | **Khund Suuri MN** | [Fundamental Brigade Schwer](https://www.peter-wiegel.de/Fonts/FundamentalBrigade.zip) by Peter Wiegel | 1 static | roman |
+| **Khurd Gerel MN** | [Rueck Licht](https://www.peter-wiegel.de/Fonts/RuEck.zip) by Peter Wiegel | 1 static | roman |
 | **Khurd MN** | [Rueck](https://www.peter-wiegel.de/Fonts/RuEck.zip) by Peter Wiegel | 1 static | roman |
 | **Khuree One MN** | [Stalinist One](https://fonts.google.com/specimen/Stalinist+One) by Alexey Maslov, Jovanny Lemonad | 1 static | roman |
 | **Khuren MN** | [Crimson](https://fontlibrary.org/en/font/crimson) by Sebastian Kosch | 1 static | roman |
@@ -182,6 +194,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Kosugi Maru MN** | [Kosugi Maru](https://fonts.google.com/specimen/Kosugi+Maru) by MOTOYA | 1 static | roman |
 | **Kosugi MN** | [Kosugi](https://fonts.google.com/specimen/Kosugi) by MOTOYA | 1 static | roman |
 | **Kubet Mono MN** | [Kubet Mono](https://github.com/kubet/kubet-mono) by Vukasin Kubet | 1 static | roman |
+| **KVANTUMA1451 MN** | [KVANTUMA1451](https://github.com/Xast-Games/kvantuma1451) by Xast Games | 1 static | roman |
 | **Lantuu MN** | [Doergon](https://www.peter-wiegel.de/Fonts/Doergon.zip) by Peter Wiegel | 1 static | roman |
 | **Lanze Halberd MN** | [Lanze Halberd](https://github.com/dimgrenev/lanze) by Dmitry Grenev, Rodion Ilyukhin | 1 static | roman |
 | **Lanze Pike MN** | [Lanze Pike](https://github.com/dimgrenev/lanze) by Dmitry Grenev, Rodion Ilyukhin | 1 static | roman |
@@ -192,6 +205,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Libre Caslon Text MN** | [Libre Caslon Text Cyrillic](https://github.com/alexburba/Libre-Caslon-Cyrillic) by Impallari Type, Alexey Burba | 1 static | roman |
 | **Lisa la Grande MN** | [Lisa la Grande](https://github.com/GSemenenkov/lisa-la-grande) by Grigoriy Semenenkov, Crystal Kluge | 1 static | roman |
 | **Liter MN** | [Liter](https://fonts.google.com/specimen/Liter) by Anton Skugarov, Alexandr Ivanin | 1 static | roman |
+| **Lygon MN** | [Lygon](https://github.com/lahdekorpi/lygon) by The Lygon Project Authors, Bernd Montag | 1 static | roman |
 | **Manan MN** | [Mga](https://fontlibrary.org/en/font/mga) by Marath Salychow | 1 static | roman |
 | **Martian Mono MN** | [Martian Mono](https://github.com/evilmartians/mono) by Roman Shamin, Evil Martians | variable + 8 static | roman |
 | **MaruMinya MN** | [x12y12pxMaruMinya](https://github.com/hicchicc/x12y12pxMaruMinya) by hicchicc | 1 static | roman |
@@ -220,8 +234,10 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Nooga Mono MN** | [Nooga Mono](https://github.com/nooga/nooga-mono) by Marcin Gasperowicz | 1 static | roman |
 | **NT Somic MN** | [NT Somic](https://github.com/nnttttyyppee/NT-Somic) by NT Somic Project | 1 static | roman |
 | **NyanBlock MN** | [NyanBlockFont](https://github.com/MCNeko-Forum/NyanBlockFont) by Meowco | 1 static | roman |
+| **Odtoi MN** | [Ketwurst](https://www.peter-wiegel.de/Fonts/Ketwurst.zip) by Peter Wiegel | 1 static | roman |
 | **Oglavie MN** | [Oglavie](https://github.com/slavonic/Oglavie) by Aleksandr Andreev | 1 static | roman |
 | **Oin MN** | [mononoki](https://github.com/madmalik/mononoki) by Matthias Tellen | 1 static | roman |
+| **Old Timey Mono MN** | [Old Timey Mono](https://github.com/dse/old-timey-mono-font) by Darren Embry | 1 static | roman |
 | **Orangerie MN** | [Oranienbaum](https://github.com/googlefonts/googlefontdirectory-hg) by Oleg Pospelov, Jovanny Lemonad | 1 static | roman |
 | **Pattaya MN** | [Pattaya](https://fonts.google.com/specimen/Pattaya) by Cadson Demak | 1 static | roman |
 | **Patty Console MN** | [Patty Console](https://github.com/AWikia/PattyConsole) by HM100 | 1 static | roman |
@@ -248,6 +264,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Salkhi MN** | [Certege](https://fontlibrary.org/en/font/certege-italic) by Sergey Slyusarev | 1 static | italic |
 | **Sangha MN** | [Sangha](https://github.com/seslanna/sangha) by Anna Seslavinskaya | 1 static | roman |
 | **Sansar MN** | [SynapseNode Orbit](https://github.com/SynapseNode/Orbit) by SynapseNode | 1 static | roman |
+| **Sansryn Buudal MN** | [Space Station](https://github.com/Fussmatte/space-station-font) by Reese Rivers | 1 static | roman |
 | **Sawarabi Gothic MN** | [Sawarabi Gothic](https://fonts.google.com/specimen/Sawarabi+Gothic) by mshio | 1 static | roman |
 | **Selenge Sans MN** | [Sansation](https://github.com/googlefonts/googlefontdirectory-hg) by Bernd Montag | 6 static | roman + italic |
 | **Selyodka Mini MN** | [Selyodka Mini](https://github.com/pelmeniboiler/selyodka) by Wendy | 1 static | roman |
@@ -262,7 +279,9 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Shine Tsag MN** | [CAT Neuzeit](https://www.peter-wiegel.de/Fonts/CATNeuzeit.zip) by Peter Wiegel | 1 static | roman |
 | **Shivnee MN** | [Le Murmure](https://gitlab.com/velvetyne/murmure) by Jérémy Landes, Alexander Slobzheninov | 1 static | roman |
 | **Shoo MN** | [Googee](https://www.peter-wiegel.de/Fonts/googee.zip) by Peter Wiegel | 1 static | roman |
+| **Shorlog MN** | [ENA BBQ Cyr](https://github.com/Fox-Novak/ENA-BBQ-Cyr) by Fox Novak | 1 static | roman |
 | **Shugam MN** | [Grotesk](https://gitlab.com/velvetyne/grotesk) by Frank Adebiaye | 1 static | roman |
+| **Shugaman MN** | [TafelwerkOT](https://www.peter-wiegel.de/Fonts/TafelwerkOT.zip) by Peter Wiegel | 1 static | roman |
 | **Shuudan MN** | [PostBus](https://www.peter-wiegel.de/Fonts/PostBusPro.zip) by Peter Wiegel | 1 static | roman |
 | **Shuurga MN** | [Baltic Storm](https://www.peter-wiegel.de/Fonts/Baltic_Fonts.zip) by Peter Wiegel | 1 static | roman |
 | **Shuvuu MN** | [FoglihtenNo06](https://www.glukfonts.pl/font.php?font=FoglihtenNo06) by gluk | 1 static | roman |
@@ -279,6 +298,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Surguuli MN** | [CAT Kakographie](https://www.peter-wiegel.de/Fonts/CAT-Kakografie.zip) by Peter Wiegel | 1 static | roman |
 | **Suuder MN** | [CAT Neuzeit Schatten](https://www.peter-wiegel.de/Fonts/CATNeuzeit.zip) by Peter Wiegel | 1 static | roman |
 | **Suuri MN** | [Fundamental Brigade](https://www.peter-wiegel.de/Fonts/FundamentalBrigade.zip) by Peter Wiegel | 1 static | roman |
+| **Suuri Suuder MN** | [Fundamental 3D Brigade](https://www.peter-wiegel.de/Fonts/FundamentalBrigade.zip) by Peter Wiegel | 1 static | roman |
 | **Synthax MN** | [Synthax](https://github.com/sevavar/synthax) by Seva Varfolomeev | 1 static | roman |
 | **Taivan MN** | [Wattauchimma](https://www.peter-wiegel.de/Fonts/Wattauchimma.zip) by Peter Wiegel | 1 static | roman |
 | **Talst MN** | [Hooskai Chamfered Square](https://github.com/SiberiaHusky/Hooskai-Chamfered-Square) by Hooskai | 1 static | roman |
@@ -296,6 +316,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Train One MN** | [Train One](https://fonts.google.com/specimen/Train+One) by Fontworks | 1 static | roman |
 | **Triod Postnaja MN** | [Triod Postnaja](https://fontlibrary.org/en/font/triod-postnaja) by Daniel Johnson | 1 static | roman |
 | **Triodion MN** | [Triodion](https://fonts.google.com/specimen/Triodion) by Aleksandr Andreev | 1 static | roman |
+| **Tsagirag MN** | [Zschusch](https://www.peter-wiegel.de/Fonts/Zschusch.zip) by Peter Wiegel | 1 static | roman |
 | **Tsegen MN** | [5by7](https://fontlibrary.org/en/font/5by7) by Peter Wiegel | 1 static | roman |
 | **Tsetsgen MN** | [Loranthus](https://github.com/mklaabs/loranthus-font) by MKLabs | 1 static | roman |
 | **Tsever MN** | [Nathan](https://www.peter-wiegel.de/Fonts/Nathan.zip) by Peter Wiegel | 1 static | roman |
@@ -344,6 +365,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Zokhiomj MN** | [Tschichold](https://www.peter-wiegel.de/Fonts/Tschichold.zip) by Peter Wiegel | 1 static | roman |
 | **Zurag MN** | [GOSTRUS Type A](https://fontlibrary.org/en/font/gostrus-type-a) by Yuriy & Tatyana Krivoguz | 1 static | roman |
 | **Zuulun MN** | [ChillRoundM](https://github.com/Warren2060/ChillRound) by ChillType | 1 static | roman |
+| **Zuzaan Baruun MN** | [DoergonBackshift](https://www.peter-wiegel.de/Fonts/Doergon.zip) by Peter Wiegel | 1 static | roman |
 | **Zuzaan MN** | [Doergon Shift](https://www.peter-wiegel.de/Fonts/Doergon.zip) by Peter Wiegel | 1 static | roman |
 
 Italics are included where the original has Cyrillic italics that the method can extend. Wix Madefor Text's italic has no Cyrillic, and Bona Nova's italic uses a cursive v, so those are roman only. Yanone Kaffeesatz already had ₮, so it gains Ө ө Ү ү only. Jost and Sansation (Selenge Sans MN) include their italics.
@@ -362,7 +384,7 @@ Where an original's outlines run in PostScript (counter-clockwise) order, the ne
 
 ## License
 
-Each edition keeps the license of its original, almost always the [SIL Open Font License 1.1](https://openfontlicense.org/); see `OFL.txt` in each folder. The original copyright notices are kept, and the Mongolian additions are credited to the Font Shuugch project. Some originals declare a Reserved Font Name that modified versions may not use, so their editions are renamed: **Orangerie MN** is Oranienbaum, **Tuul One MN** is Russo One (reserved: "Russo"), **Alto Sans MN** is Tenor Sans ("Tenor", "Tenor Sans"), **Plain One MN** is Prosto One ("Prosto", "Prosto One") **Selenge Sans MN** is Sansation ("Sansation"), **Khuree One MN** is Stalinist One, **Bogd Display MN** is Ruslan Display, **Udur One MN** is Days One, **Bichig Script MN** is Marck Script, **Dogshin MN** is Underdog, **Kherlen Slab MN** is Kelly Slab, **Ulaan One MN** is Semyon Soviet, **Khojim MN** is Some Time Later, **Kharankhui MN** is Through The Black, **Mogoi MN** is Ouroboros, **Shivnee MN** is Le Murmure and **Shugam MN** is Grotesk, **Khurts MN** is Sacco, **Baatar MN** is Fyodor, **Nariin MN** is Marapfhont, **Erdene MN** is Indira K, **Salkhi MN** is Certege, **Ineemseg Sans MN** is Smiley Sans, **Temdeglel MN** is Tedeev, **Zakhia MN** is Pirogov, **Bichmel MN** is TT2020 Style B, **Zurag MN** is GOSTRUS Type A, **Tsegen MN** is 5by7, **Talst MN** is Hooskai Chamfered Square, **Tovch MN** is Pusto Pin, **Barilga MN** is Baumans, **Khosgar MN** is Ambidexter, **Nimgen MN** is Znikomit No25, **Khaan MN** is Constantine, **Khatan MN** is Elisabethische, **Devter MN** is Ledger, **Tamga MN** is GNUTypewriter, **Zuulun MN** is ChillRoundM, **Urgun MN** is PROBE_10PX, **Nerguii MN** is Anonymous Pro, **Toirog MN** is Omnibus, **Shine MN** is Neocyr, **Nom MN** is Theano ModernC, **Gerel MN** is Luculent, **Oin MN** is mononoki, **Khuren MN** is Crimson, **Manan MN** is Mga, **Utas MN** is Armata, **Tushaal MN** is Anka/Coder, **Uildver MN** is PTF Neue Soviet, **Davalgaa MN** is DouyinSans, **Tomyo MN** is STIX Two Text, **Nariin Bichmel MN** is TT2020 Style D, **Domog MN** is Pelagiad, **Shakhuu MN** is Outward, **Televiz MN** is TDAText, **Temdeg MN** is Marginalis, **Tsetsgen MN** is Loranthus, **Uvul MN** is Morana, **Kharail MN** is OT Chekharda, **Yesdugeer MN** is Septemvri, **Sansar MN** is SynapseNode Orbit, **Uzegch MN** is VTF Viewer, **Toli Bichig MN** is Erya Mincho, **Shil MN** is okolaks, **Gan MN** is okolaksMetalik, **Shuvuu MN** is FoglihtenNo06, **Khar Shuvuu MN** is FoglihtenBlackPcs, **Khulan MN** is Gputeks, **Namar MN** is Resagokr, **Ugalz MN** is ZnikomitNo24, **Khoyor Utas MN** is ZnikomitNo25, **Bukh MN** is Yokawerad, **Chuluu MN** is Mikodacs, **Baavgai MN** is Aurach Heavy, **Fehmarn Belt MN** is Fehmarn Belt, **Zagvar MN** is Bernardo Moda, **Goyol MN** is Bernardo Moda Contrast, **Khavtan MN** is CAT DyFa, **Surguuli MN** is CAT Kakographie, **Shine Tsag MN** is CAT Neuzeit, **Khemnel MN** is CAT Rhythmus, **Lantuu MN** is Doergon, **Suuri MN** is Fundamental Brigade, **Khund Suuri MN** is Fundamental Brigade Schwer, **Shoo MN** is Googee, **Gudamj MN** is Kanalisirung, **Tumur Zam MN** is KKBahn, **Guur MN** is Luxembourg 1910, **Tsever MN** is Nathan, **Uudam MN** is Nathan Expandet, **Subd MN** is Omega CAT, **Tuulai MN** is Osterbar, **Shuudan MN** is PostBus, **Nisleg MN** is Tyskland45, **Zavod MN** is Sowjetschablone, **Delgets MN** is Tokeely Brookings, **Zokhiomj MN** is Tschichold, **Taivan MN** is Wattauchimma, **Elsen MN** is Baltic Beach, **Khuus MN** is Baltic Bubbles, **Dolgio MN** is Baltic Nehrung, **Tenger MN** is Baltic Sky, **Shuurga MN** is Baltic Storm, **Khavtan Urvuu MN** is CAT DyFa invers, **Suuder MN** is CAT Neuzeit Schatten, **Davkhar MN** is CAT Stack, **Zuzaan MN** is Doergon Shift, **Dugtui MN** is Lichte PostBus, **Khairtsag MN** is Tokeely Brookings Schatten, **Zaag MN** is Via-A-Vis, **Khashaa MN** is XAYAX. **Ur Sans MN** is LINE Seed JP, renamed because LINE is a company trademark. AVA MN, Selyodka MN, Boxfont Round MN, MeloType MN, Bedstead MN, Synthax MN and Lexis MN are public domain (CC0, see `LICENSE-CC0.txt`), Mondealy MN, Catseye MN and Chancery Cursive MN are under the MIT License (`LICENSE-MIT.txt`) and Kosugi Maru MN and Motoya Maru MN under the Apache License 2.0 (`LICENSE-Apache.txt`), Kiloji MN and Spleen MN under BSD licences (`LICENSE-BSD.txt`), and Glass TTY VT220 MN is public domain (`LICENSE-Unlicense.txt`), like their originals. Each FONTLOG.md names the original.
+Each edition keeps the license of its original, almost always the [SIL Open Font License 1.1](https://openfontlicense.org/); see `OFL.txt` in each folder. The original copyright notices are kept, and the Mongolian additions are credited to the Font Shuugch project. Some originals declare a Reserved Font Name that modified versions may not use, so their editions are renamed: **Orangerie MN** is Oranienbaum, **Tuul One MN** is Russo One (reserved: "Russo"), **Alto Sans MN** is Tenor Sans ("Tenor", "Tenor Sans"), **Plain One MN** is Prosto One ("Prosto", "Prosto One") **Selenge Sans MN** is Sansation ("Sansation"), **Khuree One MN** is Stalinist One, **Bogd Display MN** is Ruslan Display, **Udur One MN** is Days One, **Bichig Script MN** is Marck Script, **Dogshin MN** is Underdog, **Kherlen Slab MN** is Kelly Slab, **Ulaan One MN** is Semyon Soviet, **Khojim MN** is Some Time Later, **Kharankhui MN** is Through The Black, **Mogoi MN** is Ouroboros, **Shivnee MN** is Le Murmure and **Shugam MN** is Grotesk, **Khurts MN** is Sacco, **Baatar MN** is Fyodor, **Nariin MN** is Marapfhont, **Erdene MN** is Indira K, **Salkhi MN** is Certege, **Ineemseg Sans MN** is Smiley Sans, **Temdeglel MN** is Tedeev, **Zakhia MN** is Pirogov, **Bichmel MN** is TT2020 Style B, **Zurag MN** is GOSTRUS Type A, **Tsegen MN** is 5by7, **Talst MN** is Hooskai Chamfered Square, **Tovch MN** is Pusto Pin, **Barilga MN** is Baumans, **Khosgar MN** is Ambidexter, **Nimgen MN** is Znikomit No25, **Khaan MN** is Constantine, **Khatan MN** is Elisabethische, **Devter MN** is Ledger, **Tamga MN** is GNUTypewriter, **Zuulun MN** is ChillRoundM, **Urgun MN** is PROBE_10PX, **Nerguii MN** is Anonymous Pro, **Toirog MN** is Omnibus, **Shine MN** is Neocyr, **Nom MN** is Theano ModernC, **Gerel MN** is Luculent, **Oin MN** is mononoki, **Khuren MN** is Crimson, **Manan MN** is Mga, **Utas MN** is Armata, **Tushaal MN** is Anka/Coder, **Uildver MN** is PTF Neue Soviet, **Davalgaa MN** is DouyinSans, **Tomyo MN** is STIX Two Text, **Nariin Bichmel MN** is TT2020 Style D, **Domog MN** is Pelagiad, **Shakhuu MN** is Outward, **Televiz MN** is TDAText, **Temdeg MN** is Marginalis, **Tsetsgen MN** is Loranthus, **Uvul MN** is Morana, **Kharail MN** is OT Chekharda, **Yesdugeer MN** is Septemvri, **Sansar MN** is SynapseNode Orbit, **Uzegch MN** is VTF Viewer, **Toli Bichig MN** is Erya Mincho, **Shil MN** is okolaks, **Gan MN** is okolaksMetalik, **Shuvuu MN** is FoglihtenNo06, **Khar Shuvuu MN** is FoglihtenBlackPcs, **Khulan MN** is Gputeks, **Namar MN** is Resagokr, **Ugalz MN** is ZnikomitNo24, **Khoyor Utas MN** is ZnikomitNo25, **Bukh MN** is Yokawerad, **Chuluu MN** is Mikodacs, **Baavgai MN** is Aurach Heavy, **Fehmarn Belt MN** is Fehmarn Belt, **Zagvar MN** is Bernardo Moda, **Goyol MN** is Bernardo Moda Contrast, **Khavtan MN** is CAT DyFa, **Surguuli MN** is CAT Kakographie, **Shine Tsag MN** is CAT Neuzeit, **Khemnel MN** is CAT Rhythmus, **Lantuu MN** is Doergon, **Suuri MN** is Fundamental Brigade, **Khund Suuri MN** is Fundamental Brigade Schwer, **Shoo MN** is Googee, **Gudamj MN** is Kanalisirung, **Tumur Zam MN** is KKBahn, **Guur MN** is Luxembourg 1910, **Tsever MN** is Nathan, **Uudam MN** is Nathan Expandet, **Subd MN** is Omega CAT, **Tuulai MN** is Osterbar, **Shuudan MN** is PostBus, **Nisleg MN** is Tyskland45, **Zavod MN** is Sowjetschablone, **Delgets MN** is Tokeely Brookings, **Zokhiomj MN** is Tschichold, **Taivan MN** is Wattauchimma, **Elsen MN** is Baltic Beach, **Khuus MN** is Baltic Bubbles, **Dolgio MN** is Baltic Nehrung, **Tenger MN** is Baltic Sky, **Shuurga MN** is Baltic Storm, **Khavtan Urvuu MN** is CAT DyFa invers, **Suuder MN** is CAT Neuzeit Schatten, **Davkhar MN** is CAT Stack, **Zuzaan MN** is Doergon Shift, **Dugtui MN** is Lichte PostBus, **Khairtsag MN** is Tokeely Brookings Schatten, **Zaag MN** is Via-A-Vis, **Khashaa MN** is XAYAX, **Khos Shugam MN** is Aurach Bi, **Gurvan Shugam MN** is Aurach Tri, **Zuzaan Baruun MN** is DoergonBackshift, **Suuri Suuder MN** is Fundamental 3D Brigade, **Odtoi MN** is Ketwurst, **Guur Suuder MN** is Luxembourg 1910 Ombre, **Guur Khuree MN** is Luxembourg 1910 Contur, **Shugaman MN** is TafelwerkOT, **Khashaa Gerel MN** is Lichte XAYAX, **Khashaa Khuree MN** is Contour XAYAX, **Tsagirag MN** is Zschusch, **Bichgiin Mashin MN** is DSE Typewriter, **Shorlog MN** is ENA BBQ Cyr, **Lygon MN** is Lygon, **Sansryn Buudal MN** is Space Station. **Ur Sans MN** is LINE Seed JP, renamed because LINE is a company trademark. AVA MN, Selyodka MN, Boxfont Round MN, MeloType MN, Bedstead MN, Synthax MN and Lexis MN are public domain (CC0, see `LICENSE-CC0.txt`), Mondealy MN, Catseye MN and Chancery Cursive MN are under the MIT License (`LICENSE-MIT.txt`) and Kosugi Maru MN and Motoya Maru MN under the Apache License 2.0 (`LICENSE-Apache.txt`), Kiloji MN and Spleen MN under BSD licences (`LICENSE-BSD.txt`), and Glass TTY VT220 MN is public domain (`LICENSE-Unlicense.txt`), like their originals. Each FONTLOG.md names the original.
 
 These editions are not made or endorsed by the original designers. Mongolian support is offered back to each original project, so future official versions may include it.
 

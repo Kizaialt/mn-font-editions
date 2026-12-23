@@ -54,4 +54,5 @@ Renamed because of Reserved Font Names: Aurach Heavy → Baavgai MN, Fehmarn Bel
 - The shaded and patterned ones (Elsen, Khuus, Dolgio, Tenger, Shuurga, Suuder, Davkhar, Zuzaan, Dugtui, Khairtsag, Zaag, Khashaa) use the maker's own Greek Θ and Υ for Ө and Ү, so the shade or the pattern is the maker's; ₮ is his T with his hyphen laid over it twice.
 - **Surguuli MN** (CAT Kakographie) respelled Latin text for fun as you type (v became f). That feature is switched off; no letter was altered.
 - **Dolgio MN** (Baltic Nehrung): Л, Ц and µ had a stray speck that made them far too wide. The speck is gone and they are spaced like the rest.
+- **Khashaa MN** (XAYAX): Ю was drawn backwards, with the ring on the left; it is mirrored (corrected in batch 16).
 - **Zaag MN** (Via-A-Vis): Ы had a broken width, so it now uses the identical ы. In seven of the fonts a few rare signs (_ ˘ ¸) had a width of about 64 000 units; they now have a normal one.

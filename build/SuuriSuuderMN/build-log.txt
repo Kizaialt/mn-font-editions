@@ -1,0 +1,29 @@
+source: sources/fundamental3d/Fundamental 3D Brigade.ttf (v0.000, 351 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts on 'uni041e'
+uni04E9 (U+04E9): put together from 1 parts on 'uni043e'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 2 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041e (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043e (0 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041e (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043e (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 0 pairs
+name 0: 'Copyright (c) 2012  by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License' -> 'Copyright (c) 2012  by Peter Wiegel.   Open Font under Terms of following Free Software Licenses:\nGPL (General Public License) with font-exception and OFL (Open Font License. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Fundamental 3D Brigade' -> 'Suuri Suuder MN'
+name 3: 'Fundamentale Brigade' -> 'Fundamentale Brigade;MN0.1'
+name 4: 'Fundamental 3D Brigade' -> 'Suuri Suuder MN'
+name 5: 'Version 0.000 2012 initial release' -> 'Version 0.000;MN 0.1'
+name 6: 'Fundamental3DBrigade-Regular' -> 'SuuriSuuderMN-Regular'
+name 7: 'Fundamental Brigade is a trademark of Peter Wiegel.' -> 'Suuri Suuder MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'GPL- General Public License AND OFL-Open Font License' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\SuuriSuuderMN\SuuriSuuderMN-Regular.ttf

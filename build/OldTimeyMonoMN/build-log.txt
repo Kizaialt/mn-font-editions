@@ -1,0 +1,31 @@
+source: sources/oldtimey/OldTimeyMono.ttf (v0.906, 2151 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 96.0, centre y=528.0, x 184..824 (default)
+    uni04E8 @ default: {'bar_thickness': 96.0, 'bar_center': 528.0, 'bar_x': (184, 824)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 96.0, centre y=378.0, x 185..823 (default)
+    uni04E9 @ default: {'bar_thickness': 96.0, 'bar_center': 378.0, 'bar_x': (185, 823)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 96, x=505, down to y=-300
+    uni04AF @ default: {'stem_width': 96.0, 'stem_x': 505.0, 'descender': -300}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 74.9 (= 0.78 x crossbar 96), angle 20 deg, x 255..753 (62% of the crossbar), centre lines cross the stem axis at y=285.4 and y=612.7; white gaps baseline/between/crossbar = (154.8, 247.7, 216.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (456, 552), 'T_crossbar': (960, 1056), 'stroke_thickness': 74.9, 'thickness_ratio': 0.78, 'stroke_vertical': 79.7, 'rise': 181.4, 'angle': 20, 'stroke_x': (255, 753), 'protrusion': 201.2, 'lower_centre_y': 285.4, 'upper_centre_y': 612.7, 'gaps': (154.8, 247.7, 216.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Copyright (c) 2025, Darren Embry' -> 'Copyright (c) 2025, Darren Embry. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Old Timey Mono' -> 'Old Timey Mono MN'
+name 3: 'FontForge 2.0 : Old Timey Mono : 1-3-2026' -> 'FontForge 2.0 : Old Timey Mono : 1-3-2026;MN0.1'
+name 4: 'Old Timey Mono' -> 'Old Timey Mono MN'
+name 5: '0.11.1' -> 'Version 0.906;MN 0.1'
+name 6: 'OldTimeyMono-Regular' -> 'OldTimeyMonoMN-Regular'
+saved build\OldTimeyMonoMN\OldTimeyMonoMN-Regular.ttf

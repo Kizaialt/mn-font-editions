@@ -1,0 +1,31 @@
+source: sources/dsetypewriter/dse-typewriter-font.ttf (v2022.040, 1548 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 96.0, centre y=624.0, x 144..880 (default)
+    uni04E8 @ default: {'bar_thickness': 96.0, 'bar_center': 624.0, 'bar_x': (144, 880)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 96.0, centre y=432.0, x 145..879 (default)
+    uni04E9 @ default: {'bar_thickness': 96.0, 'bar_center': 432.0, 'bar_x': (145, 879)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 96, x=512, down to y=-384
+    uni04AF @ default: {'stem_width': 96.0, 'stem_x': 512.0, 'descender': -384}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 74.9 (= 0.78 x crossbar 96), angle 20 deg, x 254..770 (62% of the crossbar), centre lines cross the stem axis at y=334.9 and y=736.6; white gaps baseline/between/crossbar = (201.2, 322.0, 281.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (464, 560), 'T_crossbar': (1152, 1248), 'stroke_thickness': 74.9, 'thickness_ratio': 0.78, 'stroke_vertical': 79.7, 'rise': 187.8, 'angle': 20, 'stroke_x': (254, 770), 'protrusion': 209.9, 'lower_centre_y': 334.9, 'upper_centre_y': 736.6, 'gaps': (201.2, 322.0, 281.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2020-2022, Darren Embry\n\nSIL OFL 1.1\n' -> 'Copyright (c) 2020-2022, Darren Embry\n\nSIL OFL 1.1. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'DSE Typewriter' -> 'Bichgiin Mashin MN'
+name 3: 'FontForge 2.0 : DSE Typewriter : 2-4-2022' -> 'FontForge 2.0 : DSE Typewriter : 2-4-2022;MN0.1'
+name 4: 'DSE Typewriter' -> 'Bichgiin Mashin MN'
+name 5: 'Version 2022.04.01 ' -> 'Version 2022.04;MN 0.1'
+name 6: 'DSETypewriter-Regular' -> 'BichgiinMashinMN-Regular'
+saved build\BichgiinMashinMN\BichgiinMashinMN-Regular.ttf

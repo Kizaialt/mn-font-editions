@@ -1,0 +1,32 @@
+source: sources/lichtexayax/Lichte XAYAX.ttf (v1.000, 506 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'Theta' (offset 0,0)
+uni04E9 (U+04E9): composite of 'Theta' (offset 0,0)
+uni04AE (U+04AE): composite of 'Upsilon' (offset 0,0)
+uni04AF (U+04AF): composite of 'Upsilon' (offset 0,0)
+uni20AE (U+20AE): put together from 2 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2015 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Lichte XAYAX' -> 'Khashaa Gerel MN'
+name 3: 'PeterWiegel: XAyax: 2009' -> 'PeterWiegel: XAyax: 2009;MN0.1'
+name 4: 'Lichte XAYAX' -> 'Khashaa Gerel MN'
+name 5: 'Version 1.000 2009 initial release' -> 'Version 1.000;MN 0.1'
+name 6: 'LichteXAYAX-Regular' -> 'KhashaaGerelMN-Regular'
+name 7: 'XAYAX is a trademark of Peter Wiegel.' -> 'Khashaa Gerel MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'under SIL Open Font License, for more details visit  http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Lichte XAYAX' -> 'Lichte Khashaa Gerel MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\KhashaaGerelMN\KhashaaGerelMN-Regular.ttf

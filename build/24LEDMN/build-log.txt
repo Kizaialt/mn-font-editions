@@ -1,0 +1,30 @@
+source: sources/led24/24 LED.ttf (v0.001, 565 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'Ocyril'
+uni04E9 (U+04E9): put together from 2 parts on 'ocyril'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 2 parts on 'v'
+uni20AE (U+20AE): put together from 2 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyril (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from ocyril (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyril (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyril (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyril (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from ocyril (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyril (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyril (0 pair records/classes)
+mark: uni04E8 base anchors cloned from Ocyril (0 subtables)
+mark: uni04E9 base anchors cloned from ocyril (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2018 by Peter Wiegel. All rights reserved.' -> 'Copyright (c) 2018 by Peter Wiegel. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: '24 LED' -> '24 LED MN'
+name 3: 'PeterWiegel: 24 LED: 2018' -> 'PeterWiegel: 24 LED: 2018;MN0.1'
+name 4: '24 LED' -> '24 LED MN'
+name 5: 'Version 0.001' -> 'Version 0.001;MN 0.1'
+name 6: '24LED-Regular' -> '24LEDMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\24LEDMN\24LEDMN-Regular.ttf
