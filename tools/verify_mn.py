@@ -48,7 +48,7 @@ PARTNERS = ("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ�
 SAMPLE = ("Съешь же ещё этих мягких французских булок, да выпей чаю. "
           "The quick brown fox jumps over the lazy dog 0123456789 ТАТА Уа Ту ГО Ѓ ɵƟ fi.")
 LANG_BCP47 = {"RUS": "ru", "BGR": "bg", "SRB": "sr", "MKD": "mk"}   # OT language tag -> HarfBuzz language
-NOCCMP = {"ccmp": False}   # SC families map Latin lowercase to .sc in ccmp; compare base glyphs
+NOCCMP = {"rand": False, "ccmp": False}   # SC families map Latin lowercase to .sc in ccmp; compare base glyphs
 
 results = []
 

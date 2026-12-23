@@ -1,0 +1,34 @@
+source: sources/propensity/Propensity-Regular.ttf (v1.100, 453 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 94.3, centre y=713.5, x 189..1462 (default)
+    uni04E8 @ default: {'bar_thickness': 94.3, 'bar_center': 713.5, 'bar_x': (189, 1462)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 75.4, centre y=512.0, x 171..1060 (default)
+    uni04E9 @ default: {'bar_thickness': 75.4, 'bar_center': 512.0, 'bar_x': (171, 1060)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 178, x=487, down to y=-512
+    uni04AF @ default: {'stem_width': 177.6, 'stem_x': 486.6, 'descender': -512}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 82.0 (= 0.78 x crossbar 105), angle 20 deg, x 232..990 (62% of the crossbar), centre lines cross the stem axis at y=401.5 and y=840.6; white gaps baseline/between/crossbar = (219.9, 351.8, 307.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (520, 702), 'T_crossbar': (1330, 1435), 'stroke_thickness': 82.0, 'thickness_ratio': 0.78, 'stroke_vertical': 87.3, 'rise': 276.0, 'angle': 20, 'stroke_x': (232, 990), 'protrusion': 288.1, 'lower_centre_y': 401.5, 'upper_centre_y': 840.6, 'gaps': (219.9, 351.8, 307.8)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/11 look-alike pairs kern alike (Y+A -123 vs Y+uni0410 0; A+Y -123 vs uni0410+Y 0; Y+O -20 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (6 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (28 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (9 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (9 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (11 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (15 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (12 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 19 explicit pairs in a new first subtable of lookup 0
+kern: uni04AE look-alike pairs from Y: 16 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 17 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Marcellus". Copyright (c) 2026, Propensive OÜ (Cyrillic additions).' -> 'Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Marcellus". Copyright (c) 2026, Propensive OÜ (Cyrillic additions). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Propensity' -> 'Propensity MN'
+name 3: '1.100;NONE;Propensity-Regular' -> '1.100;MN0.1;NONE;PropensityMN-Regular'
+name 4: 'Propensity' -> 'Propensity MN'
+name 5: 'Version 1.100' -> 'Version 1.100;MN 0.1'
+name 6: 'Propensity-Regular' -> 'PropensityMN-Regular'
+saved build\PropensityMN\PropensityMN-Regular.ttf

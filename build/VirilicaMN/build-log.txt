@@ -1,0 +1,33 @@
+source: sources/virilica/virilica.ttf (v0.200, 351 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 60.0, centre y=330.0, x 84..776 (default)
+    uni04E8 @ default: {'bar_thickness': 60.0, 'bar_center': 330.0, 'bar_x': (84, 776)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 60.0, centre y=231.0, x 83..549 (default)
+    uni04E9 @ default: {'bar_thickness': 60.0, 'bar_center': 231.0, 'bar_x': (83, 549)}
+uni04AE (U+04AE): 'V' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 60, x=430
+    uni04AE @ default: {'stem_width': 60.0, 'stem_x': 430.0, 'split': 0.45}
+uni04AF (U+04AF): 'v' arms raised to meet at 0.45 of its height + straight stem to the baseline (union): stem width 60, x=316
+    uni04AF @ default: {'stem_width': 60.0, 'stem_x': 316.0, 'split': 0.45}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 46.8 (= 0.78 x crossbar 60), angle 20 deg, x 194..666 (62% of the crossbar), centre lines cross the stem axis at y=192.9 and y=374.2; white gaps baseline/between/crossbar = (82.2, 131.6, 115.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (400, 460), 'T_crossbar': (600, 660), 'stroke_thickness': 46.8, 'thickness_ratio': 0.78, 'stroke_vertical': 49.8, 'rise': 171.5, 'angle': 20, 'stroke_x': (194, 666), 'protrusion': 205.6, 'lower_centre_y': 192.9, 'upper_centre_y': 374.2, 'gaps': (82.2, 131.6, 115.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (3/6 look-alike pairs kern alike (C+V -50 vs uni0421+V 0; V+u -70 vs V+uni0439 0; V+u -70 vs V+uni0438 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from V: 13 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2020. Vesko Radic' -> 'Copyright (c) 2020. Vesko Radic. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Virilica' -> 'Virilica MN'
+name 3: 'FontForge : Virilica : 27-2-2021' -> 'FontForge : Virilica : 27-2-2021;MN0.1'
+name 4: 'Virilica' -> 'Virilica MN'
+name 5: 'Version 0.2 ' -> 'Version 0.2;MN 0.1'
+name 6: 'Virilica-Regular' -> 'VirilicaMN-Regular'
+saved build\VirilicaMN\VirilicaMN-Regular.ttf

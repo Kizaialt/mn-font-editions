@@ -1,0 +1,59 @@
+{
+ "family": "Toli Bichig MN",
+ "fonts": [
+  {
+   "file": "ToliBichigMN-Regular.ttf",
+   "source": "sources/eryamincho/EryaMincho.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ү ү ₮",
+   "glyphs": {
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "uni0059",
+     "components": [
+      "uni0059"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "uni0443",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "uni0422",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04AE": {
+     "mode": "clone",
+     "base": "uni0423",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04AE": "uni0059",
+    "uni04AF": "uni0076"
+   },
+   "statics": []
+  }
+ ]
+}

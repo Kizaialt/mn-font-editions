@@ -1,0 +1,20 @@
+source: sources/chancerycursive/ChanceryCursive-Regular.ttf (v1.700, 422 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 58.0, centre y=337.5, x 25..412 (default)
+    uni04E8 @ default: {'bar_thickness': 58.0, 'bar_center': 337.5, 'bar_x': (25, 412)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 57.0, centre y=186.5, x 33..248 (default)
+    uni04E9 @ default: {'bar_thickness': 57.0, 'bar_center': 186.5, 'bar_x': (33, 248)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 57, x=113, down to y=-303
+    uni04AF @ default: {'stem_width': 57.0, 'stem_x': 113.1, 'descender': -303}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 44.4 (= 0.78 x crossbar 57), angle 20 deg, x 56..334 (62% of the crossbar), centre lines cross the stem axis at y=177.6 and y=395.3; white gaps baseline/between/crossbar = (106.5, 170.3, 149.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (166, 224), 'T_crossbar': (618, 675), 'stroke_thickness': 44.4, 'thickness_ratio': 0.78, 'stroke_vertical': 47.3, 'rise': 101.1, 'angle': 20, 'stroke_x': (56, 334), 'protrusion': 109.9, 'lower_centre_y': 177.6, 'upper_centre_y': 395.3, 'gaps': (106.5, 170.3, 149.0)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2026 vonglurt' -> 'Copyright (c) 2026 vonglurt. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Chancery Cursive' -> 'Chancery Cursive MN'
+name 3: 'vonglurt: Chancery Cursive Regular: 1.700' -> 'vonglurt: Chancery Cursive Regular: 1.700;MN0.1'
+name 4: 'Chancery Cursive' -> 'Chancery Cursive MN'
+name 5: 'Version 1.700' -> 'Version 1.700;MN 0.1'
+name 6: 'ChanceryCursive-Regular' -> 'ChanceryCursiveMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\ChanceryCursiveMN\ChanceryCursiveMN-Regular.ttf

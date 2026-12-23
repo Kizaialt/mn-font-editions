@@ -1,0 +1,16 @@
+source: sources/pattyconsole/patty-console.ttf (v1.000, 1654 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (170.66666666666666 units), 9 rows from y=1536
+uni04E9 (U+04E9): set on the font's pixel grid (170.66666666666666 units), 6 rows from y=1024
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (170.66666666666666 units), 9 rows from y=1024
+uni20AE (U+20AE): set on the font's pixel grid (170.66666666666666 units), 9 rows from y=1536
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright HM100 2024' -> 'Copyright HM100 2024. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Patty Console' -> 'Patty Console MN'
+name 3: 'Version 1.0;FSTR;PattyConsole;2024;FL820' -> 'Version 1.0;MN0.1;FSTR;PattyConsoleMN;2024;FL820'
+name 4: 'Patty Console' -> 'Patty Console MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'PattyConsole-Regular' -> 'PattyConsoleMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\PattyConsoleMN\PattyConsoleMN-Regular.ttf

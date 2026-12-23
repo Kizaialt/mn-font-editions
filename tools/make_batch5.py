@@ -137,6 +137,10 @@ def fill_letters(f, letters, sister=None):
 
 
 def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
+    taken = {json.loads(q.read_text(encoding="utf-8"))["new_family_name"].lower(): q.stem for q in (ROOT / "tools/families").glob("*.json")}
+    for fid, v in fams.items():
+        if taken.get(v[1].lower(), fid) != fid:
+            raise SystemExit(f"{fid}: the name '{v[1]}' already belongs to {taken[v[1].lower()]}")
     for fid, (fam, new, rfn, upstream, src, lic, builds, opts) in fams.items():
         if only and fid not in only:
             continue

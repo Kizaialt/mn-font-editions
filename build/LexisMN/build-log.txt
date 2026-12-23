@@ -1,0 +1,28 @@
+source: sources/lexis/Lexis-Regular.ttf (v2.000, 990 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (128 units), 7 rows from y=896
+uni04E9 (U+04E9): set on the font's pixel grid (128 units), 5 rows from y=640
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (128 units), 6 rows from y=640
+uni20AE (U+20AE): set on the font's pixel grid (128 units), 7 rows from y=896
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © 2024 by Damian Vila.' -> 'Copyright © 2024 by Damian Vila. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Lexis' -> 'Lexis MN'
+name 3: '2.000;UKWN;Lexis-Regular' -> '2.000;MN0.1;UKWN;LexisMN-Regular'
+name 4: 'Lexis' -> 'Lexis MN'
+name 5: 'Version 2.000;hotconv 1.0.109;makeotfexe 2.5.65596' -> 'Version 2.000;MN 0.1'
+name 6: 'Lexis-Regular' -> 'LexisMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\LexisMN\LexisMN-Regular.ttf

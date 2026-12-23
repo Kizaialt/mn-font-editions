@@ -1,0 +1,33 @@
+source: sources/septemvri/Septemvri.ttf (v1.000, 892 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041e' + bar from uni041d crossbar: thickness 143.0, centre y=368.5, x 123..1577 (default)
+    uni04E8 @ default: {'bar_thickness': 143.0, 'bar_center': 368.5, 'bar_x': (123, 1577)}
+uni04E9 (U+04E9): 'uni043e' + bar from uni043d crossbar: thickness 143.0, centre y=368.5, x 123..1577 (default)
+    uni04E9 @ default: {'bar_thickness': 143.0, 'bar_center': 368.5, 'bar_x': (123, 1577)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 83.9 (= 0.59 x crossbar 143), angle 19.0 deg, x 348..1352 (62% of the crossbar), centre lines cross the stem axis at y=234.9 and y=352.0; white gaps baseline/between/crossbar = (17.8, 28.4, 24.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (768, 932), 'T_crossbar': (594, 737), 'stroke_thickness': 83.9, 'thickness_ratio': 0.587, 'stroke_vertical': 88.8, 'rise': 345.4, 'angle': 19.0, 'stroke_x': (348, 1352), 'protrusion': 419.6, 'lower_centre_y': 234.9, 'upper_centre_y': 352.0, 'gaps': (17.8, 28.4, 24.9)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], uni041d [0], uni041e [0, 1], uni043d [0], uni043e [0, 1], y [0]
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041e (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043e (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041e (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043e (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041e (0 subtables)
+mark: uni04E9 base anchors cloned from uni043e (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2025, YasenVN, with Reserved Font Name "Septemvri".' -> 'Copyright (c) 2025, YasenVN, with Reserved Font Name "Septemvri". Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Septemvri' -> 'Yesdugeer MN'
+name 3: 'Septemvri' -> 'YesdugeerMN;MN0.1'
+name 4: 'Septemvri' -> 'Yesdugeer MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'Septemvri-Regular' -> 'YesdugeerMN-Regular'
+name 13: 'SIL Open Font License (OFL)' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\YesdugeerMN\YesdugeerMN-Regular.ttf

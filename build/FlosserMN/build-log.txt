@@ -1,0 +1,18 @@
+source: sources/flosser/Flosser.ttf (v1.000, 205 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): put together from 2 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2021 by Vladimir Nikolic. All rights reserved.' -> 'Copyright (c) 2021 by Vladimir Nikolic. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Flosser' -> 'Flosser MN'
+name 3: 'VladimirNikolic: Flosser Normal: 2021' -> 'VladimirNikolic: Flosser Normal: 2021;MN0.1'
+name 4: 'Flosser' -> 'Flosser MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Flosser-Regular' -> 'FlosserMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\FlosserMN\FlosserMN-Regular.ttf

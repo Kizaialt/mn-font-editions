@@ -1,0 +1,36 @@
+source: sources/vtfviewer/VTFViewer-Regular.ttf (v0.008, 237 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 38.0, centre y=352.0, x 90..732 (default)
+    uni04E8 @ default: {'bar_thickness': 38.0, 'bar_center': 352.0, 'bar_x': (90, 732)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 38.0, centre y=249.0, x 87..605 (default)
+    uni04E9 @ default: {'bar_thickness': 38.0, 'bar_center': 249.0, 'bar_x': (87, 605)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 132, x=468, down to y=-200
+    uni04AF @ default: {'stem_width': 132.0, 'stem_x': 467.6, 'descender': -200}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 29.6 (= 0.78 x crossbar 38), angle 20 deg, x 163..631 (62% of the crossbar), centre lines cross the stem axis at y=208.0 and y=411.1; white gaps baseline/between/crossbar = (107.2, 171.5, 150.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (331, 463), 'T_crossbar': (662, 700), 'stroke_thickness': 29.6, 'thickness_ratio': 0.78, 'stroke_vertical': 31.5, 'rise': 170.1, 'angle': 20, 'stroke_x': (163, 631), 'protrusion': 167.7, 'lower_centre_y': 208.0, 'upper_centre_y': 411.1, 'gaps': (107.2, 171.5, 150.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (6/13 look-alike pairs kern alike (Y+A -210 vs Y+uni0410 -250; C+Y -50 vs uni0421+Y 0; Y+p -70 vs Y+uni0440 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (9 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (18 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (9 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (18 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (8 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (20 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (4 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (16 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 1 explicit pairs in a new first subtable of lookup 0
+kern: uni04AE look-alike pairs from Y: 16 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 1 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 1 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © 2024 by Pustota' -> 'Copyright © 2024 by Pustota. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'VTF Viewer' -> 'Uzegch MN'
+name 3: '0.008;UKWN;VTFViewer_v0.008-Regular' -> '0.008;MN0.1;UKWN;UzegchMN_v0.008-Regular'
+name 4: 'VTF Viewer' -> 'Uzegch MN'
+name 5: 'Version 0.008;Glyphs 3.4.1 (3436)' -> 'Version 0.008;MN 0.1'
+name 6: 'VTFViewer-Regular' -> 'UzegchMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\UzegchMN\UzegchMN-Regular.ttf

@@ -1,0 +1,15 @@
+source: sources/eryamincho/EryaMincho.ttf (v1.000, 13444 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'uni0059' (offset 0,0)
+uni04AF (U+04AF): set on the font's pixel grid (58.8235294117647 units), 9 rows from y=411.7647058823529
+uni20AE (U+20AE): set on the font's pixel grid (58.8235294117647 units), 10 rows from y=588.2352941176471
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: '版權所有 © 2026 考哈' -> '版權所有 © 2026 考哈. Mongolian additions (Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Erya Mincho' -> 'Toli Bichig MN'
+name 3: 'EryaMincho Regular; Alpha 0.26.10' -> 'ToliBichigMN Regular;MN0.1; Alpha 0.26.10'
+name 4: 'Erya Mincho' -> 'Toli Bichig MN'
+name 5: 'Alpha 0.26.10' -> 'Version 1.000;MN 0.1'
+name 6: 'EryaMincho-Regular' -> 'ToliBichigMN-Regular'
+name 13: 'SIL Open Font License Version 1.1' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\ToliBichigMN\ToliBichigMN-Regular.ttf

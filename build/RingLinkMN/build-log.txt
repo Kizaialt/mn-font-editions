@@ -1,0 +1,31 @@
+source: sources/ringlink/RingLink-Regular.ttf (v1.004, 298 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 90.0, centre y=730.5, x 80..396 (default)
+    uni04E8 @ default: {'bar_thickness': 90.0, 'bar_center': 730.5, 'bar_x': (80, 396)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 90.0, centre y=492.0, x 80..370 (default)
+    uni04E9 @ default: {'bar_thickness': 90.0, 'bar_center': 492.0, 'bar_x': (80, 370)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 77.6 (= 0.78 x crossbar 99), angle 20 deg, x 129..427 (62% of the crossbar), centre lines cross the stem axis at y=367.5 and y=885.2; white gaps baseline/between/crossbar = (271.9, 435.1, 380.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (233, 323), 'T_crossbar': (1362, 1461), 'stroke_thickness': 77.6, 'thickness_ratio': 0.78, 'stroke_vertical': 82.6, 'rise': 108.5, 'angle': 20, 'stroke_x': (129, 427), 'protrusion': 104.1, 'lower_centre_y': 367.5, 'upper_centre_y': 885.2, 'gaps': (271.9, 435.1, 380.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/17 look-alike pairs kern alike (Y+A -38 vs Y+uni0410 0; A+Y -38 vs uni0410+Y 0; Y+O -12 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (58 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (25 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (55 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (18 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (32 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (53 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (30 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (54 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 15 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright 2024 The Ring Project Authors (https://github.com/dsochakov/Ring)' -> 'Copyright 2024 The Ring Project Authors (https://github.com/dsochakov/Ring). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Ring Link' -> 'Ring Link MN'
+name 3: '1.004;UKWN;RingLink-Regular' -> '1.004;MN0.1;UKWN;RingLinkMN-Regular'
+name 4: 'Ring Link' -> 'Ring Link MN'
+name 5: 'Version 1.004;Glyphs 3.2.1 (3258)' -> 'Version 1.004;MN 0.1'
+name 6: 'RingLink-Regular' -> 'RingLinkMN-Regular'
+saved build\RingLinkMN\RingLinkMN-Regular.ttf
