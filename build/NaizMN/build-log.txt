@@ -1,0 +1,30 @@
+source: sources/matias/Matias-One.ttf (v1.000, 414 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 100.0, centre y=350.0, x 111..459 (default)
+    uni04E8 @ default: {'bar_thickness': 100.0, 'bar_center': 350.0, 'bar_x': (111, 459)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 90.0, centre y=265.0, x 96..384 (default)
+    uni04E9 @ default: {'bar_thickness': 90.0, 'bar_center': 265.0, 'bar_x': (96, 384)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 90, x=205, down to y=-170
+    uni04AF @ default: {'stem_width': 90.0, 'stem_x': 205.3, 'descender': -170}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 78.0 (= 0.78 x crossbar 100), angle 20 deg, x 86..334 (62% of the crossbar), centre lines cross the stem axis at y=172.6 and y=393.1; white gaps baseline/between/crossbar = (85.9, 137.5, 120.3) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (160, 260), 'T_crossbar': (600, 700), 'stroke_thickness': 78.0, 'thickness_ratio': 0.78, 'stroke_vertical': 83.0, 'rise': 90.3, 'angle': 20, 'stroke_x': (86, 334), 'protrusion': 74.0, 'lower_centre_y': 172.6, 'upper_centre_y': 393.1, 'gaps': (85.9, 137.5, 120.3)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -40 vs Y+afii10017 0; A+Y -50 vs afii10017+Y 0; Y+a -40 vs Y+afii10065 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (12 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (8 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (49 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (14 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (13 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (18 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (22 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (34 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 15 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 11 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2016 by Vitaliy Tsygankov & Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2016 by Vitaliy Tsygankov & Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Matias One' -> 'Naiz MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\NaizMN\NaizMN-Regular.ttf

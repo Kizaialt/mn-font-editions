@@ -1,0 +1,57 @@
+source: sources/magnolia/magnolia.ttf (v2.008, 551 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 55.0, centre y=375.0, x 128..571 (default)
+    uni04E8 @ default: {'bar_thickness': 55.0, 'bar_center': 375.0, 'bar_x': (128, 571)}
+uni04E9 (U+04E9): put together from 2 parts on 'afii10080'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 85.0 (= 0.78 x crossbar 109), angle 20 deg, x 71..544 (62% of the crossbar), centre lines cross the stem axis at y=198.9 and y=397.7; white gaps baseline/between/crossbar = (67.7, 108.3, 94.8) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (241, 374), 'T_crossbar': (624, 733), 'stroke_thickness': 85.0, 'thickness_ratio': 0.78, 'stroke_vertical': 90.5, 'rise': 172.0, 'angle': 20, 'stroke_x': (71, 544), 'protrusion': 169.4, 'lower_centre_y': 198.9, 'upper_centre_y': 397.7, 'gaps': (67.7, 108.3, 94.8)}
+uni04E9.alt: built like uni04E9 on 'afii10080.alt', used by 1 contextual substitutions like it
+uni04E9.alt2: built like uni04E9 on 'afii10080.alt2', used by 2 contextual substitutions like it
+uni04E9.alt3: built like uni04E9 on 'afii10080.alt3', used by 1 contextual substitutions like it
+uni04E9.end: built like uni04E9 on 'afii10080.end', used by 1 contextual substitutions like it
+uni04AF.end: built like uni04AF on 'afii10085.end', used by 1 contextual substitutions like it
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/1 look-alike pairs kern alike (Y+A -70 vs Y+afii10017 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (111 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (3 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (115 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (11 pair records/class rows)
+kern: uni04E9.alt as 1st glyph cloned from afii10080.alt (2 pair records/class rows)
+kern: uni04E9.alt2 as 1st glyph cloned from afii10080.alt2 (0 pair records/class rows)
+kern: uni04E9.alt3 as 1st glyph cloned from afii10080.alt3 (0 pair records/class rows)
+kern: uni04E9.end as 1st glyph cloned from afii10080.end (11 pair records/class rows)
+kern: uni04AF.end as 1st glyph cloned from afii10085.end (14 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (25 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (15 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (26 pair records/classes)
+kern: uni04E9.alt as 2nd glyph cloned from afii10080.alt (25 pair records/classes)
+kern: uni04E9.alt2 as 2nd glyph cloned from afii10080.alt2 (25 pair records/classes)
+kern: uni04E9.alt3 as 2nd glyph cloned from afii10080.alt3 (25 pair records/classes)
+kern: uni04E9.end as 2nd glyph cloned from afii10080.end (25 pair records/classes)
+kern: uni04AF.end as 2nd glyph cloned from afii10085.end (26 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 17 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 16 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from afii10085 (0 subtables)
+mark: uni04E9.alt base anchors cloned from afii10080.alt (0 subtables)
+mark: uni04E9.alt2 base anchors cloned from afii10080.alt2 (0 subtables)
+mark: uni04E9.alt3 base anchors cloned from afii10080.alt3 (0 subtables)
+mark: uni04E9.end base anchors cloned from afii10080.end (0 subtables)
+mark: uni04AF.end base anchors cloned from afii10085.end (0 subtables)
+GSUB context: uni04E9 added beside afii10080 in lookups ['4:Inpu', '5:Inpu', '6:Inpu', '9:Inpu']
+GSUB context: uni04AF added beside afii10085 in lookups ['5:Inpu', '7:Inpu', '9:Inpu']
+GSUB context: uni04E9.alt added beside afii10080.alt in lookups ['10:Back']
+GSUB context: uni04E9.alt2 added beside afii10080.alt2 in lookups ['10:Back']
+GSUB context: uni04E9.alt3 added beside afii10080.alt3 in lookups ['10:Back']
+name 0: 'Copyright (c) 2016 by Tanya Cherkiz & Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2016 by Tanya Cherkiz & Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Magnolia Script' -> 'Zambaga MN'
+name 3: 'TanyaCherkiz&JovannyLemonad: Magnolia Script: 2016' -> 'TanyaCherkiz&JovannyLemonad: Magnolia Script: 2016;MN0.1'
+name 4: 'Magnolia Script' -> 'Zambaga MN'
+name 5: 'Version 2.008' -> 'Version 2.008;MN 0.1'
+name 6: 'MagnoliaScript-Regular' -> 'ZambagaMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\ZambagaMN\ZambagaMN-Regular.ttf

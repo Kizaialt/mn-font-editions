@@ -1,0 +1,19 @@
+source: sources/gungsuh/gungsuh.ttf (v2.210, 21896 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 86.0, centre y=355.0, x 121..605 (default)
+    uni04E8 @ default: {'bar_thickness': 86.0, 'bar_center': 355.0, 'bar_x': (121, 605)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 78.0, centre y=267.0, x 113..519 (default)
+    uni04E9 @ default: {'bar_thickness': 78.0, 'bar_center': 267.0, 'bar_x': (113, 519)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 72.6 (= 0.77 x crossbar 94), angle 20 deg, x 157..500 (62% of the crossbar), centre lines cross the stem axis at y=191.4 and y=412.5; white gaps baseline/between/crossbar = (89.9, 143.9, 125.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (282, 375), 'T_crossbar': (639, 733), 'stroke_thickness': 72.6, 'thickness_ratio': 0.78, 'stroke_vertical': 77.3, 'rise': 124.6, 'angle': 20, 'stroke_x': (157, 500), 'protrusion': 124.7, 'lower_centre_y': 191.4, 'upper_centre_y': 412.5, 'gaps': (89.9, 143.9, 125.9)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], uni041D [0], uni041E [0, 1], uni043D [0], uni043E [0, 1], uni0443 [0]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2024 The Batang and Gungsuh Project Authors (https://github.com/googlefonts/batang)' -> 'Copyright 2024 The Batang and Gungsuh Project Authors (https://github.com/googlefonts/batang). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Gungsuh' -> 'Gungsuh MN'
+name 3: 'Gungsuh Regular' -> 'GungsuhMN Regular;MN0.1'
+name 4: 'Gungsuh' -> 'Gungsuh MN'
+name 5: 'Version 2.21' -> 'Version 2.21;MN 0.1'
+name 6: 'Gungsuh-Regular' -> 'GungsuhMN-Regular'
+saved build\GungsuhMN\GungsuhMN-Regular.ttf

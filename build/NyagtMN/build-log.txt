@@ -1,0 +1,30 @@
+source: sources/accuratist/Accuratist-One.ttf (v1.000, 431 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 95.0, centre y=350.0, x 118..482 (default)
+    uni04E8 @ default: {'bar_thickness': 95.0, 'bar_center': 350.0, 'bar_x': (118, 482)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 90.0, centre y=245.0, x 95..375 (default)
+    uni04E9 @ default: {'bar_thickness': 90.0, 'bar_center': 245.0, 'bar_x': (95, 375)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 90, x=235, down to y=-210
+    uni04AF @ default: {'stem_width': 90.0, 'stem_x': 235.1, 'descender': -210}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 74.1 (= 0.78 x crossbar 95), angle 20 deg, x 115..390 (62% of the crossbar), centre lines cross the stem axis at y=176.4 and y=394.0; white gaps baseline/between/crossbar = (86.7, 138.7, 121.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (205, 300), 'T_crossbar': (605, 700), 'stroke_thickness': 74.1, 'thickness_ratio': 0.78, 'stroke_vertical': 78.9, 'rise': 100.4, 'angle': 20, 'stroke_x': (115, 390), 'protrusion': 90.4, 'lower_centre_y': 176.4, 'upper_centre_y': 394.0, 'gaps': (86.7, 138.7, 121.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/15 look-alike pairs kern alike (Y+A -50 vs Y+afii10017 0; A+Y -50 vs afii10017+Y 0; Y+O -20 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (7 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (10 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (45 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (15 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (10 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (23 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (12 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (32 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 5 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 5 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015 by Elena Shkerdina. Art-director Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2015 by Elena Shkerdina. Art-director Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Accuratist One' -> 'Nyagt MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\NyagtMN\NyagtMN-Regular.ttf

@@ -1,0 +1,30 @@
+source: sources/hitchhike/Hitchhike-One.ttf (v1.000, 415 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.1598; using 0.1598
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 46.4, centre y=339.5, x 133..472 (default)
+    uni04E8 @ default: {'bar_thickness': 46.4, 'bar_center': 339.5, 'bar_x': (133, 472)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 42.2, centre y=184.0, x 78..265 (default)
+    uni04E9 @ default: {'bar_thickness': 42.2, 'bar_center': 184.0, 'bar_x': (78, 265)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 56.9 (= 0.78 x crossbar 73), angle 20 deg, x 39..489 (62% of the crossbar), centre lines cross the stem axis at y=74.5 and y=322.8; white gaps baseline/between/crossbar = (117.3, 187.7, 164.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (221, 306), 'T_crossbar': (599, 672), 'stroke_thickness': 56.9, 'thickness_ratio': 0.78, 'stroke_vertical': 60.6, 'rise': 163.9, 'angle': 20, 'stroke_x': (39, 489), 'protrusion': 182.5, 'lower_centre_y': 74.5, 'upper_centre_y': 322.8, 'gaps': (117.3, 187.7, 164.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/10 look-alike pairs kern alike (V+A -80 vs V+afii10017 0; V+a -50 vs V+afii10065 0; V+e -50 vs V+afii10070 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (3 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (4 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (3 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (3 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (4 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (7 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (8 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (7 pair records/classes)
+kern: uni04AE look-alike pairs from V: 15 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 17 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from V (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015 by Annastasia Samsonova & Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2015 by Annastasia Samsonova & Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hitchhike One' -> 'Zamch MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\ZamchMN\ZamchMN-Regular.ttf

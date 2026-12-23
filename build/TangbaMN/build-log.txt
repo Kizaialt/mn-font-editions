@@ -1,0 +1,15 @@
+source: sources/tangba16b/Tangba16-Bold.ttf (v0.000, 20576 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (100 units), 11 rows from y=1200
+uni04E9 (U+04E9): set on the font's pixel grid (100 units), 8 rows from y=900
+uni04AE (U+04AE): set on the font's pixel grid (100 units), 11 rows from y=1200
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 10 rows from y=900
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 11 rows from y=1200
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025, Monad ABXY' -> 'Copyright (c) 2025, Monad ABXY. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Tangba16 Bold' -> 'Tangba MN'
+name 3: '1.1;MONA;Tangba16-Bold' -> '1.1;MN0.1;MONA;Tangba16-Bold'
+name 4: 'Tangba16 Bold' -> 'Tangba MN'
+name 5: 'Version 1.1' -> 'Version 1.1;MN 0.1'
+name 6: 'Tangba16Bold-Regular' -> 'TangbaMN-Regular'
+saved build\TangbaMN\TangbaMN-Regular.ttf

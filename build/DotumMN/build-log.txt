@@ -1,0 +1,20 @@
+source: sources/dotum/dotum.ttf (v2.210, 22643 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 59.0, centre y=350.5, x 92..697 (default)
+    uni04E8 @ default: {'bar_thickness': 59.0, 'bar_center': 350.5, 'bar_x': (92, 697)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 56.0, centre y=264.5, x 98..521 (default)
+    uni04E9 @ default: {'bar_thickness': 56.0, 'bar_center': 264.5, 'bar_x': (98, 521)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 61, x=242, down to y=-145
+    uni04AF @ default: {'stem_width': 61.0, 'stem_x': 242.0, 'descender': -145}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 47.6 (= 0.78 x crossbar 61), angle 20 deg, x 124..451 (62% of the crossbar), centre lines cross the stem axis at y=197.7 and y=430.7; white gaps baseline/between/crossbar = (114.0, 182.4, 159.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (254, 321), 'T_crossbar': (675, 736), 'stroke_thickness': 47.6, 'thickness_ratio': 0.78, 'stroke_vertical': 50.6, 'rise': 118.7, 'angle': 20, 'stroke_x': (124, 451), 'protrusion': 129.6, 'lower_centre_y': 197.7, 'upper_centre_y': 430.7, 'gaps': (114.0, 182.4, 159.6)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: T [0], Y [0], uni041D [0], uni041E [0, 1], uni043D [0], uni043E [0, 1], uni0440 [0, 1], v [0]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright 2024 The Gulim and Dotum Project Authors (https://github.com/googlefonts/gulim)' -> 'Copyright 2024 The Gulim and Dotum Project Authors (https://github.com/googlefonts/gulim). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Dotum' -> 'Dotum MN'
+name 3: 'Dotum Regular' -> 'DotumMN Regular;MN0.1'
+name 4: 'Dotum' -> 'Dotum MN'
+name 5: 'Version 2.21' -> 'Version 2.21;MN 0.1'
+name 6: 'Dotum-Regular' -> 'DotumMN-Regular'
+saved build\DotumMN\DotumMN-Regular.ttf

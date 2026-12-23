@@ -1,0 +1,30 @@
+source: sources/ardeco/Ardeco-One.ttf (v1.000, 415 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 20.0, centre y=350.0, x 85..415 (default)
+    uni04E8 @ default: {'bar_thickness': 20.0, 'bar_center': 350.0, 'bar_x': (85, 415)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 20.0, centre y=250.0, x 85..345 (default)
+    uni04E9 @ default: {'bar_thickness': 20.0, 'bar_center': 250.0, 'bar_x': (85, 345)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 80, x=190, down to y=-270
+    uni04AF @ default: {'stem_width': 80.0, 'stem_x': 190.0, 'descender': -270}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 15.6 (= 0.78 x crossbar 20), angle 20 deg, x 72..308 (62% of the crossbar), centre lines cross the stem axis at y=191.4 and y=432.5; white gaps baseline/between/crossbar = (140.3, 224.4, 196.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (150, 230), 'T_crossbar': (680, 700), 'stroke_thickness': 15.6, 'thickness_ratio': 0.78, 'stroke_vertical': 16.6, 'rise': 85.8, 'angle': 20, 'stroke_x': (72, 308), 'protrusion': 77.8, 'lower_centre_y': 191.4, 'upper_centre_y': 432.5, 'gaps': (140.3, 224.4, 196.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/14 look-alike pairs kern alike (Y+A -40 vs Y+afii10017 0; Y+O -40 vs Y+afii10032 0; O+Y -40 vs afii10032+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (12 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (8 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (53 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (10 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (8 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (22 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (14 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (36 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 20 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 11 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015 by Irina Chukina, Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2015 by Irina Chukina, Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Ardeco One' -> 'Tansag MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\TansagMN\TansagMN-Regular.ttf

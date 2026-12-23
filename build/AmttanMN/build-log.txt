@@ -1,0 +1,30 @@
+source: sources/ditasweet/Ditasweet-One.ttf (v1.000, 415 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 10.0, centre y=350.0, x 115..675 (default)
+    uni04E8 @ default: {'bar_thickness': 10.0, 'bar_center': 350.0, 'bar_x': (115, 675)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 10.0, centre y=240.0, x 108..462 (default)
+    uni04E9 @ default: {'bar_thickness': 10.0, 'bar_center': 240.0, 'bar_x': (108, 462)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 100, x=240, down to y=-220
+    uni04AF @ default: {'stem_width': 100.0, 'stem_x': 240.0, 'descender': -220}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 7.8 (= 0.78 x crossbar 10), angle 20 deg, x 137..453 (62% of the crossbar), centre lines cross the stem axis at y=201.3 and y=432.9; white gaps baseline/between/crossbar = (139.6, 223.3, 195.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (240, 350), 'T_crossbar': (690, 700), 'stroke_thickness': 7.8, 'thickness_ratio': 0.78, 'stroke_vertical': 8.3, 'rise': 115.1, 'angle': 20, 'stroke_x': (137, 453), 'protrusion': 103.1, 'lower_centre_y': 201.3, 'upper_centre_y': 432.9, 'gaps': (139.6, 223.3, 195.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/16 look-alike pairs kern alike (Y+A -100 vs Y+afii10017 0; A+Y -100 vs afii10017+Y 0; Y+O -50 vs Y+afii10032 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (19 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (11 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (54 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (16 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (11 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (24 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (14 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (36 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 4 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 11 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015 by Ksenia Semirova & Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2015 by Ksenia Semirova & Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Ditasweet One' -> 'Amttan MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\AmttanMN\AmttanMN-Regular.ttf

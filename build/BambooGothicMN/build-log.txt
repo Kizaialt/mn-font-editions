@@ -1,0 +1,10 @@
+source: sources/bamboogothic/GothicBamboo.ttf (v1.000, 782 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'afii10036'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (C) 2007 by George Williams' -> 'Copyright (C) 2007 by George Williams. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Bamboo Gothic' -> 'Bamboo Gothic MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\BambooGothicMN\BambooGothicMN-Regular.ttf

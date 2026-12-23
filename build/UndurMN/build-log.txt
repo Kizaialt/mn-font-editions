@@ -1,0 +1,30 @@
+source: sources/kazmann/Kazmann-Sans-One.ttf (v1.000, 415 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 60.0, centre y=350.0, x 80..240 (default)
+    uni04E8 @ default: {'bar_thickness': 60.0, 'bar_center': 350.0, 'bar_x': (80, 240)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 60.0, centre y=200.0, x 70..210 (default)
+    uni04E9 @ default: {'bar_thickness': 60.0, 'bar_center': 200.0, 'bar_x': (70, 210)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 60, x=126, down to y=-200
+    uni04AF @ default: {'stem_width': 60.0, 'stem_x': 126.0, 'descender': -200}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 46.8 (= 0.78 x crossbar 60), angle 20 deg, x 46..194 (62% of the crossbar), centre lines cross the stem axis at y=173.5 and y=417.8; white gaps baseline/between/crossbar = (121.6, 194.5, 170.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (90, 150), 'T_crossbar': (640, 700), 'stroke_thickness': 46.8, 'thickness_ratio': 0.78, 'stroke_vertical': 49.8, 'rise': 54.2, 'angle': 20, 'stroke_x': (46, 194), 'protrusion': 44.4, 'lower_centre_y': 173.5, 'upper_centre_y': 417.8, 'gaps': (121.6, 194.5, 170.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/12 look-alike pairs kern alike (Y+A -30 vs Y+afii10017 0; A+Y -40 vs afii10017+Y 0; Y+a -30 vs Y+afii10065 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (46 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (5 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (7 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (10 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (6 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 5 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 11 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2016 by Tatiana Biserova & Jovanny Lemonad. All rights reserved.' -> 'Copyright (c) 2016 by Tatiana Biserova & Jovanny Lemonad. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Kazmann Sans One' -> 'Undur MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\UndurMN\UndurMN-Regular.ttf

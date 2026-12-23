@@ -1,0 +1,16 @@
+source: sources/caslonblack/Caslon-Black.ttf (v1.000, 1502 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 29.0, centre y=325.0, x 97..701 (default)
+    uni04E8 @ default: {'bar_thickness': 29.0, 'bar_center': 325.0, 'bar_x': (97, 701)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 23.0, centre y=231.5, x 94..478 (default)
+    uni04E9 @ default: {'bar_thickness': 23.0, 'bar_center': 231.5, 'bar_x': (94, 478)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 106, x=254, down to y=-147
+    uni04AF @ default: {'stem_width': 106.0, 'stem_x': 253.8, 'descender': -147}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 36.8 (= 0.78 x crossbar 47), angle 20 deg, x 167..616 (62% of the crossbar), centre lines cross the stem axis at y=194.4 and y=382.3; white gaps baseline/between/crossbar = (93.0, 148.8, 130.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (339, 444), 'T_crossbar': (614, 661), 'stroke_thickness': 36.8, 'thickness_ratio': 0.78, 'stroke_vertical': 39.1, 'rise': 163.6, 'angle': 20, 'stroke_x': (167, 616), 'protrusion': 172.2, 'lower_centre_y': 194.4, 'upper_centre_y': 382.3, 'gaps': (93.0, 148.8, 130.2)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: '' -> '. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Caslon Black' -> 'Khevlel MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+saved build\KhevlelMN\KhevlelMN-Regular.ttf

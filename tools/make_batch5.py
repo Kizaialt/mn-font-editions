@@ -256,6 +256,8 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
                 spec["license_kind"] = kind
         else:
             spec["license_note"] = f"No Reserved Font Name; the edition is still named '{new}' so it never clashes with the original."
+        if opts.get("trademark"):       # no reserved name in the licence, but the original's name is somebody's trademark
+            spec["license_note"] = f"No Reserved Font Name in the licence, but the original's name is a trademark of {opts['trademark']}: released as '{new}'."
         if opts.get("note"):
             spec["spacing_note"] = opts["note"]
         cm = f.getBestCmap()

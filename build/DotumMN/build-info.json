@@ -1,0 +1,483 @@
+{
+ "family": "Dotum MN",
+ "fonts": [
+  {
+   "file": "DotumMN-Regular.ttf",
+   "source": "sources/dotum/dotum.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "uni041E",
+     "components": [],
+     "tracks": [
+      "uni041E",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        16
+       ],
+       [
+        6,
+        15
+       ],
+       [
+        7,
+        14
+       ],
+       [
+        8,
+        13
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        12,
+        9
+       ],
+       [
+        13,
+        8
+       ],
+       [
+        14,
+        7
+       ],
+       [
+        15,
+        6
+       ],
+       [
+        16,
+        5
+       ],
+       [
+        17,
+        4
+       ],
+       [
+        18,
+        3
+       ],
+       [
+        19,
+        2
+       ],
+       [
+        20,
+        1
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        22,
+        33
+       ],
+       [
+        23,
+        32
+       ],
+       [
+        24,
+        31
+       ],
+       [
+        25,
+        30
+       ],
+       [
+        26,
+        29
+       ],
+       [
+        27,
+        28
+       ],
+       [
+        28,
+        27
+       ],
+       [
+        29,
+        26
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        32,
+        23
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        36,
+        19
+       ],
+       [
+        37,
+        18
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 59.0,
+       "bar_center": 350.5,
+       "bar_x": [
+        92,
+        697
+       ]
+      }
+     }
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "uni043E",
+     "components": [],
+     "tracks": [
+      "uni043E",
+      [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        16
+       ],
+       [
+        6,
+        15
+       ],
+       [
+        7,
+        14
+       ],
+       [
+        8,
+        13
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        12,
+        9
+       ],
+       [
+        13,
+        8
+       ],
+       [
+        14,
+        7
+       ],
+       [
+        15,
+        6
+       ],
+       [
+        16,
+        5
+       ],
+       [
+        17,
+        4
+       ],
+       [
+        18,
+        3
+       ],
+       [
+        19,
+        2
+       ],
+       [
+        20,
+        1
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        22,
+        33
+       ],
+       [
+        23,
+        32
+       ],
+       [
+        24,
+        31
+       ],
+       [
+        25,
+        30
+       ],
+       [
+        26,
+        29
+       ],
+       [
+        27,
+        28
+       ],
+       [
+        28,
+        27
+       ],
+       [
+        29,
+        26
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        32,
+        23
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        36,
+        19
+       ],
+       [
+        37,
+        18
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "bar_thickness": 56.0,
+       "bar_center": 264.5,
+       "bar_x": [
+        98,
+        521
+       ]
+      }
+     }
+    },
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 61.0,
+       "stem_x": 242.0,
+       "descender": -145
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        7
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        7,
+        1
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        254,
+        321
+       ],
+       "T_crossbar": [
+        675,
+        736
+       ],
+       "stroke_thickness": 47.6,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 50.6,
+       "rise": 118.7,
+       "angle": 20,
+       "stroke_x": [
+        124,
+        451
+       ],
+       "protrusion": 129.6,
+       "lower_centre_y": 197.7,
+       "upper_centre_y": 430.7,
+       "gaps": [
+        114.0,
+        182.4,
+        159.6
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "uni041E",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "uni043E",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "clone",
+     "base": "uni0423",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "uni0443",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04E8": "uni041E",
+    "uni04E9": "uni043E",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": [],
+   "normalized_direction": {
+    "T": [
+     0
+    ],
+    "Y": [
+     0
+    ],
+    "uni041D": [
+     0
+    ],
+    "uni041E": [
+     0,
+     1
+    ],
+    "uni043D": [
+     0
+    ],
+    "uni043E": [
+     0,
+     1
+    ],
+    "uni0440": [
+     0,
+     1
+    ],
+    "v": [
+     0
+    ]
+   }
+  }
+ ]
+}

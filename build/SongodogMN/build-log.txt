@@ -1,0 +1,33 @@
+source: sources/cafeclassic/classic.ttf (v1.001, 12892 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 37.0, centre y=324.0, x 141..592 (default)
+    uni04E8 @ default: {'bar_thickness': 37.0, 'bar_center': 324.0, 'bar_x': (141, 592)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 37.0, centre y=221.0, x 140..511 (default)
+    uni04E9 @ default: {'bar_thickness': 37.0, 'bar_center': 221.0, 'bar_x': (140, 511)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 189, x=333, down to y=-220
+    uni04AF @ default: {'stem_width': 189.0, 'stem_x': 332.8, 'descender': -220}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 24.2 (= 0.78 x crossbar 31), angle 20 deg, x 163..597 (62% of the crossbar), centre lines cross the stem axis at y=164.7 and y=404.7; white gaps baseline/between/crossbar = (133.9, 214.2, 187.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (285, 475), 'T_crossbar': (684, 715), 'stroke_thickness': 24.2, 'thickness_ratio': 0.78, 'stroke_vertical': 25.7, 'rise': 158.0, 'angle': 20, 'stroke_x': (163, 597), 'protrusion': 122.0, 'lower_centre_y': 164.7, 'upper_centre_y': 404.7, 'gaps': (133.9, 214.2, 187.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/13 look-alike pairs kern alike (Y+A -121 vs Y+uni0410 0; A+Y -125 vs uni0410+Y 0; O+Y -30 vs uni041E+Y 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 16 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright ⓒ Cafe24 Corp. All Rights Reserved.' -> 'Copyright ⓒ Cafe24 Corp. All Rights Reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Cafe24 Classictype' -> 'Songodog MN'
+name 3: '1.001;Cafe24 Corp.;Cafe24ClassicType-Regular' -> '1.001;MN0.1;Cafe24 Corp.;Cafe24ClassicType-Regular'
+name 4: 'Cafe24 Classictype' -> 'Songodog MN'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'Cafe24Classictype-Regular' -> 'SongodogMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\SongodogMN\SongodogMN-Regular.ttf
