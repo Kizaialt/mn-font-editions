@@ -1,0 +1,25 @@
+source: sources/resagokr/Resagokr.ttf (v0.950, 717 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 83, x=245, down to y=-167
+    uni04AF @ default: {'stem_width': 83.0, 'stem_x': 244.8, 'descender': -167}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 30.7 (= 0.79 x crossbar 39), angle 20 deg, x 120..430 (62% of the crossbar), centre lines cross the stem axis at y=176.6 and y=375.5; white gaps baseline/between/crossbar = (103.9, 166.2, 145.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (233, 317), 'T_crossbar': (594, 633), 'stroke_thickness': 30.7, 'thickness_ratio': 0.78, 'stroke_vertical': 32.7, 'rise': 112.8, 'angle': 20, 'stroke_x': (120, 430), 'protrusion': 113.0, 'lower_centre_y': 176.6, 'upper_centre_y': 375.5, 'gaps': (103.9, 166.2, 145.4)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/27 look-alike pairs kern alike (Y+A -67 vs Y+afii10017 0; A+Y -58 vs afii10017+Y 0; Y+O -33 vs Y+afii10032 0)); mode auto
+kern: uni04AE as 1st glyph cloned from afii10037 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (1 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from afii10037 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 28 explicit pairs in a new first subtable of lookup 2
+kern: uni20AE+four capped: T+four -> per-master values [-29]
+kern: uni20AE digit/punctuation pairs from T: 14 explicit pairs in a new first subtable of lookup 2
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge.\nThis Font Software is licensed under the SIL Open Font License, V.1.1.\nThis license is available with a FAQ at: http://scripts.sil.org/OFL.' -> 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge.\nThis Font Software is licensed under the SIL Open Font License, V.1.1.\nThis license is available with a FAQ at: http://scripts.sil.org/OFL. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Resagokr' -> 'Namar MN'
+name 3: 'FontForge : Resagokr : 22-2-2012' -> 'FontForge : Resagokr : 22-2-2012;MN0.1'
+name 4: 'Resagokr' -> 'Namar MN'
+name 5: 'Version 0.95 ' -> 'Version 0.95;MN 0.1'
+name 6: 'Resagokr-Regular' -> 'NamarMN-Regular'
+name 13: 'Copyright (c) 2010-2012, gluk(gluksza@wp.pl | www.glukfonts.pl)\nwith Reserved Font Name Resagokr.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at:\nhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\NamarMN\NamarMN-Regular.ttf

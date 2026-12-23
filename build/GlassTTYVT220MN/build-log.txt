@@ -1,0 +1,16 @@
+source: sources/glasstty/Glass_TTY_VT220.ttf (v1.300, 323 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'NameMe.270'
+uni04E9 (U+04E9): put together from 2 parts on 'NameMe.302'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Created by svo with FontForge 2.0 (http://fontforge.sf.net)\n\nUse font size 15 on Windows\nUse font size 20 on Mac/Linux ' -> 'Created by svo with FontForge 2.0 (http://fontforge.sf.net)\n\nUse font size 15 on Windows\nUse font size 20 on Mac/Linux. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Glass TTY VT220' -> 'Glass TTY VT220 MN'
+name 3: 'FontForge : VT220 : 14-10-2009' -> 'FontForge : VT220 : 14-10-2009;MN0.1'
+name 4: 'Glass TTY VT220' -> 'Glass TTY VT220 MN'
+name 5: 'Version 001.3 ' -> 'Version 001.3;MN 0.1'
+name 6: 'GlassTTYVT220-Regular' -> 'GlassTTYVT220MN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\GlassTTYVT220MN\GlassTTYVT220MN-Regular.ttf

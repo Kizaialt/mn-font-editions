@@ -215,7 +215,7 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             f["OS/2"].fsSelection = (f["OS/2"].fsSelection & ~0b100001) | 0b1000000
             f["OS/2"].usWeightClass, f["head"].macStyle = 400, 0
             changed = True
-        kind = next((k for k in ("CC0", "MIT", "Apache", "BSD") if str(opts.get("license_note", "")).startswith(k)), None)
+        kind = next((k for k in ("CC0", "MIT", "Apache", "BSD", "Unlicense") if str(opts.get("license_note", "")).startswith(k)), None)
         if kind and not (f["name"].getDebugName(0) and kind in (f["name"].getDebugName(13) or "")):
             who = opts.get("copyright") or f["name"].getDebugName(0)
             for i in (0, 13):
@@ -223,7 +223,8 @@ def main(only=(), fams=FAMS, batch=5, date="2026-12-22", version="MN 0.1"):
             f["name"].setName(who or f"{fam}, dedicated to the public domain by its author", 0, 3, 1, 0x409)
             f["name"].setName({"CC0": "CC0 1.0 Universal (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/",
                                "Apache": "Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0",
-                               "BSD": "BSD 3-Clause License: https://opensource.org/license/bsd-3-clause",
+                               "BSD": "BSD 2-Clause License: https://opensource.org/license/bsd-2-clause" if "2-Clause" in str(opts.get("license_note", "")) else "BSD 3-Clause License: https://opensource.org/license/bsd-3-clause",
+                               "Unlicense": "The Unlicense (public domain dedication): https://unlicense.org/",
                                "MIT": "MIT License: https://opensource.org/license/mit"}[kind], 13, 3, 1, 0x409)
             changed = True
         if "Open Font License" not in (f["name"].getDebugName(13) or "") and not opts.get("license_note"):      # licence was only in the text file next to the font

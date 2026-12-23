@@ -1,0 +1,27 @@
+source: sources/mikodacs/Mikodacs.ttf (v0.280, 914 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 800, x=981, down to y=-800
+    uni04AF @ default: {'stem_width': 800.0, 'stem_x': 980.8, 'descender': -800}
+uni20AE (U+20AE): WARNING: strokes extend less than 0.4 stem past the stem at default
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 436.8 (= 0.78 x crossbar 560), angle 20 deg, x 405..1595 (62% of the crossbar), centre lines cross the stem axis at y=688.3 and y=1536.0; white gaps baseline/between/crossbar = (239.3, 382.8, 335.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (600, 1400), 'T_crossbar': (2320, 2880), 'stroke_thickness': 436.8, 'thickness_ratio': 0.78, 'stroke_vertical': 464.8, 'rise': 433.3, 'angle': 20, 'stroke_x': (405, 1595), 'protrusion': 195.2, 'lower_centre_y': 688.3, 'upper_centre_y': 1536.0, 'gaps': (239.3, 382.8, 335.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/22 look-alike pairs kern alike (Y+A -200 vs Y+afii10017 0; A+Y -200 vs afii10017+Y 0; Y+O -20 vs Y+afii10032 0)); mode auto
+kern: uni04AE as 1st glyph cloned from afii10037 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (1 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from afii10037 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 26 explicit pairs in a new first subtable of lookup 1
+kern: uni04AE look-alike pairs from Y: 22 explicit pairs in a new first subtable of lookup 2
+kern: uni20AE+four capped: T+four -> per-master values [-140]
+kern: uni20AE digit/punctuation pairs from T: 13 explicit pairs in a new first subtable of lookup 1
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Font made by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge and ttfautohint.\n' -> 'Font made by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge and ttfautohint. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Mikodacs' -> 'Chuluu MN'
+name 3: 'gluk : Mikodacs : 28-1-2016' -> 'gluk : Mikodacs : 28-1-2016;MN0.1'
+name 4: 'Mikodacs' -> 'Chuluu MN'
+name 5: 'Version 0.28 ' -> 'Version 0.28;MN 0.1'
+name 6: 'Mikodacs-Regular' -> 'ChuluuMN-Regular'
+name 13: 'Copyright (c) 2012-2016, gluk (www.glukfonts.pl | gluksza@wp.pl),\nwith Reserved Font Name Mikodacs.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is also available with a FAQ at:\nhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\ChuluuMN\ChuluuMN-Regular.ttf

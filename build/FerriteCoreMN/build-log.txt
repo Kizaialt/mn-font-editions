@@ -1,0 +1,31 @@
+source: sources/ferritecore/FerriteCoreDX-Bold.ttf (v2.000, 377 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 150.0, centre y=337.5, x 78..778 (default)
+    uni04E8 @ default: {'bar_thickness': 150.0, 'bar_center': 337.5, 'bar_x': (78, 778)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 86.4, centre y=250.0, x 78..778 (default)
+    uni04E9 @ default: {'bar_thickness': 86.4, 'bar_center': 250.0, 'bar_x': (78, 778)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 109.8 (= 0.71 x crossbar 155), angle 20 deg, x 162..693 (62% of the crossbar), centre lines cross the stem axis at y=178.2 and y=332.4; white gaps baseline/between/crossbar = (23.4, 37.4, 32.7) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (350, 505), 'T_crossbar': (520, 675), 'stroke_thickness': 109.8, 'thickness_ratio': 0.708, 'stroke_vertical': 116.8, 'rise': 192.9, 'angle': 20, 'stroke_x': (162, 693), 'protrusion': 187.6, 'lower_centre_y': 178.2, 'upper_centre_y': 332.4, 'gaps': (23.4, 37.4, 32.7)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 6 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Froyo Tam' -> 'Froyo Tam. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Ferrite Core DX' -> 'Ferrite Core MN'
+name 3: '2.000;NONE;FerriteCoreDX-Bold' -> '2.000;MN0.1;NONE;FerriteCoreMN-Bold'
+name 4: 'Ferrite Core DX' -> 'Ferrite Core MN'
+name 5: 'Version 2.000' -> 'Version 2.000;MN 0.1'
+name 6: 'FerriteCoreDX-Regular' -> 'FerriteCoreMN-Regular'
+saved build\FerriteCoreMN\FerriteCoreMN-Regular.ttf

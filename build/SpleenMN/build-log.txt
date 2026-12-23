@@ -1,0 +1,20 @@
+source: sources/spleen/spleen-16x32.ttf (v2.300, 1019 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'CYRILLIC.18' + bar from CYRILLIC.17 crossbar: thickness 64.0, centre y=320.0, x 96..416 (default)
+    uni04E8 @ default: {'bar_thickness': 64.0, 'bar_center': 320.0, 'bar_x': (96, 416)}
+uni04E9 (U+04E9): 'CYRILLIC.50' + bar from CYRILLIC.49 crossbar: thickness 64.0, centre y=224.0, x 96..416 (default)
+    uni04E9 @ default: {'bar_thickness': 64.0, 'bar_center': 224.0, 'bar_x': (96, 416)}
+uni04AE (U+04AE): put together from 2 parts
+uni04AF (U+04AF): 'LATIN.47' merged with a straight stem (union) from CYRILLIC.52: width 64, x=256, down to y=-192
+    uni04AF @ default: {'stem_width': 64.0, 'stem_x': 256.0, 'descender': -192}
+uni20AE (U+20AE): 'LATIN.19' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 49.9 (= 0.78 x crossbar 64), angle 20 deg, x 117..395 (62% of the crossbar), centre lines cross the stem axis at y=169.3 and y=369.9; white gaps baseline/between/crossbar = (92.2, 147.5, 129.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (224, 288), 'T_crossbar': (576, 640), 'stroke_thickness': 49.9, 'thickness_ratio': 0.78, 'stroke_vertical': 53.1, 'rise': 101.1, 'angle': 20, 'stroke_x': (117, 395), 'protrusion': 106.9, 'lower_centre_y': 169.3, 'upper_centre_y': 369.9, 'gaps': (92.2, 147.5, 129.0)}
+normalize_direction: counter-clockwise (PostScript-order) contours read reversed, so the new glyphs are in TrueType direction: CYRILLIC.17 [0], CYRILLIC.18 [0, 1], CYRILLIC.23 [0], CYRILLIC.49 [0], CYRILLIC.50 [0, 1], CYRILLIC.52 [0, 1], LATIN.19 [0], LATIN.47 [0]
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: '"Copyright (c) 2018-2026, Frederic Cambus"' -> '"Copyright (c) 2018-2026, Frederic Cambus". Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Spleen 16x32' -> 'Spleen MN'
+name 3: 'FontForge 2.0 : Spleen 16x32 : 17-11-2026' -> 'FontForge 2.0 : Spleen 16x32 : 17-11-2026;MN0.1'
+name 4: 'Spleen 16x32' -> 'Spleen MN'
+name 5: 'Version "2.3.0"' -> 'Version 2.300;MN 0.1'
+name 6: 'Spleen16x32-Regular' -> 'SpleenMN-Regular'
+saved build\SpleenMN\SpleenMN-Regular.ttf

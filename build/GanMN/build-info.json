@@ -1,0 +1,200 @@
+{
+ "family": "Gan MN",
+ "fonts": [
+  {
+   "file": "GanMN-Regular.ttf",
+   "source": "sources/okolaksmetalik/okolaksMetalik.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ү ү ₮",
+   "glyphs": {
+    "uni04AE": {
+     "kind": "simple",
+     "metrics_base": "V",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        17,
+        17
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        372,
+        427
+       ],
+       "T_crossbar": [
+        725,
+        768
+       ],
+       "stroke_thickness": 33.5,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 35.7,
+       "rise": 144.4,
+       "angle": 20,
+       "stroke_x": [
+        201,
+        598
+       ],
+       "protrusion": 171.1,
+       "lower_centre_y": 217.4,
+       "upper_centre_y": 456.7,
+       "gaps": [
+        127.3,
+        203.7,
+        178.2
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04AE": {
+     "mode": "lookalike",
+     "base": "afii10037",
+     "lookalike": {
+      "latin_twin": "V",
+      "mode": "auto",
+      "map": {
+       "А": "A",
+       "О": "O",
+       "Ө": "O",
+       "С": "C",
+       "а": "a",
+       "е": "e",
+       "о": "o",
+       "ө": "o",
+       "с": "c",
+       "р": "p",
+       "х": "x",
+       "ү": "v",
+       "н": "n",
+       "г": "r",
+       "й": "u",
+       "и": "u",
+       "«": "«",
+       "»": "»",
+       "-": "-",
+       ".": ".",
+       ",": ","
+      }
+     }
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "afii10085",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {
+      "four": [
+       [
+        {},
+        -42
+       ]
+      ]
+     }
+    }
+   },
+   "anchors": {
+    "uni04AE": "V",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

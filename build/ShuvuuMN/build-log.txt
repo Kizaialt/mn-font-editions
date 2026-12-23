@@ -1,0 +1,25 @@
+source: sources/foglihten6/FoglihtenNo06_076.ttf (v0.760, 849 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 16.2 (= 0.77 x crossbar 21), angle 20 deg, x 113..427 (62% of the crossbar), centre lines cross the stem axis at y=203.2 and y=440.1; white gaps baseline/between/crossbar = (137.3, 219.7, 192.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (231, 309), 'T_crossbar': (698, 719), 'stroke_thickness': 16.2, 'thickness_ratio': 0.78, 'stroke_vertical': 17.2, 'rise': 114.6, 'angle': 20, 'stroke_x': (113, 427), 'protrusion': 118.5, 'lower_centre_y': 203.2, 'upper_centre_y': 440.1, 'gaps': (137.3, 219.7, 192.2)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/21 look-alike pairs kern alike (Y+A -78 vs Y+afii10017 0; A+Y -83 vs afii10017+Y 0; Y+O -35 vs Y+afii10032 0)); mode auto
+kern: uni04AE as 1st glyph cloned from afii10037 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (1 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from afii10037 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 26 explicit pairs in a new first subtable of lookup 1
+kern: uni04AE look-alike pairs kept out of the second lookup: 20 explicit pairs in a new first subtable of lookup 2
+kern: uni20AE+four capped: T+four -> per-master values [-26]
+kern: uni20AE digit/punctuation pairs from T: 22 explicit pairs in a new first subtable of lookup 1
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge.\nThis Font is licensed unter SIL Open Font License v.1.1.' -> 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge.\nThis Font is licensed unter SIL Open Font License v.1.1. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'FoglihtenNo06' -> 'Shuvuu MN'
+name 3: 'FontForge : FoglihtenNo06 : 6-12-2013' -> 'FontForge : FoglihtenNo06 : 6-12-2013;MN0.1'
+name 4: 'FoglihtenNo06' -> 'Shuvuu MN'
+name 5: 'Version 0.76 ' -> 'Version 0.76;MN 0.1'
+name 6: 'FoglihtenNo06-Regular' -> 'ShuvuuMN-Regular'
+name 13: 'Copyright (c) 2011-2013, gluk (www.glukfonts.pl | gluksza@wp.pl),\nwith Reserved Font Name FoglihtenNo06.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at:\nhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\ShuvuuMN\ShuvuuMN-Regular.ttf

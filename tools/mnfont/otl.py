@@ -454,7 +454,7 @@ def lookalike_kerning(font, new, spec, log):
             cands = [(v, v.replace(gc, gl, 1) if v != gc else gl) for v in
                      (_variants(font, gc) if c == l else [gc])]
             if spec.get("with_alternates") and c != l:      # connected scripts: о.alt2 at a word end kerns like o too
-                cands += [(v, gl) for v in font.getGlyphOrder() if v.startswith(gc + ".alt")]
+                cands += [(v, gl) for v in font.getGlyphOrder() if v.startswith((gc + ".alt", gc + ".vls", gc + ".vsd"))]
             gl_alts = feature_variation_alts(font, gl)
             for ga in feature_variation_alts(font, gc):
                 cands.append((ga, gl_alts[0] if gl_alts else gl))
@@ -470,6 +470,20 @@ def lookalike_kerning(font, new, spec, log):
                     if _pairsig(want) != _pairsig(pair_value(lk, pc, new)):
                         pairs[(pc, new)] = want
         insert_front_pairs(font, li, pairs, log, f"{new} look-alike pairs from {twin}")
+    # a Cyrillic-only lookup that runs on top of the shared one: its copied У values would be added to Y's
+    done = {li for li, _ in script_lookup_map(font, dst_scripts)}
+    for li in _script_kern_lookups(font, dst_scripts[0]) or []:
+        if li in done:
+            continue
+        lk, pairs = gpos.LookupList.Lookup[li], {}
+        for c, l in spec["map"].items():
+            gc = cmap.get(ord(c))
+            if not gc or not cmap.get(ord(l)):
+                continue
+            for a, b in ((new, gc), (gc, new)):
+                if _pairsig(pair_value(lk, a, b)) != _pairsig((None, None)):
+                    pairs[(a, b)] = (None, None)
+        insert_front_pairs(font, li, pairs, log, f"{new} look-alike pairs kept out of the second lookup")
 
 
 # ---- variable values (caps) ----------------------------------------------

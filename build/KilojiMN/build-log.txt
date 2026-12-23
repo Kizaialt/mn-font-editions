@@ -1,0 +1,19 @@
+source: sources/kiloji/kiloji_b-prop.ttf (v3.800, 15572 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 82.2, centre y=383.4, x 82..721 (default)
+    uni04E8 @ default: {'bar_thickness': 82.2, 'bar_center': 383.4, 'bar_x': (82, 721)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 82.7, centre y=236.9, x 95..582 (default)
+    uni04E9 @ default: {'bar_thickness': 82.7, 'bar_center': 236.9, 'bar_x': (95, 582)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 83, x=215, down to y=-131
+    uni04AF @ default: {'stem_width': 83.0, 'stem_x': 214.6, 'descender': -131}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 64.6 (= 0.78 x crossbar 83), angle 20 deg, x 133..393 (62% of the crossbar), centre lines cross the stem axis at y=231.6 and y=476.2; white gaps baseline/between/crossbar = (109.9, 175.9, 153.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (221, 304), 'T_crossbar': (712, 795), 'stroke_thickness': 64.6, 'thickness_ratio': 0.78, 'stroke_vertical': 68.7, 'rise': 94.6, 'angle': 20, 'stroke_x': (133, 393), 'protrusion': 88.3, 'lower_centre_y': 231.6, 'upper_centre_y': 476.2, 'gaps': (109.9, 175.9, 153.9)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'KILO' -> 'KILO. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'kiloji' -> 'Kiloji MN'
+name 3: 'kiloji - B' -> 'KilojiMN - B;MN0.2'
+name 4: 'kiloji' -> 'Kiloji MN'
+name 5: 'Version.2.1.0' -> 'Version 3.800;MN 0.2'
+name 6: 'kiloji-Regular' -> 'KilojiMN-Regular'
+saved build\KilojiMN\KilojiMN-Regular.ttf

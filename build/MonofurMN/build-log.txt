@@ -1,0 +1,21 @@
+source: sources/monofur/monof55.ttf (v1.000, 675 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 150.0, centre y=750.0, x 151..1049 (default)
+    uni04E8 @ default: {'bar_thickness': 150.0, 'bar_center': 750.0, 'bar_x': (151, 1049)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 150.0, centre y=525.0, x 152..1048 (default)
+    uni04E9 @ default: {'bar_thickness': 150.0, 'bar_center': 525.0, 'bar_x': (152, 1048)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 150, x=600, down to y=-450
+    uni04AF @ default: {'stem_width': 150.0, 'stem_x': 600.0, 'descender': -450}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 117.0 (= 0.78 x crossbar 150), angle 20 deg, x 274..926 (62% of the crossbar), centre lines cross the stem axis at y=396.7 and y=866.9; white gaps baseline/between/crossbar = (216.0, 345.6, 302.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (525, 675), 'T_crossbar': (1350, 1500), 'stroke_thickness': 117.0, 'thickness_ratio': 0.78, 'stroke_vertical': 124.5, 'rise': 236.9, 'angle': 20, 'stroke_x': (274, 926), 'protrusion': 250.5, 'lower_centre_y': 396.7, 'upper_centre_y': 866.9, 'gaps': (216.0, 345.6, 302.4)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'monofur © 2000 tobias b köhler (unci@tigerden.com)' -> 'monofur © 2000 tobias b köhler (unci@tigerden.com). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'monofur' -> 'Monofur MN'
+name 3: 'unci monofur' -> 'unci monofur;MN0.1'
+name 4: 'monofur' -> 'Monofur MN'
+name 5: '1.0 2000-03-28' -> 'Version 1.000;MN 0.1'
+name 6: 'monofur-Regular' -> 'MonofurMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\MonofurMN\MonofurMN-Regular.ttf

@@ -419,7 +419,9 @@ def _cc0(cfg):
     if kind == "Apache":
         return "SIL Open Font License 1.1 (see OFL.txt)", "Apache License 2.0 (see LICENSE-Apache.txt)"
     if kind == "BSD":
-        return "SIL Open Font License 1.1 (see OFL.txt)", "BSD 3-Clause License (see LICENSE-BSD.txt)"
+        return "SIL Open Font License 1.1 (see OFL.txt)", f"BSD {2 if '2-Clause' in cfg.get('license_note', '') else 3}-Clause License (see LICENSE-BSD.txt)"
+    if kind == "Unlicense":
+        return "SIL Open Font License 1.1 (see OFL.txt)", "The Unlicense, a public domain dedication (see LICENSE-Unlicense.txt)"
     if kind == "MIT":
         return "SIL Open Font License 1.1 (see OFL.txt)", "MIT License (see LICENSE-MIT.txt)"
     return ("License 1.1 (see OFL.txt)", "License 1.1 (see OFL.txt)") if kind != "CC0" else \

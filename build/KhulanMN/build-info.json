@@ -1,0 +1,135 @@
+{
+ "family": "Khulan MN",
+ "fonts": [
+  {
+   "file": "KhulanMN-Regular.ttf",
+   "source": "sources/gputeks/Gputeks-Regular.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ү ү ₮",
+   "glyphs": {
+    "uni04AE": {
+     "kind": "composite",
+     "metrics_base": "Y",
+     "components": [
+      "Y"
+     ],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {
+      "default": {
+       "stem_width": 171.0,
+       "stem_x": 590.3,
+       "descender": -427
+      }
+     }
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "T",
+     "components": [],
+     "tracks": [
+      "T",
+      [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        7,
+        7
+       ]
+      ]
+     ],
+     "measurements": {
+      "default": {
+       "mode": "solver",
+       "T_stem": [
+        512,
+        683
+       ],
+       "T_crossbar": [
+        1536,
+        1621
+       ],
+       "stroke_thickness": 66.3,
+       "thickness_ratio": 0.78,
+       "stroke_vertical": 70.6,
+       "rise": 231.1,
+       "angle": 20,
+       "stroke_x": [
+        280,
+        915
+       ],
+       "protrusion": 231.9,
+       "lower_centre_y": 441.8,
+       "upper_centre_y": 977.8,
+       "gaps": [
+        291.0,
+        465.5,
+        407.3
+       ]
+      }
+     }
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04AE": {
+     "mode": "twin",
+     "base": "Y",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "afii10085",
+     "lookalike": null
+    }
+   },
+   "kern_like": {
+    "uni20AE": {
+     "glyph": "T",
+     "capped": {}
+    }
+   },
+   "anchors": {
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

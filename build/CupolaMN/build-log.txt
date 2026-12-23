@@ -1,0 +1,33 @@
+source: sources/cupola/Cupola.ttf (v1.000, 743 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 30.0, centre y=348.5, x 109..729 (default)
+    uni04E8 @ default: {'bar_thickness': 30.0, 'bar_center': 348.5, 'bar_x': (109, 729)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 30.0, centre y=257.0, x 69..499 (default)
+    uni04E9 @ default: {'bar_thickness': 30.0, 'bar_center': 257.0, 'bar_x': (69, 499)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 34, x=261, down to y=-169
+    uni04AF @ default: {'stem_width': 34.0, 'stem_x': 261.0, 'descender': -169}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 22.6 (= 0.78 x crossbar 29), angle 20 deg, x 160..493 (62% of the crossbar), centre lines cross the stem axis at y=191.8 and y=411.4; white gaps baseline/between/crossbar = (122.2, 195.5, 171.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (311, 342), 'T_crossbar': (655, 684), 'stroke_thickness': 22.6, 'thickness_ratio': 0.78, 'stroke_vertical': 24.1, 'rise': 121.0, 'angle': 20, 'stroke_x': (160, 493), 'protrusion': 150.7, 'lower_centre_y': 191.8, 'upper_centre_y': 411.4, 'gaps': (122.2, 195.5, 171.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/3 look-alike pairs kern alike (Y+a -34 vs Y+afii10065 0; Y+e -59 vs Y+afii10070 0; Y+o -54 vs Y+afii10080 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from afii10032 (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from afii10080 (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from afii10037 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from afii10032 (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from afii10080 (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from afii10037 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 4 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from afii10032 (0 subtables)
+mark: uni04E9 base anchors cloned from afii10080 (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'The postscript to draw the splines of this font is copyright (c) 1993-2002 by George Williams' -> 'The postscript to draw the splines of this font is copyright (c) 1993-2002 by George Williams. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Cupola' -> 'Cupola MN'
+name 3: 'FontForge 2.0 : Cupola : 1-11-2026' -> 'FontForge 2.0 : Cupola : 1-11-2026;MN0.1'
+name 4: 'Cupola' -> 'Cupola MN'
+name 5: 'Version 001.000' -> 'Version 001.000;MN 0.1'
+name 6: 'Cupola-Regular' -> 'CupolaMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\CupolaMN\CupolaMN-Regular.ttf

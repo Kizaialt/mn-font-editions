@@ -1,8 +1,8 @@
 # Монгол хувилбар фонтууд · Mongolian font editions
 
-Нээлттэй лицензтэй 240 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
+Нээлттэй лицензтэй 260 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
 
-240 open-licensed fonts (SIL OFL, nine CC0, three MIT, four Apache, two BSD) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
+260 open-licensed fonts (SIL OFL, nine CC0, three MIT, five Apache, four BSD, one Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
 
 Part of [MonFont](https://monfont.space), where you can preview every edition.
 
@@ -33,6 +33,8 @@ Part of [MonFont](https://monfont.space), where you can preview every edition.
 ![Twelfth batch: 7 more, code faces and pixels](proofs/batch12-contact.png)
 
 ![Thirteenth batch: 16 more, from a 3D comic face to calligraphy and pixels](proofs/batch13-contact.png)
+
+![Fourteenth batch: 20 more, from swirls and hairlines to a scan-line terminal](proofs/batch14-contact.png)
 
 ## Download · Татах
 
@@ -71,10 +73,12 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Boutique Bitmap 7x7 MN** | [BoutiqueBitmap7x7](https://github.com/scott0107000/BoutiqueBitmap7x7) by Luke Liu | 1 static | roman |
 | **Boutique Bitmap 9x9 MN** | [BoutiqueBitmap9x9](https://github.com/scott0107000/BoutiqueBitmap9x9) by Luke Liu | 1 static | roman |
 | **Boxfont Round MN** | [Boxfont Round](https://fontlibrary.org/en/font/boxfont-round) by mold | 1 static | roman |
+| **Bukh MN** | [Yokawerad](https://www.glukfonts.pl/font.php?font=Yokawerad) by gluk | 1 static | roman |
 | **Cathisma MN** | [Cathisma](https://github.com/slavonic/Cathisma) by Aleksandr Andreev | 1 static | roman |
 | **Catseye MN** | [CatseyeClearCode](https://github.com/Servail/fonts) by Servail | 1 static | roman |
 | **Chancery Cursive MN** | [Chancery Cursive](https://github.com/vonglurt/chancerycursive) by vonglurt | 1 static | roman |
 | **Child Fun Sans MN** | [Child Fun Sans](https://github.com/Des-Magmeta/ChildFunSans-Code) by Des-Magmeta | 1 static | roman |
+| **Chuluu MN** | [Mikodacs](https://www.glukfonts.pl/font.php?font=Mikodacs) by gluk | 1 static | roman |
 | **Clear Sans MN** | [Clear Sans](https://fontlibrary.org/en/font/clear-sans) by Intel | 1 static | roman |
 | **Coddy Round MN** | [Coddy Round](https://github.com/coddytech/coddy-round) by Coddy, Brian J. Bonislawsky | 1 static | roman |
 | **Comforter Brush MN** | [Comforter Brush](https://fonts.google.com/specimen/Comforter+Brush) by Robert Leuschke | 1 static | roman |
@@ -83,6 +87,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Cramaten MN** | [Cramaten](https://fontlibrary.org/en/font/cramaten) by Denis Ignatov | 1 static | roman |
 | **Crosspath Hand MN** | [Crosspath Hand](https://github.com/victorpapou/crosspath-hand) by Victor Popov | 1 static | roman |
 | **Cubic 11 MN** | [Cubic 11](https://github.com/ACh-K/Cubic-11) by ACh-K | 1 static | roman |
+| **Cupola MN** | [Cupola](https://fontforge.org/sfds/) by George Williams | 1 static | roman |
 | **Davalgaa MN** | [DouyinSans](https://github.com/bytedance/fonts) by Beijing Zitiao Network Technology | 1 static | roman |
 | **Dela Gothic One MN** | [Dela Gothic One](https://github.com/syakuzen/DelaGothic) by artakana | 1 static | roman |
 | **Devter MN** | [Ledger](https://fonts.google.com/specimen/Ledger) by Denis Masharov | 1 static | roman |
@@ -95,8 +100,11 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Emine MN** | [Emine](https://github.com/StefanPeev/Emine) by Stefan Peev | 1 static | roman |
 | **Epistle MN** | [Epistle](https://github.com/eliheuer/epistle) by Eli Heuer | 1 static | roman |
 | **Erdene MN** | [Indira K](http://www.peter-wiegel.de/) by Peter Wiegel | 1 static | roman |
+| **Eurofurence Classic MN** | [eurofurence classic](https://packages.debian.org/sid/fonts-eurofurence) by Tobias B. Köhler | 1 static | roman |
+| **Eurofurence MN** | [eurofurence](https://packages.debian.org/sid/fonts-eurofurence) by Tobias B. Köhler | 1 static | roman |
 | **Ezarion MN** | [Ezarion](https://fontlibrary.org/en/font/ezarion) by Natanael Gama | 1 static | roman |
 | **Fedorovsk MN** | [Fedorovsk](https://github.com/slavonic/Fedorovsk) by Aleksandr Andreev, Nikita Simmons | 1 static | roman |
+| **Ferrite Core MN** | [Ferrite Core DX](https://github.com/froyotam/ferrite-core) by Froyo Tam | 1 static | roman |
 | **Ficus MN** | [Ficus](https://github.com/apshenichniy/ficus-font) by Erik Kennedy, apshenichniy | 1 static | roman |
 | **Fliege Mono MN** | [Fliege Mono](https://github.com/PavelLaptev/Fliege-mono) by Pavel Laptev | 1 static | roman |
 | **Flosser MN** | [Flosser](https://github.com/vladimirnikolic1/Flosser) by Vladimir Nikolic | 1 static | roman |
@@ -104,9 +112,11 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Funever Sans Display MN** | [Funever Sans Display](https://github.com/AlloyDome/Funever-Sans) by AlloyDome | 1 static | roman |
 | **Galmuri11 MN** | [Galmuri11](https://github.com/quiple/galmuri) by Lee Minseo | 1 static | roman |
 | **Galmuri9 MN** | [Galmuri9](https://github.com/quiple/galmuri) by Lee Minseo | 1 static | roman |
+| **Gan MN** | [okolaksMetalik](https://www.glukfonts.pl/font.php?font=okolaksMetalik) by gluk | 1 static | roman |
 | **Garamonto Code MN** | [Garamonto Code](https://github.com/rizese/garamonto-code) by Ricky Zese, EB Garamond Project | 1 static | roman |
 | **Gerel MN** | [Luculent](https://fontlibrary.org/en/font/luculent) by Andrew Kensler | 1 static | roman |
 | **Gidole MN** | [Gidole](https://github.com/googlefonts/gidole) by Andreas Larsen | 1 static | roman |
+| **Glass TTY VT220 MN** | [Glass TTY VT220](http://sensi.org/~svo/glasstty/) by Viacheslav Slavinsky | 1 static | roman |
 | **Go MN** | [Go](https://fontlibrary.org/en/font/go) by Bigelow & Holmes | 1 static | roman |
 | **Go Mono MN** | [Go Mono](https://fontlibrary.org/en/font/go-mono) by Bigelow & Holmes | 1 static | roman |
 | **Gran MN** | [Gran](https://github.com/ungurenko/gran-font) by ungurenko | 1 static | roman |
@@ -127,15 +137,19 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Kaisei Decol MN** | [Kaisei Decol](https://fonts.google.com/specimen/Kaisei+Decol) by Font-Kai | 1 static | roman |
 | **Kaisei Tokumin MN** | [Kaisei Tokumin](https://fonts.google.com/specimen/Kaisei+Tokumin) by Font-Kai | 1 static | roman |
 | **Khaan MN** | [Constantine](https://fontlibrary.org/en/font/constantine) by Dukom Design | 1 static | roman |
+| **Khar Shuvuu MN** | [FoglihtenBlackPcs](https://www.glukfonts.pl/font.php?font=FoglihtenBlackPcs) by gluk | 1 static | roman |
 | **Kharail MN** | [OT Chekharda](https://github.com/agasyanc/chekharda-font) by Evgeniy Agasyants | 1 static | roman |
 | **Kharankhui MN** | [Through The Black](https://fontlibrary.org/en/font/through-the-black) by Robert Jablonski (Cannot Into Space Fonts) | 1 static | roman |
 | **Khatan MN** | [Elisabethische](https://fontlibrary.org/en/font/elisabethische) by Oleg Matison | 1 static | roman |
 | **Kherlen Slab MN** | [Kelly Slab](https://fonts.google.com/specimen/Kelly+Slab) by Denis Masharov | 1 static | roman |
 | **Khojim MN** | [Some Time Later](https://fontlibrary.org/en/font/some-time-later) by Fredrick R Brennan | 1 static | roman |
 | **Khosgar MN** | [Ambidexter](https://github.com/egaindahouse/Ambidexter) by Egor Belozerov | 1 static | roman |
+| **Khoyor Utas MN** | [ZnikomitNo25](https://www.glukfonts.pl/font.php?font=ZnikomitNo25) by gluk | 1 static | roman |
+| **Khulan MN** | [Gputeks](https://www.glukfonts.pl/font.php?font=Gputeks) by gluk | 1 static | roman |
 | **Khuree One MN** | [Stalinist One](https://fonts.google.com/specimen/Stalinist+One) by Alexey Maslov, Jovanny Lemonad | 1 static | roman |
 | **Khuren MN** | [Crimson](https://fontlibrary.org/en/font/crimson) by Sebastian Kosch | 1 static | roman |
 | **Khurts MN** | [Sacco](https://fontlibrary.org/en/font/sacco) by Chris M. Hughes | 1 static | roman |
+| **Kiloji MN** | [kiloji](https://packages.debian.org/sid/fonts-kiloji) by kironono | 1 static | roman |
 | **Kiwi Maru MN** | [Kiwi Maru](https://fonts.google.com/specimen/Kiwi+Maru) by Hiroki-Chan | 1 static | roman |
 | **KJV1611 MN** | [KJV1611](https://fontlibrary.org/en/font/kjv-1611) by Fredrick R. Brennan | 1 static | roman |
 | **Klee One MN** | [Klee One](https://fonts.google.com/specimen/Klee+One) by Fontworks | 1 static | roman |
@@ -166,8 +180,11 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Menaion MN** | [Menaion](https://github.com/slavonic/Menaion) by Aleksandr Andreev | 1 static | roman |
 | **Mogoi MN** | [Ouroboros](https://gitlab.com/velvetyne/ouroboros) by Ariel Martín Pérez | 1 static | roman |
 | **Mondealy MN** | [Mondealy](https://github.com/uglycoal/mondealy_font) by uglycoal | 1 static | roman |
+| **Monofur MN** | [monofur](https://packages.debian.org/sid/fonts-monofur) by Tobias B. Köhler | 1 static | roman |
 | **Monomakh MN** | [Monomakh](https://fonts.google.com/specimen/Monomakh) by Aleksandr Andreev, Nikita Simmons | 1 static | roman |
+| **Motoya Maru MN** | [MotoyaLMaru](https://packages.debian.org/sid/fonts-motoya-l-maruberi) by Motoya | 1 static | roman |
 | **Murecho MN** | [Murecho](https://github.com/positype/Murecho-Project) by Neil Summerour | variable + 9 static | roman |
+| **Namar MN** | [Resagokr](https://www.glukfonts.pl/font.php?font=Resagokr) by gluk | 1 static | roman |
 | **Nambli MN** | [Nambli](https://github.com/Tor-Production/nambli-font) by Yurii Tor | 1 static | roman |
 | **Nariin Bichmel MN** | [TT2020 Style D](https://github.com/ctrlcctrlv/TT2020) by Fredrick Brennan | 1 static | roman |
 | **Nariin MN** | [Marapfhont](https://fontlibrary.org/en/font/marapfhont) by Tim Larson | 1 static | roman |
@@ -216,15 +233,18 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Shakhuu MN** | [Outward](https://github.com/raoulaudouin/outward) by Raoul Audouin | 1 static | roman |
 | **Shalymenov Block MN** | [Shalymenov Block](https://github.com/alexander-shalymenov/shalymenov-block) by Alexander Shalymenov | 1 static | roman |
 | **ShanWeiZhouHei 16 MN** | [ShanWeiZhouHei 16](https://github.com/yzdnn/ShanWeiZhouHei-16) by yzdnn, Keitarou Hiraki | 1 static | roman |
+| **Shil MN** | [okolaks](https://www.glukfonts.pl/font.php?font=okolaks) by gluk | 1 static | roman |
 | **Shine MN** | [Neocyr](https://fontlibrary.org/en/font/neocyr) by Viktar Palstsiuk | 1 static | roman |
 | **Shivnee MN** | [Le Murmure](https://gitlab.com/velvetyne/murmure) by Jérémy Landes, Alexander Slobzheninov | 1 static | roman |
 | **Shugam MN** | [Grotesk](https://gitlab.com/velvetyne/grotesk) by Frank Adebiaye | 1 static | roman |
+| **Shuvuu MN** | [FoglihtenNo06](https://www.glukfonts.pl/font.php?font=FoglihtenNo06) by gluk | 1 static | roman |
 | **Sinistre MN** | [Sinistre](https://collletttivo.it/typefaces/sinistre) by Jules Durand | 1 static | roman |
 | **Sofia Sans Condensed MN** | [Sofia Sans Condensed](https://github.com/lettersoup/Sofia-Sans) by Lettersoup, Botio Nikoltchev, Ani Petrova | variable + 18 static | roman + italic |
 | **Sofia Sans Extra Condensed MN** | [Sofia Sans Extra Condensed](https://github.com/lettersoup/Sofia-Sans) by Lettersoup, Botio Nikoltchev, Ani Petrova | variable + 18 static | roman + italic |
 | **Sofia Sans MN** | [Sofia Sans](https://github.com/lettersoup/Sofia-Sans) by Lettersoup, Botio Nikoltchev, Ani Petrova | variable + 18 static | roman + italic |
 | **Sofia Sans Semi Condensed MN** | [Sofia Sans Semi Condensed](https://github.com/lettersoup/Sofia-Sans) by Lettersoup, Botio Nikoltchev, Ani Petrova | variable + 18 static | roman + italic |
 | **Splav MN** | [Splav](https://github.com/KidPudel/splav) by Igor Kupchinenko, Dan Sayers | 1 static | roman |
+| **Spleen MN** | [Spleen 16x32](https://github.com/fcambus/spleen) by Frederic Cambus | 1 static | roman |
 | **Stick MN** | [Stick](https://fonts.google.com/specimen/Stick) by Fontworks | 1 static | roman |
 | **Sudo MN** | [Sudo Var](https://github.com/jenskutilek/sudo-font) by Jens Kutilek | 1 variable | roman |
 | **Synthax MN** | [Synthax](https://github.com/sevavar/synthax) by Seva Varfolomeev | 1 static | roman |
@@ -247,9 +267,11 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Tushaal MN** | [Anka/Coder](https://fontlibrary.org/en/font/anka-coder) by Andrey Makarov | 1 static | roman |
 | **Tuul One MN** | [Russo One](https://github.com/googlefonts/russoone) by Jovanny Lemonad | 1 static | roman |
 | **Udur One MN** | [Days One](https://fonts.google.com/specimen/Days+One) by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad | 1 static | roman |
+| **Ugalz MN** | [ZnikomitNo24](https://www.glukfonts.pl/font.php?font=ZnikomitNo24) by gluk | 1 static | roman |
 | **Uildver MN** | [PTF Neue Soviet](https://github.com/zhuravlevb/neuesoviet) by Boris Zhuravlev, Rasmus Andersson | 1 static | roman |
 | **Ulaan One MN** | [Semyon Soviet](https://fontlibrary.org/en/font/semyon-soviet) by Semyon Voronov | 1 static | roman |
 | **Unbounded MN** | [Unbounded](https://github.com/googlefonts/unbounded) by NaN | variable + 8 static | roman |
+| **Unifur MN** | [unifur](https://packages.debian.org/sid/fonts-eurofurence) by Tobias B. Köhler | 1 static | roman |
 | **UoqMunThenKhung MN** | [UoqMunThenKhung](https://fonts.google.com/specimen/UoqMunThenKhung) by Moonlit Owen, Font-Kai | 1 static | roman |
 | **Ur Sans MN** | [LINE Seed JP](https://fonts.google.com/specimen/LINE+Seed+JP) by LY Corporation, RixFont, Fontworks | 1 static | roman |
 | **Urgun MN** | [PROBE_10PX](https://fontlibrary.org/en/font/probe-10px-otf-bold) by Andrew Sigurow | 1 static | roman |
@@ -297,7 +319,7 @@ Where an original's outlines run in PostScript (counter-clockwise) order, the ne
 
 ## License
 
-Each edition keeps the license of its original, almost always the [SIL Open Font License 1.1](https://openfontlicense.org/); see `OFL.txt` in each folder. The original copyright notices are kept, and the Mongolian additions are credited to the Font Shuugch project. Some originals declare a Reserved Font Name that modified versions may not use, so their editions are renamed: **Orangerie MN** is Oranienbaum, **Tuul One MN** is Russo One (reserved: "Russo"), **Alto Sans MN** is Tenor Sans ("Tenor", "Tenor Sans"), **Plain One MN** is Prosto One ("Prosto", "Prosto One") **Selenge Sans MN** is Sansation ("Sansation"), **Khuree One MN** is Stalinist One, **Bogd Display MN** is Ruslan Display, **Udur One MN** is Days One, **Bichig Script MN** is Marck Script, **Dogshin MN** is Underdog, **Kherlen Slab MN** is Kelly Slab, **Ulaan One MN** is Semyon Soviet, **Khojim MN** is Some Time Later, **Kharankhui MN** is Through The Black, **Mogoi MN** is Ouroboros, **Shivnee MN** is Le Murmure and **Shugam MN** is Grotesk, **Khurts MN** is Sacco, **Baatar MN** is Fyodor, **Nariin MN** is Marapfhont, **Erdene MN** is Indira K, **Salkhi MN** is Certege, **Ineemseg Sans MN** is Smiley Sans, **Temdeglel MN** is Tedeev, **Zakhia MN** is Pirogov, **Bichmel MN** is TT2020 Style B, **Zurag MN** is GOSTRUS Type A, **Tsegen MN** is 5by7, **Talst MN** is Hooskai Chamfered Square, **Tovch MN** is Pusto Pin, **Barilga MN** is Baumans, **Khosgar MN** is Ambidexter, **Nimgen MN** is Znikomit No25, **Khaan MN** is Constantine, **Khatan MN** is Elisabethische, **Devter MN** is Ledger, **Tamga MN** is GNUTypewriter, **Zuulun MN** is ChillRoundM, **Urgun MN** is PROBE_10PX, **Nerguii MN** is Anonymous Pro, **Toirog MN** is Omnibus, **Shine MN** is Neocyr, **Nom MN** is Theano ModernC, **Gerel MN** is Luculent, **Oin MN** is mononoki, **Khuren MN** is Crimson, **Manan MN** is Mga, **Utas MN** is Armata, **Tushaal MN** is Anka/Coder, **Uildver MN** is PTF Neue Soviet, **Davalgaa MN** is DouyinSans, **Tomyo MN** is STIX Two Text, **Nariin Bichmel MN** is TT2020 Style D, **Domog MN** is Pelagiad, **Shakhuu MN** is Outward, **Televiz MN** is TDAText, **Temdeg MN** is Marginalis, **Tsetsgen MN** is Loranthus, **Uvul MN** is Morana, **Kharail MN** is OT Chekharda, **Yesdugeer MN** is Septemvri, **Sansar MN** is SynapseNode Orbit, **Uzegch MN** is VTF Viewer, **Toli Bichig MN** is Erya Mincho. **Ur Sans MN** is LINE Seed JP, renamed because LINE is a company trademark. AVA MN, Selyodka MN, Boxfont Round MN, MeloType MN, Bedstead MN, Synthax MN and Lexis MN are public domain (CC0, see `LICENSE-CC0.txt`), Mondealy MN, Catseye MN and Chancery Cursive MN are under the MIT License (`LICENSE-MIT.txt`) and Kosugi Maru MN under the Apache License 2.0 (`LICENSE-Apache.txt`), like their originals. Each FONTLOG.md names the original.
+Each edition keeps the license of its original, almost always the [SIL Open Font License 1.1](https://openfontlicense.org/); see `OFL.txt` in each folder. The original copyright notices are kept, and the Mongolian additions are credited to the Font Shuugch project. Some originals declare a Reserved Font Name that modified versions may not use, so their editions are renamed: **Orangerie MN** is Oranienbaum, **Tuul One MN** is Russo One (reserved: "Russo"), **Alto Sans MN** is Tenor Sans ("Tenor", "Tenor Sans"), **Plain One MN** is Prosto One ("Prosto", "Prosto One") **Selenge Sans MN** is Sansation ("Sansation"), **Khuree One MN** is Stalinist One, **Bogd Display MN** is Ruslan Display, **Udur One MN** is Days One, **Bichig Script MN** is Marck Script, **Dogshin MN** is Underdog, **Kherlen Slab MN** is Kelly Slab, **Ulaan One MN** is Semyon Soviet, **Khojim MN** is Some Time Later, **Kharankhui MN** is Through The Black, **Mogoi MN** is Ouroboros, **Shivnee MN** is Le Murmure and **Shugam MN** is Grotesk, **Khurts MN** is Sacco, **Baatar MN** is Fyodor, **Nariin MN** is Marapfhont, **Erdene MN** is Indira K, **Salkhi MN** is Certege, **Ineemseg Sans MN** is Smiley Sans, **Temdeglel MN** is Tedeev, **Zakhia MN** is Pirogov, **Bichmel MN** is TT2020 Style B, **Zurag MN** is GOSTRUS Type A, **Tsegen MN** is 5by7, **Talst MN** is Hooskai Chamfered Square, **Tovch MN** is Pusto Pin, **Barilga MN** is Baumans, **Khosgar MN** is Ambidexter, **Nimgen MN** is Znikomit No25, **Khaan MN** is Constantine, **Khatan MN** is Elisabethische, **Devter MN** is Ledger, **Tamga MN** is GNUTypewriter, **Zuulun MN** is ChillRoundM, **Urgun MN** is PROBE_10PX, **Nerguii MN** is Anonymous Pro, **Toirog MN** is Omnibus, **Shine MN** is Neocyr, **Nom MN** is Theano ModernC, **Gerel MN** is Luculent, **Oin MN** is mononoki, **Khuren MN** is Crimson, **Manan MN** is Mga, **Utas MN** is Armata, **Tushaal MN** is Anka/Coder, **Uildver MN** is PTF Neue Soviet, **Davalgaa MN** is DouyinSans, **Tomyo MN** is STIX Two Text, **Nariin Bichmel MN** is TT2020 Style D, **Domog MN** is Pelagiad, **Shakhuu MN** is Outward, **Televiz MN** is TDAText, **Temdeg MN** is Marginalis, **Tsetsgen MN** is Loranthus, **Uvul MN** is Morana, **Kharail MN** is OT Chekharda, **Yesdugeer MN** is Septemvri, **Sansar MN** is SynapseNode Orbit, **Uzegch MN** is VTF Viewer, **Toli Bichig MN** is Erya Mincho, **Shil MN** is okolaks, **Gan MN** is okolaksMetalik, **Shuvuu MN** is FoglihtenNo06, **Khar Shuvuu MN** is FoglihtenBlackPcs, **Khulan MN** is Gputeks, **Namar MN** is Resagokr, **Ugalz MN** is ZnikomitNo24, **Khoyor Utas MN** is ZnikomitNo25, **Bukh MN** is Yokawerad, **Chuluu MN** is Mikodacs. **Ur Sans MN** is LINE Seed JP, renamed because LINE is a company trademark. AVA MN, Selyodka MN, Boxfont Round MN, MeloType MN, Bedstead MN, Synthax MN and Lexis MN are public domain (CC0, see `LICENSE-CC0.txt`), Mondealy MN, Catseye MN and Chancery Cursive MN are under the MIT License (`LICENSE-MIT.txt`) and Kosugi Maru MN under the Apache License 2.0 (`LICENSE-Apache.txt`), like their originals. Each FONTLOG.md names the original.
 
 These editions are not made or endorsed by the original designers. Mongolian support is offered back to each original project, so future official versions may include it.
 

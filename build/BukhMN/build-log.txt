@@ -1,0 +1,26 @@
+source: sources/yokawerad/Yokawerad.ttf (v0.790, 686 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 279, x=423, down to y=-231
+    uni04AF @ default: {'stem_width': 278.9, 'stem_x': 423.2, 'descender': -231}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 54.5 (= 0.78 x crossbar 70), angle 20 deg, x 196..804 (62% of the crossbar), centre lines cross the stem axis at y=218.4 and y=403.9; white gaps baseline/between/crossbar = (79.6, 127.4, 111.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (340, 660), 'T_crossbar': (655, 725), 'stroke_thickness': 54.5, 'thickness_ratio': 0.78, 'stroke_vertical': 58.0, 'rise': 221.6, 'angle': 20, 'stroke_x': (196, 804), 'protrusion': 144.4, 'lower_centre_y': 218.4, 'upper_centre_y': 403.9, 'gaps': (79.6, 127.4, 111.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/29 look-alike pairs kern alike (Y+A -112 vs Y+afii10017 0; A+Y -81 vs afii10017+Y 0; Y+O -21 vs Y+afii10032 0)); mode auto
+kern: uni04AE as 1st glyph cloned from afii10037 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from afii10085 (1 pair records/class rows)
+kern: uni04AE as 2nd glyph cloned from afii10037 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from afii10085 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 37 explicit pairs in a new first subtable of lookup 2
+kern: uni04AE look-alike pairs from Y: 23 explicit pairs in a new first subtable of lookup 3
+kern: uni20AE+four capped: T+four -> per-master values [-26]
+kern: uni20AE digit/punctuation pairs from T: 23 explicit pairs in a new first subtable of lookup 2
+mark: uni04AE base anchors cloned from Y (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+name 0: 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge' -> 'Created by gluk (gluksza@wp.pl | www.glukfonts.pl) with FontForge. Mongolian additions (U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Yokawerad' -> 'Bukh MN'
+name 3: 'FontForge : Yokawerad : 23-1-2012' -> 'FontForge : Yokawerad : 23-1-2012;MN0.1'
+name 4: 'Yokawerad' -> 'Bukh MN'
+name 5: 'Version 0.79 ' -> 'Version 0.79;MN 0.1'
+name 6: 'Yokawerad-Regular' -> 'BukhMN-Regular'
+name 13: 'Copyright (c) 2012, gluk (www.glukfonts.pl|gluksza@wp.pl),\nwith Reserved Font Name Yokawerad.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is also available with a FAQ at:\nhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\BukhMN\BukhMN-Regular.ttf

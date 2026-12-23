@@ -1,0 +1,31 @@
+source: sources/eurofurenceclassic/eurofc75.ttf (v4.000, 594 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'afii10032' + bar from afii10031 crossbar: thickness 320.0, centre y=835.0, x 217..1553 (default)
+    uni04E8 @ default: {'bar_thickness': 320.0, 'bar_center': 835.0, 'bar_x': (217, 1553)}
+uni04E9 (U+04E9): 'afii10080' + bar from afii10079 crossbar: thickness 263.6, centre y=610.0, x 217..1103 (default)
+    uni04E9 @ default: {'bar_thickness': 263.6, 'bar_center': 610.0, 'bar_x': (217, 1103)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from afii10082: width 320, x=662, down to y=-450
+    uni04AF @ default: {'stem_width': 320.0, 'stem_x': 662.0, 'descender': -450}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 249.6 (= 0.78 x crossbar 320), angle 20 deg, x 282..1038 (62% of the crossbar), centre lines cross the stem axis at y=406.3 and y=889.3; white gaps baseline/between/crossbar = (135.9, 217.4, 190.2) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (500, 820), 'T_crossbar': (1350, 1670), 'stroke_thickness': 249.6, 'thickness_ratio': 0.78, 'stroke_vertical': 265.6, 'rise': 275.3, 'angle': 20, 'stroke_x': (282, 1038), 'protrusion': 218.2, 'lower_centre_y': 406.3, 'upper_centre_y': 889.3, 'gaps': (135.9, 217.4, 190.2)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from afii10032 (1 pairs)
+kern table: uni04E9 as 2nd glyph cloned from afii10080 (2 pairs)
+kern table: uni04AE as 2nd glyph cloned from afii10037 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from afii10085 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from afii10032 (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from afii10080 (1 pairs)
+kern table: uni04AE as 1st glyph cloned from afii10037 (0 pairs)
+kern table: uni04AF as 1st glyph cloned from afii10085 (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 5 pairs
+name 0: 'eurofurence © 1995..2000 tobias b köhler unci@tigerden.com' -> 'eurofurence © 1995..2000 tobias b köhler unci@tigerden.com. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'eurofurence classic' -> 'Eurofurence Classic MN'
+name 3: 'unci eurofurence classic bold' -> 'unci eurofurence classic bold;MN0.1'
+name 4: 'eurofurence classic' -> 'Eurofurence Classic MN'
+name 5: '4.0 2000-03-28' -> 'Version 4.000;MN 0.1'
+name 6: 'eurofurenceclassic-Regular' -> 'EurofurenceClassicMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\EurofurenceClassicMN\EurofurenceClassicMN-Regular.ttf
