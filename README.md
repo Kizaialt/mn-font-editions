@@ -1,8 +1,8 @@
 # Монгол хувилбар фонтууд · Mongolian font editions
 
-Нээлттэй лицензтэй 393 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
+Нээлттэй лицензтэй 405 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
 
-393 open-licensed fonts (SIL OFL, eleven CC0, three MIT, six Apache, five BSD, two Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
+405 open-licensed fonts (SIL OFL, eleven CC0, three MIT, six Apache, five BSD, two Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
 
 Part of [MonFont](https://monfont.space), where you can preview every edition.
 
@@ -48,6 +48,8 @@ Part of [MonFont](https://monfont.space), where you can preview every edition.
 
 ![Twentieth batch: 18 more, with a connected script, letters of bamboo, a very fat poster face and classic Korean typewriter and pixel fonts](proofs/batch20-contact.png)
 
+![Twenty-first batch: 12 Korean school and shop fonts: handwriting, marker, a certificate serif, high contrast, and a puzzle outline](proofs/batch21-contact.png)
+
 ![Twenty-fourth batch: 16 display fonts and hands with Denis Ignatov's Cyrillic: dripping horror letters, half-black art deco, speckled ink, a wild brush and letters made of lines](proofs/batch24-contact.png)
 
 ## Download · Татах
@@ -76,6 +78,8 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Baatar MN** | [Fyodor](https://fontlibrary.org/en/font/fyodor) by Chris M. Hughes | 1 static | roman |
 | **Baavgai MN** | [Aurach Heavy](https://www.peter-wiegel.de/Fonts/Aurach_Tri.zip) by Peter Wiegel | 1 static | roman |
 | **Bagvaakhai MN** | [Swei Bat Sans](https://github.com/max32002/swei-bat-sans) by Max Yao (max32002) | 1 static | roman |
+| **Baigali MN** | [Hakgyoansim Jayeon](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202508260000000000003) by TOGETHERGROUP, KERIS | 1 static | roman |
+| **Balchir MN** | [Hakgyoansim Ggooreogi](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202301120000000000004) by YoonDesign Inc., KERIS | 1 static | roman |
 | **Bamboo Gothic MN** | [Bamboo Gothic](https://fontforge.org/archive/sfds/) by George Williams | 1 static | roman |
 | **Banana Brick MN** | [Banana Brick](https://fontlibrary.org/en/font/banana-brick) by artmaker | 1 static | roman |
 | **Barilga MN** | [Baumans](https://github.com/cyrealtype/Baumans-Cyrillic) by Henadij Zarechnjuk (Cyreal) | 1 static | roman |
@@ -150,6 +154,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Eurofurence Classic MN** | [eurofurence classic](https://packages.debian.org/sid/fonts-eurofurence) by Tobias B. Köhler | 1 static | roman |
 | **Eurofurence MN** | [eurofurence](https://packages.debian.org/sid/fonts-eurofurence) by Tobias B. Köhler | 1 static | roman |
 | **Ever MN** | [Swei Devil Sans](https://github.com/max32002/swei-devil-sans) by Max Yao (max32002) | 1 static | roman |
+| **Evluuleg Khuree MN** | [Hakgyoansim Puzzle Outline](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000010) by Jihoon Park, Heumm Design, KERIS | 1 static | roman |
 | **Ezarion MN** | [Ezarion](https://fontlibrary.org/en/font/ezarion) by Natanael Gama | 1 static | roman |
 | **Ezerovo Bold MN** | [Ezerovo Bold](https://github.com/StefanPeev/Ezerovo) by Stefan Peev | 1 static | roman |
 | **Ezerovo MN** | [Ezerovo](https://github.com/StefanPeev/Ezerovo) by Stefan Peev | 1 static | roman |
@@ -222,6 +227,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Khot MN** | [Leutkirch Sans](https://github.com/probonopd/font-leutkirch) by probonopd, Seoul Metropolitan Government | 1 static | roman |
 | **Khoyor Utas MN** | [ZnikomitNo25](https://www.glukfonts.pl/font.php?font=ZnikomitNo25) by gluk | 1 static | roman |
 | **Khulan MN** | [Gputeks](https://www.glukfonts.pl/font.php?font=Gputeks) by gluk | 1 static | roman |
+| **Khuls MN** | [Hakgyoansim Susukkang](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202508260000000000007) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Khund Suuri MN** | [Fundamental Brigade Schwer](https://www.peter-wiegel.de/Fonts/FundamentalBrigade.zip) by Peter Wiegel | 1 static | roman |
 | **Khurd Gerel MN** | [Rueck Licht](https://www.peter-wiegel.de/Fonts/RuEck.zip) by Peter Wiegel | 1 static | roman |
 | **Khurd MN** | [Rueck](https://www.peter-wiegel.de/Fonts/RuEck.zip) by Peter Wiegel | 1 static | roman |
@@ -231,6 +237,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Khurma MN** | [ChangwonDangamAsac](https://github.com/fonts-archive/ChangwonDangamAsac) by Choi Chi-young, Lee Youngbeen, Kim Jungjin, Yoon Jihee, Han Dohee, Changwon City | 1 static | roman |
 | **Khurts MN** | [Sacco](https://fontlibrary.org/en/font/sacco) by Chris M. Hughes | 1 static | roman |
 | **Khuus MN** | [Baltic Bubbles](https://www.peter-wiegel.de/Fonts/Baltic_Fonts.zip) by Peter Wiegel | 1 static | roman |
+| **Khuvaari MN** | [Hakgyoansim Siganpyo](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202508260000000000006) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Kiloji MN** | [kiloji](https://packages.debian.org/sid/fonts-kiloji) by kironono | 1 static | roman |
 | **Kiwi Maru MN** | [Kiwi Maru](https://fonts.google.com/specimen/Kiwi+Maru) by Hiroki-Chan | 1 static | roman |
 | **KJV1611 MN** | [KJV1611](https://fontlibrary.org/en/font/kjv-1611) by Fredrick R. Brennan | 1 static | roman |
@@ -253,6 +260,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Lexis MN** | [Lexis](https://github.com/damianvila/font-lexis) by Damian Vila | 1 static | roman |
 | **Libre Caslon Condensed MN** | [Libre Caslon Cyrillic Condensed](https://github.com/alexburba/Libre-Caslon-Cyrillic) by Impallari Type, Alexey Burba | 1 static | roman |
 | **Libre Caslon Text MN** | [Libre Caslon Text Cyrillic](https://github.com/alexburba/Libre-Caslon-Cyrillic) by Impallari Type, Alexey Burba | 1 static | roman |
+| **Limbe MN** | [Hakgyoansim Ocarina](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202510270000000000006) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Linetoline MN** | [Linetoline](https://mutno.me/fonts) by Denis Ignatov | 1 static | roman |
 | **Lisa la Grande MN** | [Lisa la Grande](https://github.com/GSemenenkov/lisa-la-grande) by Grigoriy Semenenkov, Crystal Kluge | 1 static | roman |
 | **Liter MN** | [Liter](https://fonts.google.com/specimen/Liter) by Anton Skugarov, Alexandr Ivanin | 1 static | roman |
@@ -276,6 +284,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Naiz MN** | [Matias One](https://github.com/jovannylemonad/Matias-One) by Vitaliy Tsygankov, Jovanny Lemonad | 1 static | roman |
 | **Namar MN** | [Resagokr](https://www.glukfonts.pl/font.php?font=Resagokr) by gluk | 1 static | roman |
 | **Nambli MN** | [Nambli](https://github.com/Tor-Production/nambli-font) by Yurii Tor | 1 static | roman |
+| **Namuun MN** | [Hakgyoansim Mindeulleholssi](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202509240000000000003) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Nariin Bichmel MN** | [TT2020 Style D](https://github.com/ctrlcctrlv/TT2020) by Fredrick Brennan | 1 static | roman |
 | **Nariin MN** | [Marapfhont](https://fontlibrary.org/en/font/marapfhont) by Tim Larson | 1 static | roman |
 | **Nerguii MN** | [Anonymous Pro](https://fonts.google.com/specimen/Anonymous+Pro) by Mark Simonson | 1 static | roman |
@@ -329,9 +338,11 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Selyodka MN** | [Selyodka](https://github.com/pelmeniboiler/selyodka) by Wendy | 1 static | roman |
 | **Seymour One MN** | [Seymour One](https://fonts.google.com/specimen/Seymour+One) by Vernon Adams | 1 static | roman |
 | **Shafarik MN** | [Shafarik](https://fonts.google.com/specimen/Shafarik) by Aleksandr Andreev | 1 static | roman |
+| **Shagnal MN** | [Hakgyoansim Sangjang](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202509240000000000004) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Shakhuu MN** | [Outward](https://github.com/raoulaudouin/outward) by Raoul Audouin | 1 static | roman |
 | **Shalymenov Block MN** | [Shalymenov Block](https://github.com/alexander-shalymenov/shalymenov-block) by Alexander Shalymenov | 1 static | roman |
 | **ShanWeiZhouHei 16 MN** | [ShanWeiZhouHei 16](https://github.com/yzdnn/ShanWeiZhouHei-16) by yzdnn, Keitarou Hiraki | 1 static | roman |
+| **Shidet MN** | [Cafe24 Supermagic](https://fonts.cafe24.com/) by thkim & hmlim, Cafe24 | 1 static | roman |
 | **Shil MN** | [okolaks](https://www.glukfonts.pl/font.php?font=okolaks) by gluk | 1 static | roman |
 | **Shine MN** | [Neocyr](https://fontlibrary.org/en/font/neocyr) by Viktar Palstsiuk | 1 static | roman |
 | **Shine Tsag MN** | [CAT Neuzeit](https://www.peter-wiegel.de/Fonts/CATNeuzeit.zip) by Peter Wiegel | 1 static | roman |
@@ -407,6 +418,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Unifur MN** | [unifur](https://packages.debian.org/sid/fonts-eurofurence) by Tobias B. Köhler | 1 static | roman |
 | **UoqMunThenKhung MN** | [UoqMunThenKhung](https://fonts.google.com/specimen/UoqMunThenKhung) by Moonlit Owen, Font-Kai | 1 static | roman |
 | **Ur Sans MN** | [LINE Seed JP](https://fonts.google.com/specimen/LINE+Seed+JP) by LY Corporation, RixFont, Fontworks | 1 static | roman |
+| **Uraldaan MN** | [Hakgyoansim Yieodalligi](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202509240000000000007) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Urgun MN** | [PROBE_10PX](https://fontlibrary.org/en/font/probe-10px-otf-bold) by Andrew Sigurow | 1 static | roman |
 | **Utas MN** | [Armata](https://fontlibrary.org/en/font/armata) by Jasper | 1 static | roman |
 | **Uudam MN** | [Nathan Expandet](https://www.peter-wiegel.de/Fonts/Nathan.zip) by Peter Wiegel | 1 static | roman |
@@ -433,7 +445,9 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Zakhia MN** | [Pirogov](https://github.com/silentbay/Pirogov) by AR | 1 static | roman |
 | **Zambaga MN** | [Magnolia Script](http://jovanny.ru/) by Tanya Cherkiz, Jovanny Lemonad | 1 static | roman |
 | **Zamch MN** | [Hitchhike One](https://github.com/jovannylemonad/Hitchhike-One) by Annastasia Samsonova, Jovanny Lemonad | 1 static | roman |
+| **Zarlal MN** | [Hakgyoansim Allimjang](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000007) by Yehyeong Lee, Heumm Design, KERIS | 1 static | roman |
 | **Zavod MN** | [Sowjetschablone](https://www.peter-wiegel.de/Fonts/Sowjetschablone.zip) by Peter Wiegel | 1 static | roman |
+| **Zavsarlaga MN** | [Hakgyoansim Jayusigan](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202508260000000000004) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Zen Antique MN** | [Zen Antique](https://fonts.google.com/specimen/Zen+Antique) by Yoshimichi Ohira | 1 static | roman |
 | **Zen Antique Soft MN** | [Zen Antique Soft](https://fonts.google.com/specimen/Zen+Antique+Soft) by Yoshimichi Ohira | 1 static | roman |
 | **Zen Kaku Gothic MN** | [Zen Kaku Gothic New](https://fonts.google.com/specimen/Zen+Kaku+Gothic+New) by Yoshimichi Ohira | 1 static | roman |

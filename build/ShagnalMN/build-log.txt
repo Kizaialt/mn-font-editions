@@ -1,0 +1,32 @@
+source: sources/sangjang/sangjang.ttf (v1.000, 12637 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 61.0, centre y=348.0, x 94..604 (default)
+    uni04E8 @ default: {'bar_thickness': 61.0, 'bar_center': 348.0, 'bar_x': (94, 604)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 61.0, centre y=233.0, x 86..410 (default)
+    uni04E9 @ default: {'bar_thickness': 61.0, 'bar_center': 233.0, 'bar_x': (86, 410)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 54.1 (= 0.78 x crossbar 69), angle 20 deg, x 122..471 (62% of the crossbar), centre lines cross the stem axis at y=188.3 and y=399.8; white gaps baseline/between/crossbar = (96.1, 153.8, 134.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (242, 351), 'T_crossbar': (627, 696), 'stroke_thickness': 54.1, 'thickness_ratio': 0.78, 'stroke_vertical': 57.6, 'rise': 126.8, 'angle': 20, 'stroke_x': (122, 471), 'protrusion': 119.6, 'lower_centre_y': 188.3, 'upper_centre_y': 399.8, 'gaps': (96.1, 153.8, 134.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/11 look-alike pairs kern alike (Y+A -130 vs Y+uni0410 0; A+Y -130 vs uni0410+Y 0; Y+O -70 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 17 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 2 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Sangjang' -> 'Shagnal MN'
+name 3: 'Hakgyoansim Sangjang R' -> 'Hakgyoansim Sangjang R;MN0.1'
+name 4: 'Hakgyoansim Sangjang' -> 'Shagnal MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimSangjang-Regular' -> 'ShagnalMN-Regular'
+saved build\ShagnalMN\ShagnalMN-Regular.ttf

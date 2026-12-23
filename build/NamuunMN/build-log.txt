@@ -1,0 +1,32 @@
+source: sources/mindeulle/mindeulle.ttf (v1.000, 12637 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.1068; using 0.1068
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 68.8, centre y=223.0, x 86..379 (default)
+    uni04E8 @ default: {'bar_thickness': 68.8, 'bar_center': 223.0, 'bar_x': (86, 379)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 62.7, centre y=172.2, x 71..253 (default)
+    uni04E9 @ default: {'bar_thickness': 62.7, 'bar_center': 172.2, 'bar_x': (71, 253)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 70, x=151, down to y=-138
+    uni04AF @ default: {'stem_width': 69.9, 'stem_x': 151.5, 'descender': -138}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 52.0 (= 0.79 x crossbar 66), angle 20 deg, x 66..327 (62% of the crossbar), centre lines cross the stem axis at y=87.2 and y=238.5; white gaps baseline/between/crossbar = (60.0, 96.0, 84.0) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (162, 231), 'T_crossbar': (398, 464), 'stroke_thickness': 52.0, 'thickness_ratio': 0.78, 'stroke_vertical': 55.3, 'rise': 94.9, 'angle': 20, 'stroke_x': (66, 327), 'protrusion': 96.2, 'lower_centre_y': 87.2, 'upper_centre_y': 238.5, 'gaps': (60.0, 96.0, 84.0)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Mindeulleholssi' -> 'Namuun MN'
+name 3: 'Hakgyoansim Mindeulleholssi R' -> 'Hakgyoansim Mindeulleholssi R;MN0.1'
+name 4: 'Hakgyoansim Mindeulleholssi' -> 'Namuun MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimMindeulleholssi-Regular' -> 'NamuunMN-Regular'
+saved build\NamuunMN\NamuunMN-Regular.ttf

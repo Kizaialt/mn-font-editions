@@ -1,0 +1,19 @@
+source: sources/yieodalligi/yieodalligi.ttf (v1.000, 12637 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 54.0, centre y=284.0, x 78..418 (default)
+    uni04E8 @ default: {'bar_thickness': 54.0, 'bar_center': 284.0, 'bar_x': (78, 418)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 54.0, centre y=152.0, x 73..375 (default)
+    uni04E9 @ default: {'bar_thickness': 54.0, 'bar_center': 152.0, 'bar_x': (73, 375)}
+uni04AE (U+04AE): put together from 1 parts
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 45, x=197, down to y=-104
+    uni04AF @ default: {'stem_width': 45.0, 'stem_x': 196.7, 'descender': -104}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 42.1 (= 0.78 x crossbar 54), angle 20 deg, x 98..319 (62% of the crossbar), centre lines cross the stem axis at y=147.3 and y=331.0; white gaps baseline/between/crossbar = (86.8, 138.8, 121.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (186, 231), 'T_crossbar': (515, 569), 'stroke_thickness': 42.1, 'thickness_ratio': 0.78, 'stroke_vertical': 44.8, 'rise': 80.3, 'angle': 20, 'stroke_x': (98, 319), 'protrusion': 87.9, 'lower_centre_y': 147.3, 'upper_centre_y': 331.0, 'gaps': (86.8, 138.8, 121.5)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Yieodalligi' -> 'Uraldaan MN'
+name 3: 'Hakgyoansim Yieodalligi L' -> 'Hakgyoansim Yieodalligi L;MN0.1'
+name 4: 'Hakgyoansim Yieodalligi' -> 'Uraldaan MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimYieodalligi-Regular' -> 'UraldaanMN-Regular'
+saved build\UraldaanMN\UraldaanMN-Regular.ttf

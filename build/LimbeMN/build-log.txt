@@ -1,0 +1,18 @@
+source: sources/ocarina/ocarina.ttf (v1.000, 12637 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 77.0, centre y=405.0, x 108..648 (default)
+    uni04E8 @ default: {'bar_thickness': 77.0, 'bar_center': 405.0, 'bar_x': (108, 648)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 74.0, centre y=204.0, x 101..492 (default)
+    uni04E9 @ default: {'bar_thickness': 74.0, 'bar_center': 204.0, 'bar_x': (101, 492)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 60.5 (= 0.78 x crossbar 78), angle 20 deg, x 120..480 (62% of the crossbar), centre lines cross the stem axis at y=202.7 and y=479.7; white gaps baseline/between/crossbar = (132.9, 212.7, 186.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (246, 353), 'T_crossbar': (763, 841), 'stroke_thickness': 60.5, 'thickness_ratio': 0.78, 'stroke_vertical': 64.3, 'rise': 131.1, 'angle': 20, 'stroke_x': (120, 480), 'protrusion': 126.7, 'lower_centre_y': 202.7, 'upper_centre_y': 479.7, 'gaps': (132.9, 212.7, 186.1)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Ocarina' -> 'Limbe MN'
+name 3: 'Hakgyoansim Ocarina R' -> 'Hakgyoansim Ocarina R;MN0.1'
+name 4: 'Hakgyoansim Ocarina' -> 'Limbe MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimOcarina-Regular' -> 'LimbeMN-Regular'
+saved build\LimbeMN\LimbeMN-Regular.ttf

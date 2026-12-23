@@ -1,0 +1,31 @@
+source: sources/jayusigan/jayusigan.ttf (v1.000, 12713 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 68.0, centre y=350.0, x 79..549 (default)
+    uni04E8 @ default: {'bar_thickness': 68.0, 'bar_center': 350.0, 'bar_x': (79, 549)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 71.0, centre y=207.0, x 76..382 (default)
+    uni04E9 @ default: {'bar_thickness': 71.0, 'bar_center': 207.0, 'bar_x': (76, 382)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 2 parts
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 55.4 (= 0.78 x crossbar 71), angle 20 deg, x 116..456 (62% of the crossbar), centre lines cross the stem axis at y=173.7 and y=393.2; white gaps baseline/between/crossbar = (100.4, 160.6, 140.5) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (242, 330), 'T_crossbar': (625, 696), 'stroke_thickness': 55.4, 'thickness_ratio': 0.78, 'stroke_vertical': 58.9, 'rise': 123.7, 'angle': 20, 'stroke_x': (116, 456), 'protrusion': 125.9, 'lower_centre_y': 173.7, 'upper_centre_y': 393.2, 'gaps': (100.4, 160.6, 140.5)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/7 look-alike pairs kern alike (A+Y -60 vs uni0410+Y 0; Y+a -80 vs Y+uni0430 0; Y+e -80 vs Y+uni0435 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 9 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Jayusigan' -> 'Zavsarlaga MN'
+name 3: 'Hakgyoansim Jayusigan R' -> 'Hakgyoansim Jayusigan R;MN0.1'
+name 4: 'Hakgyoansim Jayusigan' -> 'Zavsarlaga MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimJayusigan-Regular' -> 'ZavsarlagaMN-Regular'
+saved build\ZavsarlagaMN\ZavsarlagaMN-Regular.ttf

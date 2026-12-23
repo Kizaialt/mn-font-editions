@@ -1,0 +1,20 @@
+source: sources/ggooreogi/ggooreogi-prop.ttf (v1.000, 12623 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I -0.0314; using -0.0314
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 76.0, centre y=330.0, x 91..547 (default)
+    uni04E8 @ default: {'bar_thickness': 76.0, 'bar_center': 330.0, 'bar_x': (91, 547)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 75.8, centre y=209.8, x 88..381 (default)
+    uni04E9 @ default: {'bar_thickness': 75.8, 'bar_center': 209.8, 'bar_x': (88, 381)}
+uni04AE (U+04AE): composite of 'uni0059' (offset 0,0)
+uni04AF (U+04AF): 'uni0076' merged with a straight stem (union) from uni0440: width 76, x=230, down to y=-135
+    uni04AF @ default: {'stem_width': 76.1, 'stem_x': 229.7, 'descender': -135}
+uni20AE (U+20AE): 'uni0054' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 53.8 (= 0.78 x crossbar 69), angle 20 deg, x 150..523 (62% of the crossbar), centre lines cross the stem axis at y=175.2 and y=342.7; white gaps baseline/between/crossbar = (68.9, 110.2, 96.4) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (303, 370), 'T_crossbar': (536, 605), 'stroke_thickness': 53.8, 'thickness_ratio': 0.78, 'stroke_vertical': 57.3, 'rise': 135.6, 'angle': 20, 'stroke_x': (150, 523), 'protrusion': 152.4, 'lower_centre_y': 175.2, 'upper_centre_y': 342.7, 'gaps': (68.9, 110.2, 96.4)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright © KERIS. All rights reserved.' -> 'Copyright © KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Ggooreogi' -> 'Balchir MN'
+name 3: '1.000;YDI ;HakgyoansimGgooreogiR' -> '1.000;MN0.2;YDI ;BalchirMNR'
+name 4: 'Hakgyoansim Ggooreogi' -> 'Balchir MN'
+name 5: 'Version 1.000;Build 20230309' -> 'Version 1.000;MN 0.2'
+name 6: 'HakgyoansimGgooreogi-Regular' -> 'BalchirMN-Regular'
+saved build\BalchirMN\BalchirMN-Regular.ttf

@@ -1,0 +1,19 @@
+source: sources/susukkang/susukkang.ttf (v1.000, 12714 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 66.1, centre y=328.5, x 61..609 (default)
+    uni04E8 @ default: {'bar_thickness': 66.1, 'bar_center': 328.5, 'bar_x': (61, 609)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 66.6, centre y=225.0, x 55..376 (default)
+    uni04E9 @ default: {'bar_thickness': 66.6, 'bar_center': 225.0, 'bar_x': (55, 376)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 66, x=208, down to y=-120
+    uni04AF @ default: {'stem_width': 65.7, 'stem_x': 208.1, 'descender': -120}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 51.9 (= 0.77 x crossbar 67), angle 20 deg, x 127..414 (62% of the crossbar), centre lines cross the stem axis at y=177.1 and y=357.6; white gaps baseline/between/crossbar = (78.3, 125.2, 109.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (237, 304), 'T_crossbar': (547, 614), 'stroke_thickness': 51.9, 'thickness_ratio': 0.78, 'stroke_vertical': 55.2, 'rise': 104.5, 'angle': 20, 'stroke_x': (127, 414), 'protrusion': 110.0, 'lower_centre_y': 177.1, 'upper_centre_y': 357.6, 'gaps': (78.3, 125.2, 109.6)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Susukkang' -> 'Khuls MN'
+name 3: 'Hakgyoansim Susukkang L' -> 'Hakgyoansim Susukkang L;MN0.1'
+name 4: 'Hakgyoansim Susukkang' -> 'Khuls MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimSusukkang-Regular' -> 'KhulsMN-Regular'
+saved build\KhulsMN\KhulsMN-Regular.ttf
