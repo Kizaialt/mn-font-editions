@@ -1,3 +1,5 @@
+Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic). Maruko Gothic: MaxYao (max32002). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
