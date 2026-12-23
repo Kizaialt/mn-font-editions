@@ -1,0 +1,34 @@
+source: sources/funeversans/FuneverSansDisplay-Regular.ttf (v0.007, 826 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 69.0, centre y=350.0, x 82..689 (default)
+    uni04E8 @ default: {'bar_thickness': 69.0, 'bar_center': 350.0, 'bar_x': (82, 689)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 69.0, centre y=250.0, x 82..494 (default)
+    uni04E9 @ default: {'bar_thickness': 69.0, 'bar_center': 250.0, 'bar_x': (82, 494)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 88, x=308, down to y=-230
+    uni04AF @ default: {'stem_width': 88.0, 'stem_x': 308.5, 'descender': -230}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 53.8 (= 0.78 x crossbar 69), angle 20 deg, x 157..555 (62% of the crossbar), centre lines cross the stem axis at y=193.9 and y=399.9; white gaps baseline/between/crossbar = (93.0, 148.7, 130.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (312, 400), 'T_crossbar': (631, 700), 'stroke_thickness': 53.8, 'thickness_ratio': 0.78, 'stroke_vertical': 57.3, 'rise': 144.6, 'angle': 20, 'stroke_x': (157, 555), 'protrusion': 154.7, 'lower_centre_y': 193.9, 'upper_centre_y': 399.9, 'gaps': (93.0, 148.7, 130.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = True (5/5 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (2 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (2 pair records/classes)
+kern: uni20AE digit/punctuation pairs from T: 1 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from T: 1 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright © AlloyDome. 2023. All Rights Reserved' -> 'Copyright © AlloyDome. 2023. All Rights Reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Funever Sans Display' -> 'Funever Sans Display MN'
+name 3: 'Funever Sans Display Thin:Version 0.6' -> 'Funever Sans Display Thin:Version 0.6;MN0.1'
+name 4: 'Funever Sans Display' -> 'Funever Sans Display MN'
+name 5: 'Version 0.7; August 20, 2023' -> 'Version 0.7;MN 0.1'
+name 6: 'FuneverSansDisplay-Regular' -> 'FuneverSansDisplayMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\FuneverSansDisplayMN\FuneverSansDisplayMN-Regular.ttf

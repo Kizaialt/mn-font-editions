@@ -1,0 +1,15 @@
+source: sources/k8x12/k8x12+.ttf (v1.000, 15807 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (100 units), 9 rows from y=900
+uni04E9 (U+04E9): set on the font's pixel grid (100 units), 6 rows from y=600
+uni04AE (U+04AE): set on the font's pixel grid (100 units), 9 rows from y=900
+uni04AF (U+04AF): set on the font's pixel grid (100 units), 7 rows from y=600
+uni20AE (U+20AE): set on the font's pixel grid (100 units), 9 rows from y=900
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (C) 2015-2021 Num Kadoma, 2022-2023 diaowinner, 2024 ItMarki' -> 'Copyright (C) 2015-2021 Num Kadoma, 2022-2023 diaowinner, 2024 ItMarki. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'k8x12+' -> 'k8x12plus MN'
+name 3: 'k8x12+:Version 1.000' -> 'k8x12plusMN:Version 1.000;MN0.1'
+name 4: 'k8x12+' -> 'k8x12plus MN'
+name 5: 'Version 1.000;October 12, 2024;FontCreator 15.0.0.2963 64-bit' -> 'Version 1.000;MN 0.1'
+name 6: 'k8x12+-Regular' -> 'k8x12plusMN-Regular'
+saved build\k8x12plusMN\k8x12plusMN-Regular.ttf

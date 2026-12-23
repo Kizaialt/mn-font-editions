@@ -1,0 +1,31 @@
+source: sources/photonicocode/Photonico-Regular.ttf (v1.800, 2543 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 140.0, centre y=650.0, x 181..1019 (default)
+    uni04E8 @ default: {'bar_thickness': 140.0, 'bar_center': 650.0, 'bar_x': (181, 1019)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 140.0, centre y=480.0, x 251..949 (default)
+    uni04E9 @ default: {'bar_thickness': 140.0, 'bar_center': 480.0, 'bar_x': (251, 949)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 140, x=600, down to y=-440
+    uni04AF @ default: {'stem_width': 140.0, 'stem_x': 600.0, 'descender': -440}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 109.2 (= 0.78 x crossbar 140), angle 20 deg, x 284..916 (62% of the crossbar), centre lines cross the stem axis at y=347.5 and y=742.7; white gaps baseline/between/crossbar = (174.4, 279.0, 244.1) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (530, 670), 'T_crossbar': (1160, 1300), 'stroke_thickness': 109.2, 'thickness_ratio': 0.78, 'stroke_vertical': 116.2, 'rise': 230.2, 'angle': 20, 'stroke_x': (284, 916), 'protrusion': 246.2, 'lower_centre_y': 347.5, 'upper_centre_y': 742.7, 'gaps': (174.4, 279.0, 244.1)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (3 subtables)
+mark: uni04E9 base anchors cloned from uni043E (3 subtables)
+mark: uni04AE base anchors cloned from Y (3 subtables)
+mark: uni04AF base anchors cloned from v (3 subtables)
+name 0: 'Copyright 2022-2027 Lu Niu (https://github.com/Photonico)' -> 'Copyright 2022-2027 Lu Niu (https://github.com/Photonico). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Photonico Code' -> 'Photonico Code MN'
+name 3: '1.8_alpha; PhotonicoCode-Regular' -> '1.8_alpha;MN0.1; PhotonicoCode-Regular'
+name 4: 'Photonico Code' -> 'Photonico Code MN'
+name 5: 'Version 1.8_alpha; ttfautohint (v1.8.4)' -> 'Version 1.8;MN 0.1'
+name 6: 'PhotonicoCode-Regular' -> 'PhotonicoCodeMN-Regular'
+saved build\PhotonicoCodeMN\PhotonicoCodeMN-Regular.ttf

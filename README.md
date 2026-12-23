@@ -1,8 +1,8 @@
 # Монгол хувилбар фонтууд · Mongolian font editions
 
-Нээлттэй лицензтэй 217 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
+Нээлттэй лицензтэй 224 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
 
-217 open-licensed fonts (SIL OFL, eight CC0, two MIT, four Apache, two BSD) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
+224 open-licensed fonts (SIL OFL, eight CC0, two MIT, four Apache, two BSD) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
 
 Part of [MonFont](https://monfont.space), where you can preview every edition.
 
@@ -29,6 +29,8 @@ Part of [MonFont](https://monfont.space), where you can preview every edition.
 ![Tenth batch: 16 more, from a Soviet poster face and a marker to Caslon](proofs/batch10-contact.png)
 
 ![Eleventh batch: 27 more, from a cracked grotesque and teletext to church books](proofs/batch11-contact.png)
+
+![Twelfth batch: 7 more, code faces and pixels](proofs/batch12-contact.png)
 
 ## Download · Татах
 
@@ -94,8 +96,10 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Ficus MN** | [Ficus](https://github.com/apshenichniy/ficus-font) by Erik Kennedy, apshenichniy | 1 static | roman |
 | **Fliege Mono MN** | [Fliege Mono](https://github.com/PavelLaptev/Fliege-mono) by Pavel Laptev | 1 static | roman |
 | **FSD Pixel MN** | [FSD Pixel](https://github.com/Mexanik95/fsd-pixel-font) by Mexanik95 | 1 static | roman |
+| **Funever Sans Display MN** | [Funever Sans Display](https://github.com/AlloyDome/Funever-Sans) by AlloyDome | 1 static | roman |
 | **Galmuri11 MN** | [Galmuri11](https://github.com/quiple/galmuri) by Lee Minseo | 1 static | roman |
 | **Galmuri9 MN** | [Galmuri9](https://github.com/quiple/galmuri) by Lee Minseo | 1 static | roman |
+| **Garamonto Code MN** | [Garamonto Code](https://github.com/rizese/garamonto-code) by Ricky Zese, EB Garamond Project | 1 static | roman |
 | **Gerel MN** | [Luculent](https://fontlibrary.org/en/font/luculent) by Andrew Kensler | 1 static | roman |
 | **Gidole MN** | [Gidole](https://github.com/googlefonts/gidole) by Andreas Larsen | 1 static | roman |
 | **Go MN** | [Go](https://fontlibrary.org/en/font/go) by Bigelow & Holmes | 1 static | roman |
@@ -114,6 +118,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Involve MN** | [Involve](https://github.com/StefanPeev/Involve) by Stefan Peev | 1 static | roman |
 | **Jost MN** | [Jost](https://github.com/indestructible-type/Jost) by Owen Earl | variable + 18 static | roman + italic |
 | **Jura MN** | [Jura](https://github.com/ossobuffo/jura) by Daniel Johnson, Cyreal | variable + 5 static | roman |
+| **k8x12plus MN** | [k8x12+](https://github.com/ItMarki/k8x12plus) by Num Kadoma, ItMarki | 1 static | roman |
 | **Kaisei Decol MN** | [Kaisei Decol](https://fonts.google.com/specimen/Kaisei+Decol) by Font-Kai | 1 static | roman |
 | **Kaisei Tokumin MN** | [Kaisei Tokumin](https://fonts.google.com/specimen/Kaisei+Tokumin) by Font-Kai | 1 static | roman |
 | **Khaan MN** | [Constantine](https://fontlibrary.org/en/font/constantine) by Dukom Design | 1 static | roman |
@@ -134,6 +139,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Kobza Mono MN** | [Kobza Mono](https://github.com/vitalii4reva/kobza-mono) by Damien Guard, Kobza Mono Authors | 1 static | roman |
 | **Kosugi Maru MN** | [Kosugi Maru](https://fonts.google.com/specimen/Kosugi+Maru) by MOTOYA | 1 static | roman |
 | **Kosugi MN** | [Kosugi](https://fonts.google.com/specimen/Kosugi) by MOTOYA | 1 static | roman |
+| **Kubet Mono MN** | [Kubet Mono](https://github.com/kubet/kubet-mono) by Vukasin Kubet | 1 static | roman |
 | **Lanze Halberd MN** | [Lanze Halberd](https://github.com/dimgrenev/lanze) by Dmitry Grenev, Rodion Ilyukhin | 1 static | roman |
 | **Lanze Pike MN** | [Lanze Pike](https://github.com/dimgrenev/lanze) by Dmitry Grenev, Rodion Ilyukhin | 1 static | roman |
 | **Lapidar Ewallee MN** | [Lapidar-Ewallee](https://github.com/Ewallee/lapidar-ewallee-font) by Ewallee | variable | roman |
@@ -163,6 +169,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Newsreader Display MN** | [Newsreader 72pt](https://github.com/alexburba/Newsreader-Cyrillic-Typeface) by Production Type, Alexey Burba | 1 static | roman |
 | **Nimgen MN** | [Znikomit No25](https://fontlibrary.org/en/font/znikomit-no25) by gluk | 1 static | roman |
 | **Nom MN** | [Theano ModernC](https://fontlibrary.org/en/font/theano-modernc) by Alexey Kryukov | 1 static | roman |
+| **Nooga Mono MN** | [Nooga Mono](https://github.com/nooga/nooga-mono) by Marcin Gasperowicz | 1 static | roman |
 | **NT Somic MN** | [NT Somic](https://github.com/nnttttyyppee/NT-Somic) by NT Somic Project | 1 static | roman |
 | **NyanBlock MN** | [NyanBlockFont](https://github.com/MCNeko-Forum/NyanBlockFont) by Meowco | 1 static | roman |
 | **Oglavie MN** | [Oglavie](https://github.com/slavonic/Oglavie) by Aleksandr Andreev | 1 static | roman |
@@ -171,8 +178,10 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Pattaya MN** | [Pattaya](https://fonts.google.com/specimen/Pattaya) by Cadson Demak | 1 static | roman |
 | **Peace Sans MN** | [Peace Sans](https://github.com/ryadovoys/peace-sans) by Sergey Ryadovoy, Jovanny Lemonad | 1 static | roman |
 | **Permanent Marker MN** | [Permanent Marker](https://github.com/maukur/PermanentMarkerCyrillic) by Font Diner, maukur | 1 static | roman |
+| **Photonico Code MN** | [Photonico Code](https://github.com/Photonico/Photonico_Code) by Lu Niu | 1 static | roman |
 | **Pix Cyrillic MN** | [Pix Cyrillic](https://github.com/lotva/pix-cyrillic) by zedseven, lotva | 1 static | roman |
 | **Pixel Code MN** | [Pixel Code](https://github.com/qwerasd205/PixelCode) by Qwerasd | 1 static | roman |
+| **Pixel Ultima MN** | [Pixel Ultima](https://github.com/DeeJayLSP/pixel-ultima-font) by Douglas Leão | 1 static | roman |
 | **Pixelify Sans MN** | [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans) by Stefie Justprince | 1 static | roman |
 | **Plain One MN** | [Prosto One](https://github.com/googlefonts/googlefontdirectory-hg) by Jovanny Lemonad, Pavel Emelyanov | 1 static | roman |
 | **Pochaevsk MN** | [Pochaevsk](https://fonts.google.com/specimen/Pochaevsk) by Aleksandr Andreev | 1 static | roman |

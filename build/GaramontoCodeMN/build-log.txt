@@ -1,0 +1,31 @@
+source: sources/garamontocode/GaramontoCode.ttf (v1.000, 1666 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'Ocyrillic' + bar from Encyrillic crossbar: thickness 44.0, centre y=325.0, x 60..490 (default)
+    uni04E8 @ default: {'bar_thickness': 44.0, 'bar_center': 325.0, 'bar_x': (60, 490)}
+uni04E9 (U+04E9): 'ocyrillic' + bar from encyrillic crossbar: thickness 33.0, centre y=200.0, x 104..445 (default)
+    uni04E9 @ default: {'bar_thickness': 33.0, 'bar_center': 200.0, 'bar_x': (104, 445)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from ercyrillic: width 70, x=272, down to y=-285
+    uni04AF @ default: {'stem_width': 70.0, 'stem_x': 272.0, 'descender': -285}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 32.2 (= 0.79 x crossbar 41), angle 20 deg, x 113..445 (62% of the crossbar), centre lines cross the stem axis at y=178.9 and y=381.8; white gaps baseline/between/crossbar = (105.4, 168.6, 147.6) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (232, 326), 'T_crossbar': (607, 648), 'stroke_thickness': 32.2, 'thickness_ratio': 0.78, 'stroke_vertical': 34.3, 'rise': 120.7, 'angle': 20, 'stroke_x': (113, 445), 'protrusion': 118.8, 'lower_centre_y': 178.9, 'upper_centre_y': 381.8, 'gaps': (105.4, 168.6, 147.6)}
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/0 look-alike pairs kern alike ()); mode auto
+kern: uni04E8 as 1st glyph cloned from Ocyrillic (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from ocyrillic (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Ucyrillic (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from ucyrillic (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from Ocyrillic (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from ocyrillic (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Ucyrillic (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from ucyrillic (0 pair records/classes)
+mark: uni04E8 base anchors cloned from Ocyrillic (0 subtables)
+mark: uni04E9 base anchors cloned from ocyrillic (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: '2026 Ricky Zese' -> '2026 Ricky Zese. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Garamonto Code' -> 'Garamonto Code MN'
+name 3: '1.000;NONE;GaramontoCode' -> '1.000;MN0.1;NONE;GaramontoCodeMN'
+name 4: 'Garamonto Code' -> 'Garamonto Code MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'GaramontoCode-Regular' -> 'GaramontoCodeMN-Regular'
+saved build\GaramontoCodeMN\GaramontoCodeMN-Regular.ttf
