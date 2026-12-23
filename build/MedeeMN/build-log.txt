@@ -1,0 +1,34 @@
+source: sources/posterb/Hakgyoansim_PosterB.ttf (v1.000, 12642 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 183.6, centre y=373.5, x 158..666 (default)
+    uni04E8 @ default: {'bar_thickness': 183.6, 'bar_center': 373.5, 'bar_x': (158, 666)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 101.3, centre y=266.0, x 140..508 (default)
+    uni04E9 @ default: {'bar_thickness': 101.3, 'bar_center': 266.0, 'bar_x': (140, 508)}
+uni04AE (U+04AE): composite of 'cid58' (offset 0,0)
+uni04AF (U+04AF): 'cid87' merged with a straight stem (union) from uni0440: width 206, x=289, down to y=-227
+    uni04AF @ default: {'stem_width': 206.0, 'stem_x': 288.6, 'descender': -227}
+uni20AE (U+20AE): put together from 3 parts on 'cid53'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/8 look-alike pairs kern alike (cid58+cid34 -101 vs cid58+uni0410 0; cid34+cid58 -81 vs uni0410+cid58 0; cid58+cid48 -20 vs cid58+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from cid58: 1 explicit pairs in a new first subtable of lookup 0
+kern: uni04AE look-alike pairs from cid58: 13 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from cid53: 8 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from cid53: 14 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from cid58 (0 subtables)
+mark: uni04AF base anchors cloned from cid87 (0 subtables)
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Poster' -> 'Medee MN'
+name 3: 'Hakgyoansim Poster B' -> 'Hakgyoansim Poster B;MN0.1'
+name 4: 'Hakgyoansim Poster' -> 'Medee MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimPoster-Regular' -> 'MedeeMN-Regular'
+saved build\MedeeMN\MedeeMN-Regular.ttf

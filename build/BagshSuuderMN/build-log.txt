@@ -1,0 +1,15 @@
+source: sources/keduline/KERISKEDU_Line.ttf (v1.000, 12268 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'mn.O' (offset 0,0)
+uni04E9 (U+04E9): composite of 'mn.o' (offset 0,0)
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,-210)
+uni20AE (U+20AE): composite of 'mn.tug' (offset 0,0)
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'KERIS KEDU Line' -> 'Bagsh Suuder MN'
+name 3: 'KERIS KEDU Line' -> 'KERIS KEDU Line;MN0.1'
+name 4: 'KERIS KEDU Line' -> 'Bagsh Suuder MN'
+name 5: 'Version 1.000;Glyphs 3.3.1 (3343)' -> 'Version 1.000;MN 0.1'
+name 6: 'KERISKEDULine-Regular' -> 'BagshSuuderMN-Regular'
+saved build\BagshSuuderMN\BagshSuuderMN-Regular.ttf

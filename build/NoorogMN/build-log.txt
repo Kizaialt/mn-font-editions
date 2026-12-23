@@ -1,0 +1,18 @@
+source: sources/sketchbook/Hakgyoansim_SketchbookR.ttf (v1.000, 12637 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0484; using 0.0484
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 90.0, centre y=276.5, x 131..519 (default)
+    uni04E8 @ default: {'bar_thickness': 90.0, 'bar_center': 276.5, 'bar_x': (131, 519)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 90.0, centre y=116.5, x 125..473 (default)
+    uni04E9 @ default: {'bar_thickness': 90.0, 'bar_center': 116.5, 'bar_x': (125, 473)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim Sketchbook' -> 'Noorog MN'
+name 3: 'Hakgyoansim Sketchbook R' -> 'Hakgyoansim Sketchbook R;MN0.1'
+name 4: 'Hakgyoansim Sketchbook' -> 'Noorog MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimSketchbook-Regular' -> 'NoorogMN-Regular'
+saved build\NoorogMN\NoorogMN-Regular.ttf

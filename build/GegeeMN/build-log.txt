@@ -1,0 +1,30 @@
+source: sources/jaemin6/Hangeuljaemin6_TTF.ttf (v1.000, 17264 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 50.0, centre y=303.0, x 90..592 (default)
+    uni04E8 @ default: {'bar_thickness': 50.0, 'bar_center': 303.0, 'bar_x': (90, 592)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 50.0, centre y=189.5, x 51..439 (default)
+    uni04E9 @ default: {'bar_thickness': 50.0, 'bar_center': 189.5, 'bar_x': (51, 439)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,-222)
+uni20AE (U+20AE): put together from 3 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/1 look-alike pairs kern alike (Y+o -40 vs Y+uni043E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 2 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (6 subtables)
+mark: uni04E9 base anchors cloned from uni043E (6 subtables)
+mark: uni04AE base anchors cloned from Y (2 subtables)
+mark: uni04AF base anchors cloned from v (2 subtables)
+name 0: 'Copyright © 2025 Jae-gahb Park, Min Kim, Yoon Jeong Park, Huang-jia Chen. All rights reserved.' -> 'Copyright © 2025 Jae-gahb Park, Min Kim, Yoon Jeong Park, Huang-jia Chen. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Hangeuljaemin 6.0' -> 'Gegee MN'
+name 3: '1.000;Tlab;Hangeuljaemin6TTF-Regular' -> '1.000;MN0.1;Tlab;Hangeuljaemin6TTF-Regular'
+name 4: 'Hangeuljaemin 6.0' -> 'Gegee MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Hangeuljaemin6.0-Regular' -> 'GegeeMN-Regular'
+saved build\GegeeMN\GegeeMN-Regular.ttf

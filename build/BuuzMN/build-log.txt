@@ -1,0 +1,31 @@
+source: sources/tteokbokki/Hakgyoansim_TteokbokkiB.ttf (v1.000, 12637 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 85.0, centre y=255.5, x 88..467 (default)
+    uni04E8 @ default: {'bar_thickness': 85.0, 'bar_center': 255.5, 'bar_x': (88, 467)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 80.0, centre y=181.5, x 78..333 (default)
+    uni04E9 @ default: {'bar_thickness': 80.0, 'bar_center': 181.5, 'bar_x': (78, 333)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'Y' (offset 0,-148)
+uni20AE (U+20AE): put together from 3 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/8 look-alike pairs kern alike (Y+A -20 vs Y+uni0410 0; A+Y -10 vs uni0410+Y 0; Y+a -30 vs Y+uni0430 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 12 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 4 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2025 by KERIS. All rights reserved.' -> 'Copyright (c) 2025 by KERIS. All rights reserved. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Hakgyoansim TTeokbokki' -> 'Buuz MN'
+name 3: 'Hakgyoansim TTeokbokki B' -> 'Hakgyoansim TTeokbokki B;MN0.1'
+name 4: 'Hakgyoansim TTeokbokki' -> 'Buuz MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'HakgyoansimTTeokbokki-Regular' -> 'BuuzMN-Regular'
+saved build\BuuzMN\BuuzMN-Regular.ttf

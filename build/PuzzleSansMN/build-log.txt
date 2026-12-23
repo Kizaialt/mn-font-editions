@@ -1,0 +1,16 @@
+source: sources/puzzlesans/PuzzleSans.ttf (v1.000, 11748 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'mn.O' (offset 0,0)
+uni04E9 (U+04E9): composite of 'mn.o' (offset 0,0)
+uni04AE (U+04AE): composite of 'mn.U' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): composite of 'mn.tug' (offset 0,0)
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2026 CAPRICO (Puzzle Sans).' -> 'Copyright (c) 2026 CAPRICO (Puzzle Sans). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Puzzle Sans' -> 'Puzzle Sans MN'
+name 3: 'FontForge 2.0 : Puzzle Sans : 5-5-2026' -> 'FontForge 2.0 : Puzzle Sans : 5-5-2026;MN0.1'
+name 4: 'Puzzle Sans' -> 'Puzzle Sans MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'PuzzleSans-Regular' -> 'PuzzleSansMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\PuzzleSansMN\PuzzleSansMN-Regular.ttf

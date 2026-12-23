@@ -1,0 +1,26 @@
+source: sources/kccahn/KCC-Ahnchangho.ttf (v1.001, 12261 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): put together from 3 parts
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 95, x=101, down to y=-327
+    uni04AF @ default: {'stem_width': 95, 'stem_x': 100.9, 'descender': -327}
+uni20AE (U+20AE): put together from 3 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 0 pairs
+name 0: 'Copyright ?2023 Korea Copyright Commission. All rights reserved..' -> 'Copyright ?2023 Korea Copyright Commission. All rights reserved.. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'KCC-Ahnchangho' -> 'Erkh MN'
+name 3: '1.010;YDI ;KCCAhnchangho' -> '1.010;MN0.1;YDI ;KCCAhnchangho'
+name 4: 'KCC-Ahnchangho' -> 'Erkh MN'
+name 5: 'Version 1.010;Build 20231120' -> 'Version 1.010;MN 0.1'
+name 6: 'KCC-Ahnchangho-Regular' -> 'ErkhMN-Regular'
+saved build\ErkhMN\ErkhMN-Regular.ttf
