@@ -1,0 +1,16 @@
+source: sources/hexinpixel/hexin.ttf (v1.000, 603 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'mn.O' (offset 0,0)
+uni04E9 (U+04E9): composite of 'mn.o' (offset 0,0)
+uni04AE (U+04AE): composite of 'mn.U' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): composite of 'mn.tug' (offset 0,0)
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2021 Num Kadoma, 2022, 2025 DWN' -> 'Copyright (c) 2021 Num Kadoma, 2022, 2025 DWN. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Hexin Pixel Font' -> 'Tsum MN'
+name 3: 'Hexin-Pixel-Font-Regular;0.1.r39.normal.master.250209-1612' -> 'Hexin-Pixel-Font-Regular;MN0.1;0.1.r39.normal.master.250209-1612'
+name 4: 'Hexin Pixel Font' -> 'Tsum MN'
+name 5: '0.1.r39.normal.master.250209-1612' -> 'Version 1.000;MN 0.1'
+name 6: 'HexinPixelFont-Regular' -> 'TsumMN-Regular'
+name 13: 'Licensed under SIL Open Font License, version 1.1' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\TsumMN\TsumMN-Regular.ttf

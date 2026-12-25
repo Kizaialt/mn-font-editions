@@ -1,0 +1,34 @@
+source: sources/chillorganic/organic.ttf (v1.000, 1482 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'cid00321'
+uni04E9 (U+04E9): put together from 2 parts on 'cid00353'
+uni04AE (U+04AE): composite of 'cid00058' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'cid00053'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (2/24 look-alike pairs kern alike (cid00058+cid00034 -29 vs cid00058+cid00307 0; cid00058+cid00048 -29 vs cid00058+cid00321 0; cid00058+cid00036 -29 vs cid00058+cid00324 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from cid00321 (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from cid00353 (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from cid00326 (20 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from cid00358 (5 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from cid00321 (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from cid00353 (2 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from cid00326 (4 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from cid00358 (12 pair records/classes)
+kern: uni04AE look-alike pairs from cid00058: 5 explicit pairs in a new first subtable of lookup 0
+kern: uni04AE look-alike pairs from cid00058: 35 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from cid00053: 13 explicit pairs in a new first subtable of lookup 0
+kern: uni20AE digit/punctuation pairs from cid00053: 14 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from cid00321 (0 subtables)
+mark: uni04E9 base anchors cloned from cid00353 (0 subtables)
+mark: uni04AE base anchors cloned from cid00058 (0 subtables)
+mark: uni04AF base anchors cloned from cid00087 (0 subtables)
+name 0: "© 2023 ChillType, with Reserved Font Name 'Tanhei'.\n© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'." -> "© 2023 ChillType, with Reserved Font Name 'Tanhei'.\n© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Chill Organic (Tanhei)' -> 'Amid MN'
+name 3: '1.000;UKWN;ChillOrganic_Medium' -> '1.000;MN0.1;UKWN;ChillOrganic_Medium'
+name 4: 'Chill Organic (Tanhei)' -> 'Amid MN'
+name 5: 'Version 1.000;Glyphs 3.1.1 (3135)' -> 'Version 1.000;MN 0.1'
+name 6: 'ChillOrganic(Tanhei)-Regular' -> 'AmidMN-Regular'
+name 9: 'ChillTanhei {Warren2060}; \nSource Han Sans {Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo & ideographs); Paul D. Hunt (Latin, Greek & Cyrillic); Sandoll Communications 산돌커뮤니케이션, Soo-young JANG 장수영 & Joo-yeon KANG 강주연 (hangul elements, letters & syllables)}' -> 'ChillAmid MN {Warren2060}; \nSource Han Sans {Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo & ideographs); Paul D. Hunt (Latin, Greek & Cyrillic); Sandoll Communications 산돌커뮤니케이션, Soo-young JANG 장수영 & Joo-yeon KANG 강주연 (hangul elements, letters & syllables)}'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\AmidMN\AmidMN-Regular.ttf

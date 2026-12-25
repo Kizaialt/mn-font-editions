@@ -1,0 +1,31 @@
+source: sources/nanokong/nanokong.ttf (v0.000, 1479 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts
+uni04E9 (U+04E9): put together from 1 parts
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 1 parts
+kern: uni04AE: Latin/Cyrillic kerning shared = False (0/24 look-alike pairs kern alike (Y+A -55 vs Y+uni0410 0; A+Y -55 vs uni0410+Y 0; Y+O -30 vs Y+uni041E 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (3 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (4 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (6 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (4 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 37 explicit pairs in a new first subtable of lookup 6
+kern: uni20AE digit/punctuation pairs from T: 30 explicit pairs in a new first subtable of lookup 6
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'HSS - NANOFONT (NanoKongHinhHei). Based on IBM Plex Sans SC, Copyright © IBM Corp. with Reserved Font Name "Plex".' -> 'HSS - NANOFONT (NanoKongHinhHei). Based on IBM Plex Sans SC, Copyright © IBM Corp. with Reserved Font Name "Plex". Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'NanoKongHinhHei' -> 'Khooson MN'
+name 3: 'NanoKongHinhHei:Version 0.000' -> 'KhoosonMN:Version 0.000;MN0.1'
+name 4: 'NanoKongHinhHei' -> 'Khooson MN'
+name 5: 'Version 0.000;January 4, 2025;FontCreator 14.0.0.2901 64-bit' -> 'Version 0.000;MN 0.1'
+name 6: 'NanoKongHinhHei-Regular' -> 'KhoosonMN-Regular'
+name 7: 'HSS - NANOFONT' -> 'Khooson MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\KhoosonMN\KhoosonMN-Regular.ttf

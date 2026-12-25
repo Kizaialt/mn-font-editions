@@ -1,0 +1,17 @@
+source: sources/zlabsdots/zdots.ttf (v1.000, 708 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts
+uni04E9 (U+04E9): put together from 1 parts
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 1 parts
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: '© 2026 Astro_2539. © 2023 患者長ひっく/x0y0pxFreeFont. 保留字體名稱「Z工坊」「Z Labs」。' -> '© 2026 Astro_2539. © 2023 患者長ひっく/x0y0pxFreeFont. 保留字體名稱「Z工坊」「Z Labs」。. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Z Labs RoundPix 12px MD' -> 'Suvd MN'
+name 3: 'Z-Labs-RoundPix-12px-MD-CN-Regular;Build_20260813' -> 'Z-Labs-RoundPix-12px-MD-CN-Regular;MN0.1;Build_20260813'
+name 4: 'Z Labs RoundPix 12px MD' -> 'Suvd MN'
+name 5: 'Build_20260813' -> 'Version 1.000;MN 0.1'
+name 6: 'ZLabsRoundPix12pxMD-Regular' -> 'SuvdMN-Regular'
+name 13: '本字型檔採用OFL-1.1開源字型許可證授權。欲知詳情，請訪問：https://openfontlicense.org/。\n本字型檔所有副本均免費分發，若您通過付費途徑獲取本字型檔，請立即舉報並差評！' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\SuvdMN\SuvdMN-Regular.ttf

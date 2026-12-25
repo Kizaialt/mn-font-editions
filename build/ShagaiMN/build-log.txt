@@ -1,0 +1,33 @@
+source: sources/skelclaw/skelclaw-700.ttf (v1.001, 3748 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (2/24 look-alike pairs kern alike (Y+A -44 vs Y+uni0410 0; Y+O -44 vs Y+uni041E 0; Y+C -44 vs Y+uni0421 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 38 explicit pairs in a new first subtable of lookup 3
+kern: uni20AE digit/punctuation pairs from T: 29 explicit pairs in a new first subtable of lookup 3
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: "This is a modified font of Noto Sans CJK.\n\n[Noto Sans CJK]\n© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[Skel Sans]\n© 2026 Yuhao Chang (https://yuh4o.tw/), with Reserved Font Name 'Skel'." -> "This is a modified font of Noto Sans CJK.\n\n[Noto Sans CJK]\n© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[Skel Sans]\n© 2026 Yuhao Chang (https://yuh4o.tw/), with Reserved Font Name 'Skel'. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Skel Sans Claw' -> 'Shagai MN'
+name 3: '1.001;YHTW;SkelSansClawW-Thin' -> '1.001;MN0.1;YHTW;ShagaiMNW-Thin'
+name 4: 'Skel Sans Claw' -> 'Shagai MN'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'SkelSansClaw-Regular' -> 'ShagaiMN-Regular'
+name 10: 'Skel Sans is an open-source, generative CJK variable typeface built from medial-axis skeletons of Noto Sans CJK. Reduced-axis derivative of the 3-axis family: wght only (wdth=100, slnt=0 fixed).' -> 'Shagai MN Sans is an open-source, generative CJK variable typeface built from medial-axis Shagai MNetons of Noto Sans CJK. Reduced-axis derivative of the 3-axis family: wght only (wdth=100, slnt=0 fixed).'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 25: 'SkelSansClawW' -> 'ShagaiMNW'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\ShagaiMN\ShagaiMN-Regular.ttf
