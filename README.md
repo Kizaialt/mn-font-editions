@@ -1,8 +1,8 @@
 # Монгол хувилбар фонтууд · Mongolian font editions
 
-Нээлттэй лицензтэй 440 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
+Нээлттэй лицензтэй 447 фонтод дутуу байсан Монгол үсгүүд **Ө ө Ү ү** болон **₮** тэмдгийг фонт бүрийн өөрийн хэв маягаар нэмсэн хувилбарууд. Бүгд арилжааны хэрэглээнд үнэгүй: зар, лого, хэвлэл, вэб, апп.
 
-440 open-licensed fonts (SIL OFL, eleven CC0, three MIT, six Apache, five BSD, two Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
+447 open-licensed fonts (SIL OFL, eleven CC0, three MIT, six Apache, five BSD, two Unlicense) that had full Cyrillic but lacked the Mongolian letters **Ө ө Ү ү** and the tögrög sign **₮**, with those characters added in each font's own style. All are free for commercial use.
 
 Part of [MonFont](https://monfont.space), where you can preview every edition.
 
@@ -47,6 +47,8 @@ Part of [MonFont](https://monfont.space), where you can preview every edition.
 ![Nineteenth batch: 12 more, with lava letters, a hairline, theme-park pixel signs and engineering drawing letters](proofs/batch19-contact.png)
 
 ![Twentieth batch: 18 more, with a connected script, letters of bamboo, a very fat poster face and classic Korean typewriter and pixel fonts](proofs/batch20-contact.png)
+
+![Twenty-fifth batch: 7 Japanese fonts: two chalk hands, two faces cut up by a screen glitch, the smoothed letters of a 1980s word processor and two pixel fonts](proofs/batch25-contact.png)
 
 ![Twenty-sixth batch: 9 display and pixel fonts of Chinese makers: bone letters, a trembling line, a zigzag line, broken shards, hollow letters, reversed contrast, wide pixels and dots](proofs/batch26-contact.png)
 
@@ -121,6 +123,8 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Buuz MN** | [Hakgyoansim TTeokbokki](https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202509240000000000006) by TOGETHERGROUP, KERIS | 1 static | roman |
 | **Cathisma MN** | [Cathisma](https://github.com/slavonic/Cathisma) by Aleksandr Andreev | 1 static | roman |
 | **Catseye MN** | [CatseyeClearCode](https://github.com/Servail/fonts) by Servail | 1 static | roman |
+| **Chalk JP MN** | [Chalk JP](https://font.cutegirl.jp/chalk-font-free.html) by Fontworks, Do-Font | 1 static | roman |
+| **Chalk S MN** | [Chalk-S JP](https://font.cutegirl.jp/chalk-s.html) by Fontworks, Do-Font | 1 static | roman |
 | **Chancery Cursive MN** | [Chancery Cursive](https://github.com/vonglurt/chancerycursive) by vonglurt | 1 static | roman |
 | **Chichree MN** | [Skel Sans Wiggle](https://github.com/pacpapapa/skel-sans) by Yuhao Chang, Paul D. Hunt | 1 static | roman |
 | **Chikher MN** | [Swei Sugar](https://github.com/max32002/swei-sugar) by Max Yao (max32002) | 1 static | roman |
@@ -231,6 +235,8 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **k8x12plus MN** | [k8x12+](https://github.com/ItMarki/k8x12plus) by Num Kadoma, ItMarki | 1 static | roman |
 | **Kaisei Decol MN** | [Kaisei Decol](https://fonts.google.com/specimen/Kaisei+Decol) by Font-Kai | 1 static | roman |
 | **Kaisei Tokumin MN** | [Kaisei Tokumin](https://fonts.google.com/specimen/Kaisei+Tokumin) by Font-Kai | 1 static | roman |
+| **KH Dot Akihabara MN** | [KH Dot Akihabara 16](http://jikasei.me/font/kh-dotfont/) by Keitarou Hiraki, Jikasei Font Kobo | 1 static | roman |
+| **KH Dot Dougenzaka MN** | [KH Dot Dougenzaka 12](http://jikasei.me/font/kh-dotfont/) by Keitarou Hiraki, Jikasei Font Kobo | 1 static | roman |
 | **Khaan MN** | [Constantine](https://fontlibrary.org/en/font/constantine) by Dukom Design | 1 static | roman |
 | **Khairtsag MN** | [Tokeely Brookings Schatten](https://www.peter-wiegel.de/Fonts/Tokeely_Brookings.zip) by Peter Wiegel | 1 static | roman |
 | **Khar Shuvuu MN** | [FoglihtenBlackPcs](https://www.glukfonts.pl/font.php?font=FoglihtenBlackPcs) by gluk | 1 static | roman |
@@ -432,6 +438,8 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Toirog MN** | [Omnibus](https://fontlibrary.org/en/font/omnibus-sans-serif) by Andrew Sigurow | 1 static | roman |
 | **Toli Bichig MN** | [Erya Mincho](https://github.com/Kaohaaa/EryaMincho) by Koolhaas | 1 static | roman |
 | **Tomyo MN** | [STIX Two Text](https://fonts.google.com/specimen/STIX+Two+Text) by The STIX Fonts Project | 1 static | roman |
+| **Torono Glitch Sans MN** | [ToronoGlitchSans H2](https://github.com/amazusa/ToronoGlitch) by RAPTORTYPE, Adobe | 1 static | roman |
+| **Torono Glitch Serif MN** | [ToronoGlitchSerif H4](https://github.com/amazusa/ToronoGlitch) by RAPTORTYPE, Adobe | 1 static | roman |
 | **Tovch MN** | [Pusto Pin](https://github.com/Bloorgard/pusto-pin) by Pustota | 1 static | roman |
 | **Train One MN** | [Train One](https://fonts.google.com/specimen/Train+One) by Fontworks | 1 static | roman |
 | **Triod Postnaja MN** | [Triod Postnaja](https://fontlibrary.org/en/font/triod-postnaja) by Daniel Johnson | 1 static | roman |
@@ -468,6 +476,7 @@ The first 17 families are zips on the [Releases page](https://github.com/Kizaial
 | **Vilnius MN** | [Vilnius](https://github.com/slavonic/Vilnius) by Slavonic Computing Initiative | 1 static | roman |
 | **Virilica MN** | [Virilica](https://github.com/VeskoRadic/virilica-font) by Vesko Radic | 1 static | roman |
 | **Voskresensky MN** | [Voskresensky](https://github.com/slavonic/Voskresensky) by Slavonic Computing Initiative | 1 static | roman |
+| **Wapuro Mincho MN** | [Wapuro Mincho](https://irori.github.io/wapuro-mincho/) by irori | 1 static | roman |
 | **WDXL Lubrifont MN** | [WDXL Lubrifont JP N](https://fonts.google.com/specimen/WDXL+Lubrifont+JP+N) by NightFurySL2001 | 1 static | roman |
 | **Wix Madefor Display MN** | [Wix Madefor Display](https://github.com/wix/wixmadefor) by Dalton Maag | variable + 5 static | roman |
 | **Wix Madefor Text MN** | [Wix Madefor Text](https://github.com/wix-incubator/wixmadefor) by Dalton Maag | variable + 5 static | roman |
