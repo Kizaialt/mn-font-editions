@@ -6,6 +6,11 @@ BSD 3-Clause License: free to use, change and share; keep the copyright notice.
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added № « » – — “ ”, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. In the original У у are drawn exactly like Y, so У and Ү could not be told apart. Here У у have the shape of the font's own Latin y; Ү ү are its Y. Nothing else was altered.

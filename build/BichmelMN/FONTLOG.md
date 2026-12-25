@@ -6,6 +6,11 @@ RESERVED FONT NAME 'TT2020': released as 'Bichmel MN', with every name record ex
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Embedding flag (OS/2 fsType) 260 -> 0: the licence allows embedding (tools/signs.py).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The original's own Ө ө (ө is drawn as a tall theta) are kept unencoded as uni04E8.orig, uni04E9.orig; new ones take their place. No other glyph was altered.

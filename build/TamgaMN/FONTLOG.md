@@ -6,6 +6,11 @@ RESERVED FONT NAME 'GNUTypeWriter': released as 'Tamga MN', with every name reco
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added № « » – —, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The original has no Ё: it was put together from its own Е and the dots of ё.

@@ -6,6 +6,12 @@ No Reserved Font Name; the edition is still named 'Vertograd MN' so it never cla
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Repaired № of the original (only the missing-letter box): the character now shows a new glyph, the old one stays unused.
+Added « », drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

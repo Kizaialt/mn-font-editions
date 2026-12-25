@@ -6,6 +6,11 @@ RESERVED FONT NAME 'Civil Manuscript': released as 'Khurim MN', with every name 
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added « » – —, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. Compiled from the UFO source in the makers' repository. ү is the font's own v with the straight tail of its р (у has a looped tail); Ү is its own V on a stem.

@@ -687,7 +687,8 @@ def insert(font, name, like, shape, adv, var=None):
     """glyf, hmtx, gvar/HVAR (var = (masters, shapes, bases)), vmtx, GDEF class; `like` = the letter it follows"""
     glyf, hmtx = font["glyf"], font["hmtx"]
     order = list(font.getGlyphOrder())
-    wrong = set(reversed_contours(shape))       # some originals run counter-clockwise: the sign gets TrueType direction
+    # some originals run counter-clockwise: the sign gets TrueType direction (textured letters, all pieces of the font: as they are)
+    wrong = set(reversed_contours(shape)) if len(shape) * sum(map(len, shape)) < 40000 else set()
     turn = lambda sh: [[c[0]] + c[:0:-1] if i in wrong else c for i, c in enumerate(sh)]  # noqa: E731
     shape = [[(round(x), round(y), on) for x, y, on in c] for c in turn(shape)]
     g = _simple_glyph(shape, overlaps(shape))

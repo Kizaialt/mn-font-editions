@@ -6,6 +6,11 @@ No Reserved Font Name; the edition is still named 'Indiction MN' so it never cla
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added № – — “ ”, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.2 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The original has no Я я, only a crossed circle in their place: they were put together from its own Р and К, mirrored.

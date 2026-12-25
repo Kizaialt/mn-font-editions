@@ -6,6 +6,12 @@ No Reserved Font Name; the edition is still named 'Boutique Bitmap 7x7 MN' so it
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Repaired № of the original (N and o ran into each other and touched the next digit): the character now shows a new glyph, the old one stays unused.
+Added « », drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.2 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The original sets every Cyrillic letter one em wide, so Mongolian words fell apart. The Cyrillic letters now have proportional widths, with the side gaps of the font's own Latin. Their outlines are unchanged, only moved; all other characters are untouched.

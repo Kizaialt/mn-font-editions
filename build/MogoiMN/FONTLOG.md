@@ -6,6 +6,12 @@ RESERVED FONT NAME 'Ouroboros': released as 'Mogoi MN', with every name record e
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added №, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+Embedding flag (OS/2 fsType) 8 -> 0: the licence allows embedding (tools/signs.py).
+No existing glyph, width or kerning was changed.
+
 ### 2026-10-13 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

@@ -6,6 +6,11 @@ RESERVED FONT NAME 'Doergon': released as 'Zuzaan MN', with every name record ex
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added №, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. A few rare signs had a broken width of about 64 000 units in the original; they now have a normal one. No letter was altered.

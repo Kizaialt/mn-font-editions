@@ -6,6 +6,11 @@ RESERVED FONT NAME 'Elektronika15': released as 'Elektron Delgets MN', with ever
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added № « » – — “ ”, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. Ё ё were missing too: they are Е е with two of the font's own pixels above. No letter was altered.

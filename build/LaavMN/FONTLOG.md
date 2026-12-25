@@ -6,6 +6,11 @@ RESERVED FONT NAME 'Pilowlava': released as 'Laav MN', with every name record ex
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Embedding flag (OS/2 fsType) 8 -> 0: the licence allows embedding (tools/signs.py).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. By Velvetyne; Cyrillic by Maksym Kobuzan. Its Y and У are the same letter, so Ү is made of its V and the stem of its Т.

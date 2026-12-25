@@ -6,6 +6,11 @@ RESERVED FONT NAME 'XAYAX': released as 'Khashaa Khuree MN', with every name rec
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added №, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. Ю was drawn backwards in the original and is mirrored here. The space had almost no width; it now has a normal one. No other letter was altered.

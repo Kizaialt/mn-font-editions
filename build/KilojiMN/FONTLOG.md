@@ -6,6 +6,11 @@ BSD 3-Clause License: free to use, change and share; keep the copyright notice.
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Embedding flag (OS/2 fsType) 8 -> 0: the licence allows embedding (tools/signs.py).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.2 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The original sets every Cyrillic letter one em wide, so Mongolian words fell apart. The Cyrillic letters now have proportional widths, with the side gaps of the font's own Latin. Their outlines are unchanged, only moved; all other characters are untouched.

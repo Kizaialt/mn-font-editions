@@ -6,6 +6,12 @@ No Reserved Font Name; the edition is still named 'Flosser MN' so it never clash
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Added « », drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).
+Embedding flag (OS/2 fsType) 4 -> 0: the licence allows embedding (tools/signs.py).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. Ё, drawn as Й in the original, now has the shape of the font's own ё. No other glyph was altered.

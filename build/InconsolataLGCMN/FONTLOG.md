@@ -6,6 +6,11 @@ No Reserved Font Name; the edition is still named 'Inconsolata LGC MN' so it nev
 
 ## Changelog
 
+### 2026-12-25 - signs - Font Shuugch project
+
+Embedding flag (OS/2 fsType) 8 -> 0: the licence allows embedding (tools/signs.py).
+No existing glyph, width or kerning was changed.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
