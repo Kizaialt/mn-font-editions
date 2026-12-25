@@ -19,6 +19,10 @@ Added the letters Mongolian Cyrillic needs that the original lacks. No existing 
 - U+04AF ү `uni04AF`: 'v' merged with a straight stem (union) from uni0440: width 101, x=282, down to y=-188; kerning from `uni0443`; mark anchors from `v`.
 - U+20AE ₮ `uni20AE`: 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 78.0 (= 0.78 x crossbar 100), angle 20 deg, x 148..436 (62% of the crossbar), centre lines cross the stem axis at y=127.2 and y=282.7; white gaps baseline/between/crossbar = (45.3, 72.4, 63.4) (default); kerning: `T`'s values against digits and punctuation only (capped: four).
 
+### 2026-12-25 - У told apart from Ү
+
+- U+0423 У `uni0423`: the original draws it exactly like Y, so У and Ү could not be told apart. It now has the shape of the font's own у, raised by two pixels to the height of the capitals (`tools/fix_pixelify.py`). Width and kerning are unchanged. This is the only original letter that was altered.
+
 ## Method
 
 tools/build_mn.py with tools/families/pixelifysans.json (same pipeline and review rules as Unbounded MN): designer's own Ɵ/ɵ (or a full-bar Θ) when present, else О/о + a bar measured from Н/н; Ү = composite of Y; ү = v + the font's own р/p stem and terminal; ₮ = T + two diagonal strokes with the heaviest-master whitespace rule; kerning as listed.
