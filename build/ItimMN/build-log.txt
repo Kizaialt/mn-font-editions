@@ -1,0 +1,29 @@
+source: sources/itim/itim-cyrillic.ttf (v1.002, 1047 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I -0.0247; using -0.0247
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 83.1, centre y=318.0, x 107..618 (default)
+    uni04E8 @ default: {'bar_thickness': 83.1, 'bar_center': 318.0, 'bar_x': (107, 618)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 80.6, centre y=214.5, x 100..414 (default)
+    uni04E9 @ default: {'bar_thickness': 80.6, 'bar_center': 214.5, 'bar_x': (100, 414)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+kern: uni04E8 as 1st glyph cloned from uni041E (0 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (0 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (0 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (0 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (0 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (0 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (0 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (0 pair records/classes)
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: 'Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2014, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2018, Denis Ignatov' -> 'Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2014, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2018, Denis Ignatov. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Itim' -> 'Itim MN'
+name 3: 'Itim Cyrillic:Version 1.002' -> 'ItimMN Cyrillic:Version 1.002;MN0.1'
+name 4: 'Itim' -> 'Itim MN'
+name 5: 'Version 1.002 April 13, 2018' -> 'Version 1.002;MN 0.1'
+name 6: 'Itim-Regular' -> 'ItimMN-Regular'
+saved build\ItimMN\ItimMN-Regular.ttf

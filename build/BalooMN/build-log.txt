@@ -1,0 +1,28 @@
+source: sources/baloo/baloo-cyrillic.ttf (v1.005, 559 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 138.0, centre y=303.5, x 128..575 (default)
+    uni04E8 @ default: {'bar_thickness': 138.0, 'bar_center': 303.5, 'bar_x': (128, 575)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 114.1, centre y=242.5, x 120..466 (default)
+    uni04E9 @ default: {'bar_thickness': 114.1, 'bar_center': 242.5, 'bar_x': (120, 466)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (0 pairs)
+name 0: 'Copyright (c) 2015 Ek Type (www.ektype.in), Copyright (c) 2019 Denis Ignatov (https://mutno.me/fonts)' -> 'Copyright (c) 2015 Ek Type (www.ektype.in), Copyright (c) 2019 Denis Ignatov (https://mutno.me/fonts). Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Baloo' -> 'Baloo MN'
+name 3: 'Baloo Cyrillic:Version 1.50' -> 'BalooMN Cyrillic:Version 1.50;MN0.1'
+name 4: 'Baloo' -> 'Baloo MN'
+name 5: 'Version 1.50 July 26, 2019' -> 'Version 1.50;MN 0.1'
+name 6: 'Baloo-Regular' -> 'BalooMN-Regular'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\BalooMN\BalooMN-Regular.ttf
