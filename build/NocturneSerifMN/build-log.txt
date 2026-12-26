@@ -1,0 +1,32 @@
+source: sources/nocturne/nocturne.ttf (v1.000, 658 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 50.0, centre y=350.0, x 105..695 (default)
+    uni04E8 @ default: {'bar_thickness': 50.0, 'bar_center': 350.0, 'bar_x': (105, 695)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 50.0, centre y=240.0, x 98..481 (default)
+    uni04E9 @ default: {'bar_thickness': 50.0, 'bar_center': 240.0, 'bar_x': (98, 481)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): put together from 3 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = True (24/25 look-alike pairs kern alike (C+Y -30 vs uni0421+Y -50)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from Y (2 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (2 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (3 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from Y (4 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (5 pair records/classes)
+kern: uni20AE+four capped: T+four -> per-master values [-50]
+kern: uni20AE digit/punctuation pairs from T: 41 explicit pairs in a new first subtable of lookup 0
+mark: uni04E8 base anchors cloned from uni041E (1 subtables)
+mark: uni04E9 base anchors cloned from uni043E (1 subtables)
+mark: uni04AE base anchors cloned from Y (1 subtables)
+mark: uni04AF base anchors cloned from v (1 subtables)
+name 0: 'Copyright (c) 2016 Mateusz Machalski, Stowarzyszenie Kulturotworcze Miastodwa' -> 'Copyright (c) 2016 Mateusz Machalski, Stowarzyszenie Kulturotworcze Miastodwa. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Nocturne Serif' -> 'Nocturne Serif MN'
+name 3: '1.000;UKWN;NocturneSerif-Regular' -> '1.000;MN0.1;UKWN;NocturneSerifMN-Regular'
+name 4: 'Nocturne Serif' -> 'Nocturne Serif MN'
+name 5: 'Version 1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775' -> 'Version 1.000;MN 0.1'
+name 6: 'NocturneSerif-Regular' -> 'NocturneSerifMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\NocturneSerifMN\NocturneSerifMN-Regular.ttf

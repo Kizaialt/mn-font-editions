@@ -1,0 +1,29 @@
+source: sources/phichancery/PhiChancery-Regular.ttf (v1.000, 150 glyphs, static)
+italic: post.italicAngle -8.300003051757812 deg -> tan 0.1459; measured on I 0.1455; using 0.1459
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 30.0, centre y=350.0, x 124..555 (default)
+    uni04E8 @ default: {'bar_thickness': 30.0, 'bar_center': 350.0, 'bar_x': (124, 555)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 26.0, centre y=170.1, x 82..287 (default)
+    uni04E9 @ default: {'bar_thickness': 26.0, 'bar_center': 170.1, 'bar_x': (82, 287)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): put together from 3 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041E (4 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043E (10 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (1 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (5 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041E (1 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (11 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (6 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 2 pairs
+name 0: 'Copyright (c) 2026 AmII609 (Golden Ratio Calligraphy Lab)' -> 'Copyright (c) 2026 AmII609 (Golden Ratio Calligraphy Lab). Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Phi Chancery' -> 'Phi Chancery MN'
+name 3: '1.000;PHIC;PhiChancery-Regular' -> '1.000;MN0.1;PHIC;PhiChanceryMN-Regular'
+name 4: 'Phi Chancery' -> 'Phi Chancery MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'PhiChancery-Regular' -> 'PhiChanceryMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\PhiChanceryMN\PhiChanceryMN-Regular.ttf

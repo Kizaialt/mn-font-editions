@@ -1,0 +1,16 @@
+source: sources/hershey/AVHersheyComplexMedium.ttf (v0.003, 361 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'mn.u' (offset 0,0)
+uni20AE (U+20AE): put together from 3 parts on 'T'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Made in 2016 by Stewart C. Russell - scruss.com\n\nLicence: Dual-licensed CC0/WTFPL (srsly)\n\nDerived from character stroke coordinates by Allen V. Hershey published in "Calligraphy for Computers" (US Naval Weapons Laboratory, 1967-08-01, NWL Report No. 2101, NTIS accession number AD-662 398) and elsewhere. These coordinates were published without copyright.\n\nThe efforts of the Usenet Font Consortium (James Hurt, et al) who reformatted Hershey\'s data and published it to mod.sources on 1986-04-01 [Volume 4, Issue 42] are greatly appreciated.' -> 'Made in 2016 by Stewart C. Russell - scruss.com\n\nLicence: Dual-licensed CC0/WTFPL (srsly)\n\nDerived from character stroke coordinates by Allen V. Hershey published in "Calligraphy for Computers" (US Naval Weapons Laboratory, 1967-08-01, NWL Report No. 2101, NTIS accession number AD-662 398) and elsewhere. These coordinates were published without copyright.\n\nThe efforts of the Usenet Font Consortium (James Hurt, et al) who reformatted Hershey\'s data and published it to mod.sources on 1986-04-01 [Volume 4, Issue 42] are greatly appreciated. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'AVHershey Complex' -> 'AVHershey Complex MN'
+name 3: 'FontForge 2.0 : AVHershey Complex Medium : 16-2-2016' -> 'FontForge 2.0 : AVHershey Complex Medium : 16-2-2016;MN0.1'
+name 4: 'AVHershey Complex' -> 'AVHershey Complex MN'
+name 5: 'Version 000.003 ' -> 'Version 000.003;MN 0.1'
+name 6: 'AVHersheyComplex-Regular' -> 'AVHersheyComplexMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\AVHersheyComplexMN\AVHersheyComplexMN-Regular.ttf
