@@ -6,6 +6,20 @@ No Reserved Font Name; the edition is still named 'Eight Mile Sans MN' so it nev
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Thin: `EightMileSans-Thin.ttf`
+- ExtraLight: `EightMileSans-ExtraLight.ttf`
+- Light: `EightMileSans-Light.ttf`
+- Medium: `EightMileSans-Medium.ttf`
+- SemiBold: `EightMileSans-SemiBold.ttf`
+- Bold: `EightMileSans-Bold.ttf`
+- ExtraBold: `EightMileSans-ExtraBold.ttf`
+- Black: `EightMileSans-Black.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

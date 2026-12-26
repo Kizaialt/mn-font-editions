@@ -6,6 +6,14 @@ No Reserved Font Name; the edition is still named 'Ezerovo MN' so it never clash
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Italic: `Ezerovo-Italic.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+Compiled from the maker's UFO source, as the Regular. The maker's Bold is an edition of its own, Ezerovo Bold MN.
+The Regular file is unchanged.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. Compiled from the UFO source in the maker's repository, which holds no ready font.

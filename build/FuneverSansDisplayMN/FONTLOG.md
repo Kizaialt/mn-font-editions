@@ -6,6 +6,20 @@ No Reserved Font Name; the edition is still named 'Funever Sans Display MN' so i
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Thin: `FuneverSansDisplay-Thin.ttf`
+- ExtraLight: `FuneverSansDisplay-ExtraLight.ttf`
+- Light: `FuneverSansDisplay-Light.ttf`
+- Medium: `FuneverSansDisplay-Medium.ttf`
+- SemiBold: `FuneverSansDisplay-SemiBold.ttf`
+- Bold: `FuneverSansDisplay-Bold.ttf`
+- ExtraBold: `FuneverSansDisplay-ExtraBold.ttf`
+- Black: `FuneverSansDisplay-Black.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

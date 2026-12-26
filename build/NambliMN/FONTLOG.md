@@ -6,6 +6,23 @@ No Reserved Font Name; the edition is still named 'Nambli MN' so it never clashe
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Light: `Nambli-Light.ttf`
+- Light Italic: `Nambli-LightItalic.ttf`
+- Italic: `Nambli-Italic.ttf`
+- Medium: `Nambli-Medium.ttf`
+- Medium Italic: `Nambli-MediumItalic.ttf`
+- SemiBold: `Nambli-SemiBold.ttf`
+- SemiBold Italic: `Nambli-SemiBoldItalic.ttf`
+- Bold: `Nambli-Bold.ttf`
+- Bold Italic: `Nambli-BoldItalic.ttf`
+- ExtraBold: `Nambli-ExtraBold.ttf`
+- ExtraBold Italic: `Nambli-ExtraBoldItalic.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

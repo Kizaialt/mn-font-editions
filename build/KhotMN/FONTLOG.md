@@ -6,6 +6,18 @@ RESERVED FONT NAME 'Leutkirch': released as 'Khot MN', with every name record ex
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Light: `LeutkirchSans-Light.ttf`
+- Bold: `LeutkirchSans-Bold.ttf`
+- ExtraBold: `LeutkirchSans-ExtraBold.ttf`
+- Black: `LeutkirchSans-Black.ttf`
+Signs added where the original has none: № – — “ ” (tools/signs.py).
+Line height is that of the Regular in every style. The embedding flag is 0.
+Two letters are torn in the maker's source: а of the ExtraBold (here the font's own Latin a) and з of the Black (here its own З in the size of the small letters). Compiled from the maker's UFO sources, as the Regular.
+The Regular file is unchanged.
+
 ### 2026-12-25 - signs - Font Shuugch project
 
 Added № – — “ ”, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).

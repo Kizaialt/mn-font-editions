@@ -6,6 +6,17 @@ No Reserved Font Name; the edition is still named 'Khevlel MN' so it never clash
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Book: `CaslonBold.ttf`
+- Light: `CaslonRoman.ttf`
+The Chinese, Japanese and Korean characters are left out of these styles (they are in the Regular); the files would be several megabytes each.
+Line height is that of the Regular in every style. The embedding flag is 0.
+The original Roman has its own Ө ө Ү ү ₮ (ө is drawn as a tall theta): they are kept unencoded, new ones take their place. Ж Й й stood too far from the next letter and are spaced like the others. The Regular of this edition is the maker's Caslon Black: Book is his Caslon Bold, Light his Caslon Roman.
+Left out: Regular Italic of the original (uneven spacing of the Cyrillic letters in the original).
+The Regular file is unchanged.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. George Williams's Caslon, compiled from his FontForge source.

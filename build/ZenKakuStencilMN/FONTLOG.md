@@ -6,6 +6,14 @@ No Reserved Font Name; the edition is still named 'Zen Kaku Stencil MN' so it ne
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Bold: `ZenKakuStencil-Bold.ttf`
+The Chinese, Japanese and Korean characters are left out of these styles (they are in the Regular); the files would be several megabytes each.
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

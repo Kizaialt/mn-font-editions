@@ -1,0 +1,1318 @@
+{
+ "crimson": {
+  "drop": {
+   "700": "no Cyrillic in the original",
+   "700i": "no Cyrillic in the original",
+   "600": "no Cyrillic in the original",
+   "600i": "no Cyrillic in the original"
+  },
+  "no_lookalike": 1,
+  "note": "In the original italic Ё carries a caron; here it has the shape of the font's own Ë.",
+  "glyphs": {
+   "i": {
+    "uni04AF": {
+     "method": "ylow",
+     "base": "@у",
+     "stem_ref": "@Y",
+     "bar_ref": "@н"
+    }
+   }
+  }
+ },
+ "galmuri11": {
+  "drop": {
+   "700": "no Cyrillic in the original"
+  }
+ },
+ "boutique9": {
+  "glyphs": {
+   "700": {
+    "uni04E8": {
+     "smear": 1
+    },
+    "uni04E9": {
+     "smear": 1
+    },
+    "uni04AE": {
+     "smear": 1
+    },
+    "uni04AF": {
+     "smear": 1
+    },
+    "uni20AE": {
+     "smear": 1
+    }
+   }
+  }
+ },
+ "brutalitarus": {
+  "glyphs": {
+   "300": {
+    "uni20AE": {
+     "parts": [
+      {
+       "glyph": "@-",
+       "fit": [
+        250,
+        661.5,
+        806,
+        733.5
+       ],
+       "rotate": 18
+      },
+      {
+       "glyph": "@-",
+       "fit": [
+        250,
+        391.5,
+        806,
+        463.5
+       ],
+       "rotate": 18
+      }
+     ]
+    }
+   },
+   "700": {
+    "uni20AE": {
+     "parts": [
+      {
+       "glyph": "@-",
+       "fit": [
+        250,
+        629.5,
+        806,
+        765.5
+       ],
+       "rotate": 18
+      },
+      {
+       "glyph": "@-",
+       "fit": [
+        250,
+        359.5,
+        806,
+        495.5
+       ],
+       "rotate": 18
+      }
+     ]
+    }
+   }
+  },
+  "signs": {
+   "300": {
+    "«": {
+     "t": 84
+    }
+   }
+  }
+ },
+ "hershey": {
+  "drop": {
+   "300": "no hyphen, quotes, + = % & and no Ё ё in the original",
+   "850": "no hyphen, quotes, + = % & and no Ё ё in the original"
+  }
+ },
+ "fyodor": {
+  "map": {
+   "700i": [
+    "Regular",
+    400
+   ]
+  },
+  "note": "The Regular of this edition is the maker's Bold, the Italic his Bold Oblique."
+ },
+ "garamontocode": {
+  "glyphs": {
+   "i": {
+    "uni04AF": {
+     "method": "ylow",
+     "base": "@у",
+     "stem_ref": "@Y",
+     "bar_ref": "@н"
+    }
+   }
+  },
+  "note": "The small ч of the Bold is torn in the original; here it is its own Ч in the size of the small letters."
+ },
+ "ferritecore": {
+  "map": {
+   "300": [
+    "Thin",
+    100
+   ],
+   "400": [
+    "Light",
+    300
+   ],
+   "500": [
+    "Book",
+    350
+   ]
+  },
+  "drop": {
+   "900": "as heavy as our Regular, which is the maker's Bold"
+  },
+  "no_prep": 1,
+  "note": "П was missing in the original; it is the font's own п with longer legs. The Regular of this edition is the maker's Bold: Thin, Light and Book are his Light, Regular and Medium."
+ },
+ "cat5by7": {
+  "glyphs": {
+   "300": {
+    "uni04E8": {
+     "method": "parts",
+     "keep_base": true,
+     "parts": [
+      {
+       "dots": [
+        ".###."
+       ],
+       "px": 105.8,
+       "top": 402.9,
+       "left": 53.1,
+       "r": 32
+      }
+     ],
+     "base": "@О"
+    },
+    "uni04E9": {
+     "method": "parts",
+     "keep_base": true,
+     "parts": [
+      {
+       "dots": [
+        ".###."
+       ],
+       "px": 105.8,
+       "top": 296.9,
+       "left": 53.1,
+       "r": 32
+      }
+     ],
+     "base": "@о"
+    },
+    "uni04AF": {
+     "method": "parts",
+     "keep_base": false,
+     "parts": [
+      {
+       "dots": [
+        "#...#",
+        ".#.#.",
+        "..#..",
+        "..#..",
+        "..#.."
+       ],
+       "px": 105.8,
+       "top": 508.9,
+       "left": 53.1,
+       "r": 32
+      }
+     ],
+     "base": "@у"
+    },
+    "uni20AE": {
+     "method": "parts",
+     "keep_base": true,
+     "parts": [
+      {
+       "dots": [
+        "...#.",
+        ".#...",
+        "...#.",
+        ".#..."
+       ],
+       "px": 105.8,
+       "top": 508.9,
+       "left": 53.1,
+       "r": 32
+      }
+     ],
+     "base": "@T"
+    }
+   }
+  },
+  "signs": {
+   "300": {
+    "№": {
+     "px": 105.8,
+     "u": 1,
+     "left": 53,
+     "bottom": -21,
+     "cell": "«0",
+     "adv": 1058,
+     "rows": [
+      "#...#..#.",
+      "##..#.#.#",
+      "#.#.#.#.#",
+      "#..##.#.#",
+      "#...#..#.",
+      "#...#....",
+      "#...#.###"
+     ]
+    }
+   }
+  },
+  "note": "Ц of the Light is drawn as Щ in the original; here it has the dots of the Regular's Ц."
+ },
+ "alumnicollegiate": {
+  "glyphs": {
+   "400i": {
+    "uni04E8": {
+     "shear": [
+      0.1444,
+      250,
+      0
+     ]
+    },
+    "uni04E9": {
+     "shear": [
+      0.1444,
+      245,
+      0
+     ]
+    },
+    "uni20AE": {
+     "shear": [
+      0.1444,
+      247,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "nubistria": {
+  "drop": {
+   "850": "our Regular is this very file, the only one the maker offers"
+  }
+ },
+ "nanifont": {
+  "map": {
+   "400": [
+    "Book",
+    350
+   ]
+  },
+  "drop": {
+   "600": "as heavy as our Regular, which is the maker's Bold"
+  },
+  "forget": "ӨөҮү₮",
+  "ccw": [
+   "200",
+   "300"
+  ],
+  "note": "The Regular of this edition is the maker's Bold; Book is his Regular."
+ },
+ "photonicocode": {
+  "map": {
+   "500": [
+    "Medium Light",
+    350
+   ]
+  },
+  "note": "Medium Light is the maker's name of this weight; it is lighter than the Regular."
+ },
+ "selyodka": {
+  "map": {
+   "700i": [
+    "Regular",
+    400
+   ],
+   "400": [
+    "Light",
+    300
+   ],
+   "400i": [
+    "Light",
+    300
+   ]
+  },
+  "glyphs": {
+   "700i": {
+    "uni04E8": {
+     "lean": 5
+    },
+    "uni04E9": {
+     "lean": 5
+    },
+    "uni04AF": {
+     "lean": 5
+    },
+    "uni20AE": {
+     "lean": 5
+    }
+   },
+   "400": {
+    "uni04E8": {
+     "left": 50,
+     "rows": [
+      ".#####.",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#######",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      ".#####."
+     ]
+    },
+    "uni04E9": {
+     "left": 50,
+     "rows": [
+      "..####..",
+      ".#....#.",
+      "#......#",
+      "########",
+      "#......#",
+      ".#....#.",
+      "..####.."
+     ]
+    },
+    "uni04AF": {
+     "method": "pixel_map",
+     "base": "@у",
+     "px": 50,
+     "top": 350,
+     "left": 0,
+     "rows": [
+      "###...###",
+      ".#.....#.",
+      "..#...#..",
+      "..#...#..",
+      "...#.#...",
+      "....#....",
+      "....#....",
+      "....#....",
+      "....#....",
+      "....#....",
+      "..#####.."
+     ]
+    },
+    "uni20AE": {
+     "rows": [
+      "#########",
+      "#...#...#",
+      "#...#...#",
+      "....#....",
+      "....#.##.",
+      "....##...",
+      "...##....",
+      ".##.#.##.",
+      "....##...",
+      "...##....",
+      ".##.#....",
+      "....#....",
+      "..#####.."
+     ]
+    }
+   },
+   "400i": {
+    "uni04E8": {
+     "left": 50,
+     "rows": [
+      ".#####.",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#######",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      "#.....#",
+      ".#####."
+     ],
+     "lean": 5
+    },
+    "uni04E9": {
+     "left": 50,
+     "rows": [
+      "..####..",
+      ".#....#.",
+      "#......#",
+      "########",
+      "#......#",
+      ".#....#.",
+      "..####.."
+     ],
+     "lean": 5
+    },
+    "uni04AF": {
+     "method": "pixel_map",
+     "base": "@у",
+     "px": 50,
+     "top": 350,
+     "left": 0,
+     "rows": [
+      "###...###",
+      ".#.....#.",
+      "..#...#..",
+      "..#...#..",
+      "...#.#...",
+      "....#....",
+      "....#....",
+      "....#....",
+      "....#....",
+      "....#....",
+      "..#####.."
+     ],
+     "lean": 5
+    },
+    "uni20AE": {
+     "rows": [
+      "#########",
+      "#...#...#",
+      "#...#...#",
+      "....#....",
+      "....#.##.",
+      "....##...",
+      "...##....",
+      ".##.#.##.",
+      "....##...",
+      "...##....",
+      ".##.#....",
+      "....#....",
+      "..#####.."
+     ],
+     "lean": 5
+    }
+   }
+  },
+  "note": "The Regular of this edition is the maker's Bold: Italic is his Bold Italic, Light and Light Italic are his Regular and Italic."
+ },
+ "styxhair": {
+  "map": {
+   "100i": [
+    "Regular",
+    400
+   ]
+  },
+  "note": "The Regular of this edition is the maker's Hairline, the Italic his Hairline Italic; Bold and Bold Italic are his Bold and Bold Italic. The maker's other weights are not part of this edition."
+ },
+ "styxround": {
+  "map": {
+   "700i": [
+    "Regular",
+    400
+   ],
+   "900": [
+    "Bold",
+    700
+   ],
+   "900i": [
+    "Bold",
+    700
+   ]
+  },
+  "note": "The Regular of this edition is the maker's Round Bold, the Italic his Round Bold Italic; Bold and Bold Italic are his Black and Black Italic. The maker's other weights are not part of this edition."
+ },
+ "librecaslontext": {
+  "glyphs": {
+   "i": {
+    "uni04AF": {
+     "method": "ylow",
+     "base": "@у",
+     "stem_ref": "@Y",
+     "bar_ref": "@н"
+    }
+   }
+  }
+ },
+ "newsreader72": {
+  "glyphs": {
+   "i": {
+    "uni04AF": {
+     "method": "ylow",
+     "base": "@у",
+     "stem_ref": "@Y",
+     "bar_ref": "@н"
+    }
+   }
+  },
+  "note": "The maker offers no other Italic of this size than the Light one."
+ },
+ "okolaks": {
+  "glyphs": {
+   "400i": {
+    "uni04AE": {
+     "method": "parts",
+     "base": "@V",
+     "keep_base": false,
+     "parts": [
+      {
+       "glyph": "@V",
+       "clip": [
+        0,
+        0,
+        900,
+        438
+       ],
+       "dy": 330,
+       "dx": 46
+      },
+      {
+       "glyph": "@T",
+       "clip": [
+        250,
+        0,
+        430,
+        330
+       ]
+      },
+      {
+       "glyph": "@T",
+       "clip": [
+        250,
+        0,
+        430,
+        330
+       ],
+       "dy": 24,
+       "dx": 3
+      }
+     ]
+    },
+    "uni04AF": {
+     "method": "parts",
+     "base": "@v",
+     "parts": [
+      {
+       "glyph": "@T",
+       "clip": [
+        250,
+        0,
+        430,
+        235
+       ],
+       "dy": -213,
+       "dx": -30
+      }
+     ]
+    }
+   },
+   "700": {
+    "uni04AE": {
+     "method": "parts",
+     "base": "@V",
+     "keep_base": false,
+     "parts": [
+      {
+       "glyph": "@V",
+       "clip": [
+        0,
+        0,
+        768,
+        438
+       ],
+       "dy": 330
+      },
+      {
+       "glyph": "@T",
+       "clip": [
+        299,
+        0,
+        427,
+        330
+       ],
+       "fit": [
+        299,
+        0,
+        427,
+        352
+       ]
+      }
+     ]
+    },
+    "uni04AF": {
+     "method": "parts",
+     "base": "@v",
+     "parts": [
+      {
+       "glyph": "@T",
+       "clip": [
+        299,
+        0,
+        427,
+        330
+       ],
+       "fit": [
+        299,
+        -213,
+        427,
+        22
+       ]
+      }
+     ]
+    }
+   },
+   "700i": {
+    "uni04AE": {
+     "method": "parts",
+     "base": "@V",
+     "keep_base": false,
+     "parts": [
+      {
+       "glyph": "@V",
+       "clip": [
+        0,
+        0,
+        900,
+        438
+       ],
+       "dy": 330,
+       "dx": 46
+      },
+      {
+       "glyph": "@T",
+       "clip": [
+        280,
+        0,
+        500,
+        330
+       ]
+      },
+      {
+       "glyph": "@T",
+       "clip": [
+        280,
+        0,
+        500,
+        330
+       ],
+       "dy": 24,
+       "dx": 3
+      }
+     ]
+    },
+    "uni04AF": {
+     "method": "parts",
+     "base": "@v",
+     "parts": [
+      {
+       "glyph": "@T",
+       "clip": [
+        280,
+        0,
+        500,
+        235
+       ],
+       "dy": -213,
+       "dx": -30
+      }
+     ]
+    }
+   }
+  }
+ },
+ "ringlink": {
+  "glyphs": {
+   "100": {
+    "uni04AF": {
+     "parts": [
+      {
+       "glyph": "@Y",
+       "fit": [
+        30,
+        -483,
+        325,
+        984
+       ]
+      }
+     ]
+    }
+   },
+   "300": {
+    "uni04AF": {
+     "parts": [
+      {
+       "glyph": "@Y",
+       "fit": [
+        33,
+        -482,
+        405,
+        984
+       ]
+      }
+     ]
+    }
+   },
+   "500": {
+    "uni04AF": {
+     "parts": [
+      {
+       "glyph": "@Y",
+       "fit": [
+        38,
+        -481,
+        555,
+        984
+       ]
+      }
+     ]
+    }
+   },
+   "700": {
+    "uni04AF": {
+     "parts": [
+      {
+       "glyph": "@Y",
+       "fit": [
+        40,
+        -480,
+        630,
+        984
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "zenoldmincho": {
+  "note": "In the original the small Cyrillic letters of Medium, SemiBold, Bold and Black stand ever wider apart (Black: one em each). Here they have the side gaps of the Regular; their outlines are unchanged, only moved."
+ },
+ "pixelultima": {
+  "glyphs": {
+   "700": {
+    "uni04E8": {
+     "smear": 1
+    },
+    "uni04E9": {
+     "smear": 1
+    },
+    "uni04AF": {
+     "smear": 1
+    },
+    "uni20AE": {
+     "smear": 1
+    }
+   }
+  },
+  "signs": {
+   "700": {
+    "№": {
+     "smear": 1,
+     "rows": [
+      "#.....#...###.",
+      "#.....#..#...#",
+      "#.....#..#...#",
+      "##....#..#...#",
+      "#.#...#..#...#",
+      "#..#..#...###.",
+      "#...#.#.......",
+      "#....##..#####",
+      "#.....#.......",
+      "#.....#.......",
+      "#.....#.......",
+      "#.....#.......",
+      "#.....#......."
+     ],
+     "adv": 64
+    }
+   }
+  }
+ },
+ "selyodkamini": {
+  "glyphs": {
+   "400i": {
+    "uni04E8": {
+     "lean": 5
+    },
+    "uni04E9": {
+     "lean": 5
+    },
+    "uni04AF": {
+     "lean": 5
+    },
+    "uni20AE": {
+     "lean": 5
+    }
+   },
+   "700": {
+    "uni04E8": {
+     "smear": 1
+    },
+    "uni04E9": {
+     "smear": 1
+    },
+    "uni04AF": {
+     "rows": [
+      "###.###",
+      ".##.##.",
+      ".##.##.",
+      ".##.##.",
+      "...##..",
+      "...##..",
+      "...##..",
+      "..####."
+     ],
+     "left": 0
+    },
+    "uni20AE": {
+     "smear": 1
+    }
+   },
+   "700i": {
+    "uni04E8": {
+     "smear": 1,
+     "lean": 5
+    },
+    "uni04E9": {
+     "smear": 1,
+     "lean": 5
+    },
+    "uni04AF": {
+     "rows": [
+      "###.###",
+      ".##.##.",
+      ".##.##.",
+      ".##.##.",
+      "...##..",
+      "...##..",
+      "...##..",
+      "..####."
+     ],
+     "left": 0,
+     "lean": 5
+    },
+    "uni20AE": {
+     "smear": 1,
+     "lean": 5
+    }
+   }
+  },
+  "signs": {
+   "400i": {
+    "№": {
+     "lean": 5
+    }
+   },
+   "700": {
+    "№": {
+     "smear": 1,
+     "adv": 1050
+    }
+   },
+   "700i": {
+    "№": {
+     "smear": 1,
+     "lean": 5,
+     "adv": 1050
+    }
+   }
+  }
+ },
+ "involve": {
+  "note": "ё of Medium Italic and SemiBold Italic is torn in the original; here it is е with its dots again."
+ },
+ "zschusch": {
+  "glyphs": {
+   "300": {
+    "uni04E8": {
+     "parts": [
+      {
+       "poly": [
+        [
+         268,
+         219
+        ],
+        [
+         460,
+         219
+        ],
+        [
+         460,
+         349
+        ],
+        [
+         268,
+         349
+        ]
+       ]
+      },
+      {
+       "cut": [
+        [
+         240,
+         235
+        ],
+        [
+         488,
+         235
+        ],
+        [
+         488,
+         333
+        ],
+        [
+         240,
+         333
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         212,
+         276
+        ],
+        [
+         516,
+         276
+        ],
+        [
+         516,
+         292
+        ],
+        [
+         212,
+         292
+        ]
+       ]
+      }
+     ]
+    },
+    "uni04E9": {
+     "parts": [
+      {
+       "poly": [
+        [
+         268,
+         219
+        ],
+        [
+         460,
+         219
+        ],
+        [
+         460,
+         349
+        ],
+        [
+         268,
+         349
+        ]
+       ]
+      },
+      {
+       "cut": [
+        [
+         240,
+         235
+        ],
+        [
+         488,
+         235
+        ],
+        [
+         488,
+         333
+        ],
+        [
+         240,
+         333
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         212,
+         276
+        ],
+        [
+         516,
+         276
+        ],
+        [
+         516,
+         292
+        ],
+        [
+         212,
+         292
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "covallight": {
+  "map": {
+   "100i": [
+    "Regular",
+    400
+   ]
+  },
+  "note": "Compiled from the maker's UFO source, as the Regular."
+ },
+ "covalblack": {
+  "map": {
+   "900i": [
+    "Regular",
+    400
+   ]
+  },
+  "note": "Compiled from the maker's UFO source, as the Regular."
+ },
+ "ezerovobold": {
+  "map": {
+   "700i": [
+    "Regular",
+    400
+   ]
+  },
+  "note": "Compiled from the maker's UFO source, as the Regular. The Italic is the maker's Bold Italic."
+ },
+ "elastre": {
+  "map": {
+   "401": [
+    "Mega",
+    400
+   ],
+   "402": [
+    "Ultra",
+    400
+   ],
+   "403": [
+    "Expressive",
+    400
+   ],
+   "404": [
+    "Mega Expressive",
+    400
+   ],
+   "405": [
+    "Ultra Expressive",
+    400
+   ]
+  },
+  "note": "Mega and Ultra are wider, Expressive has deeper ink traps: the maker's own variants of one weight. The Regular is the maker's Super."
+ },
+ "caslonblack": {
+  "map": {
+   "400": [
+    "Light",
+    300
+   ],
+   "400i": [
+    "Light",
+    300
+   ],
+   "700": [
+    "Book",
+    350
+   ]
+  },
+  "redo": {
+   "400": "ӨөҮү₮"
+  },
+  "glyphs": {},
+  "note": "The original Roman has its own Ө ө Ү ү ₮ (ө is drawn as a tall theta): they are kept unencoded, new ones take their place. Ж Й й stood too far from the next letter and are spaced like the others. The Regular of this edition is the maker's Caslon Black: Book is his Caslon Bold, Light his Caslon Roman.",
+  "drop": {
+   "400i": "uneven spacing of the Cyrillic letters in the original"
+  }
+ },
+ "pixelifysans": {
+  "note": "In the original У is drawn exactly like Y; here it has the shape of the font's own у, as in the Regular. Static instances of the variable font on Google Fonts."
+ },
+ "allo": {
+  "static": 1,
+  "note": "In the original obliques 53 Cyrillic letters without a Latin twin have the wrong width; here they have the widths of the upright styles."
+ },
+ "tt2020b": {
+  "signs": {
+   "400i": {
+    "№": {
+     "scale": true,
+     "size": 0.56,
+     "nw": 0.9
+    }
+   }
+  },
+  "glyphs": {
+   "400i": {
+    "uni04E8": {
+     "parts": [
+      {
+       "glyph": "@–",
+       "fit": [
+        70,
+        262,
+        535,
+        348
+       ],
+       "rotate": 0
+      }
+     ]
+    },
+    "uni04E9": {
+     "parts": [
+      {
+       "glyph": "@–",
+       "fit": [
+        30,
+        180,
+        462,
+        254
+       ],
+       "rotate": 0
+      }
+     ]
+    }
+   }
+  }
+ },
+ "leutkirch": {
+  "note": "Two letters are torn in the maker's source: а of the ExtraBold (here the font's own Latin a) and з of the Black (here its own З in the size of the small letters). Compiled from the maker's UFO sources, as the Regular."
+ },
+ "lapidar": {
+  "static": 1,
+  "statics": [
+   "Regular",
+   "Medium",
+   "SemiBold",
+   "Bold",
+   "ExtraBold",
+   "Black"
+  ],
+  "gaps": {
+   "ж": [
+    24,
+    8
+   ]
+  },
+  "note": "In the static files the small ж of Medium to Black has the side gaps of its Regular; in the original it runs into its neighbours."
+ },
+ "sudo": {
+  "static": 1,
+  "statics": [
+   "ExtraLight",
+   "Light",
+   "Regular",
+   "SemiBold",
+   "Bold",
+   "ExtraLight Italic",
+   "Light Italic",
+   "Italic",
+   "SemiBold Italic",
+   "Bold Italic"
+  ]
+ },
+ "comicrelief": {
+  "note": "In the original Bold о and ю run into the next letter; here they have the white of the Latin o."
+ },
+ "lineseedjp": {
+  "note": "In the original ExtraBold all Cyrillic capitals have one width; here they have the side gaps of the Bold. Outlines are unchanged."
+ },
+ "kobzamono": {
+  "note": "Ж ж Ф of the Bold stayed thin in the original; here their strokes are heavier. Nothing else was altered."
+ },
+ "viaavis": {
+  "drop": {
+   "700": "not bolder: the maker's \"bold\" is the same letters with one line drawn through the whole text"
+  }
+ },
+ "ezerovo": {
+  "note": "Compiled from the maker's UFO source, as the Regular. The maker's Bold is an edition of its own, Ezerovo Bold MN."
+ },
+ "stixtwotext": {
+  "note": "Static instances of the two variable fonts on Google Fonts.",
+  "glyphs": {
+   "i": {
+    "uni04AF": {
+     "method": "ylow",
+     "base": "@у",
+     "stem_ref": "@Y",
+     "bar_ref": "@н"
+    }
+   }
+  }
+ },
+ "tt2020d": {
+  "glyphs": {
+   "400i": {
+    "uni04E8": {
+     "parts": [
+      {
+       "glyph": "@–",
+       "fit": [
+        158,
+        284,
+        548,
+        327
+       ],
+       "rotate": 0
+      }
+     ]
+    },
+    "uni04E9": {
+     "parts": [
+      {
+       "glyph": "@–",
+       "fit": [
+        107,
+        197,
+        488,
+        237
+       ],
+       "rotate": 0
+      }
+     ]
+    },
+    "uni20AE": {
+     "parts": [
+      {
+       "glyph": "@–",
+       "fit": [
+        128,
+        160,
+        508,
+        198
+       ],
+       "rotate": 20
+      },
+      {
+       "glyph": "@–",
+       "fit": [
+        156,
+        302,
+        536,
+        340
+       ],
+       "rotate": 20
+      }
+     ]
+    }
+   }
+  }
+ },
+ "go": {
+  "plain_tugrik": [
+   "700i"
+  ]
+ },
+ "besley": {
+  "glyphs": {
+   "i": {
+    "uni04AF": {
+     "method": "ylow",
+     "base": "@у",
+     "stem_ref": "@Y",
+     "bar_ref": "@н"
+    }
+   }
+  }
+ }
+}

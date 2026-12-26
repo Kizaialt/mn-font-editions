@@ -6,6 +6,12 @@ No Reserved Font Name; the edition is still named 'Lapidar Ewallee MN' so it nev
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added static files of the named weights of the variable font, for programs that do not read variable fonts: Regular, Medium, SemiBold, Bold, ExtraBold, Black (tools/styles_real.py).
+In the static files the small ж of Medium to Black has the side gaps of its Regular; in the original it runs into its neighbours.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

@@ -6,6 +6,31 @@ No Reserved Font Name; the edition is still named 'Allo MN' so it never clashes 
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Regular: `AlloRU-Regular.otf`
+- Thin: `AlloRU-Thin.otf`
+- ExtraLight: `AlloRU-ExtraLight.otf`
+- Light: `AlloRU-Light.otf`
+- Medium: `AlloRU-Medium.otf`
+- SemiBold: `AlloRU-SemiBold.otf`
+- Bold: `AlloRU-Bold.otf`
+- ExtraBold: `AlloRU-ExtraBold.otf`
+- Black: `AlloRU-Black.otf`
+- Thin Italic: `AlloRU-ThinOblique.otf`
+- ExtraLight Italic: `AlloRU-ExtraLightOblique.otf`
+- Light Italic: `AlloRU-LightOblique.otf`
+- Medium Italic: `AlloRU-MediumOblique.otf`
+- SemiBold Italic: `AlloRU-SemiBoldOblique.otf`
+- Bold Italic: `AlloRU-BoldOblique.otf`
+- ExtraBold Italic: `AlloRU-ExtraBoldOblique.otf`
+- Black Italic: `AlloRU-BlackOblique.otf`
+- Italic: `AlloRU-Oblique.otf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+In the original obliques 53 Cyrillic letters without a Latin twin have the wrong width; here they have the widths of the upright styles.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

@@ -70,6 +70,8 @@ Part of [MonFont](https://monfont.space), where you can preview every edition.
 
 ![Twenty-fourth batch: 16 display fonts and hands with Denis Ignatov's Cyrillic: dripping horror letters, half-black art deco, speckled ink, a wild brush and letters made of lines](proofs/batch24-contact.png)
 
+Many families have more styles than Regular (Bold, Italic, Bold Italic, light and heavy weights): the makers' own styles with the same Mongolian letters added. The `FONTLOG.md` of each family says what was done.
+
 ## Download · Татах
 
 The first 17 families are zips on the [Releases page](https://github.com/Kizaialt/mn-font-editions/releases/latest), with their fonts, `OFL.txt` and `FONTLOG.md`. The others download from their folder in [`build/`](build/). On Windows, right-click the font files and choose **Install for all users**.

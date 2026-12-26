@@ -6,6 +6,19 @@ Apache License 2.0: free to use, change and share; keep the notices.
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Italic: `ClearSans-Italic.ttf`
+- Bold: `ClearSans-Bold.ttf`
+- Bold Italic: `ClearSans-BoldItalic.ttf`
+- Thin: `ClearSans-Thin.ttf`
+- Light: `ClearSans-Light.ttf`
+- Medium: `ClearSans-Medium.ttf`
+- Medium Italic: `ClearSans-MediumItalic.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

@@ -6,6 +6,11 @@ No Reserved Font Name; the edition is still named 'Sudo MN' so it never clashes 
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added static files of the named weights of the variable font, for programs that do not read variable fonts: ExtraLight, Light, Regular, SemiBold, Bold, ExtraLight Italic, Light Italic, Italic, SemiBold Italic, Bold Italic (tools/styles_real.py).
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

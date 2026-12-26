@@ -6,6 +6,18 @@ No Reserved Font Name; the edition is still named 'Buduun Gar MN' so it never cl
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- ExtraLight: `NaniFont-ExtraLight.ttf`
+- Light: `NaniFont-Light.ttf`
+- Book: `NaniFont-Regular.ttf`
+The Chinese, Japanese and Korean characters are left out of these styles (they are in the Regular); the files would be several megabytes each.
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular of this edition is the maker's Bold; Book is his Regular.
+Left out: SemiBold of the original (as heavy as our Regular, which is the maker's Bold).
+The Regular file is unchanged.
+
 ### 2026-12-23 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The Chinese, Japanese and Korean characters are left out: with them the file is 10 to 30 MB. No letter was altered.

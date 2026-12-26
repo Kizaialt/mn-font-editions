@@ -6,6 +6,29 @@ No Reserved Font Name; the edition is still named 'Pixel Code MN' so it never cl
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Thin: `PixelCode-Thin.ttf`
+- ExtraLight: `PixelCode-ExtraLight.ttf`
+- Light: `PixelCode-Light.ttf`
+- Medium: `PixelCode-Medium.ttf`
+- SemiBold: `PixelCode-DemiBold.ttf`
+- Bold: `PixelCode-Bold.ttf`
+- ExtraBold: `PixelCode-ExtraBold.ttf`
+- Black: `PixelCode-Black.ttf`
+- Thin Italic: `PixelCode-Thin-Italic.ttf`
+- ExtraLight Italic: `PixelCode-ExtraLight-Italic.ttf`
+- Light Italic: `PixelCode-Light-Italic.ttf`
+- Medium Italic: `PixelCode-Medium-Italic.ttf`
+- SemiBold Italic: `PixelCode-DemiBold-Italic.ttf`
+- Bold Italic: `PixelCode-Bold-Italic.ttf`
+- ExtraBold Italic: `PixelCode-ExtraBold-Italic.ttf`
+- Black Italic: `PixelCode-Black-Italic.ttf`
+- Italic: `PixelCode-Italic.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-25 - signs - Font Shuugch project
 
 Added №, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).

@@ -6,6 +6,20 @@ RESERVED FONT NAME 'TM Math': released as 'Tomyo MN', with every name record exc
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Italic: `stixtwotext-400i.ttf`
+- Medium: `stixtwotext-500.ttf`
+- Medium Italic: `stixtwotext-500i.ttf`
+- SemiBold: `stixtwotext-600.ttf`
+- SemiBold Italic: `stixtwotext-600i.ttf`
+- Bold: `stixtwotext-700.ttf`
+- Bold Italic: `stixtwotext-700i.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+Static instances of the two variable fonts on Google Fonts.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.

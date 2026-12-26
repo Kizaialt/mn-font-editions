@@ -6,6 +6,15 @@ No Reserved Font Name; the edition is still named 'Kaisei Decol MN' so it never 
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Medium: `KaiseiDecol-Medium.ttf`
+- Bold: `KaiseiDecol-Bold.ttf`
+The Chinese, Japanese and Korean characters are left out of these styles (they are in the Regular); the files would be several megabytes each.
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.2 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. The original sets every Cyrillic letter one em wide, so Mongolian words fell apart. The Cyrillic letters now have proportional widths, with the side gaps of the font's own Latin. Their outlines are unchanged, only moved; all other characters are untouched.

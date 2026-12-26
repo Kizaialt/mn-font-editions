@@ -6,6 +6,15 @@ No Reserved Font Name; the edition is still named 'NT Somic MN' so it never clas
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Medium: `NTSomic-Medium.ttf`
+- SemiBold: `NTSomic-Semibold.ttf`
+- Bold: `NTSomic-Bold.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-25 - signs - Font Shuugch project
 
 Embedding flag (OS/2 fsType) 4 -> 0: the licence allows embedding (tools/signs.py).

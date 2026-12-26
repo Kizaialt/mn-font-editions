@@ -6,6 +6,16 @@ RESERVED FONT NAME 'Crimson': released as 'Khuren MN', with every name record ex
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Italic: `Crimson-Italic.otf`
+Signs added where the original has none: № (tools/signs.py).
+Line height is that of the Regular in every style. The embedding flag is 0.
+In the original italic Ё carries a caron; here it has the shape of the font's own Ë.
+Left out: Bold Italic of the original (no Cyrillic in the original); Bold of the original (no Cyrillic in the original); SemiBold Italic of the original (no Cyrillic in the original); SemiBold of the original (no Cyrillic in the original).
+The Regular file is unchanged.
+
 ### 2026-12-25 - signs - Font Shuugch project
 
 Added №, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).

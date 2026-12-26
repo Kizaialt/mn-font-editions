@@ -6,6 +6,22 @@ RESERVED FONT NAME 'Sansation': released as 'Lygon MN', with every name record e
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Light: `Lygon-Light.ttf`
+- Light Italic: `Lygon-LightItalic.ttf`
+- Italic: `Lygon-Italic.ttf`
+- Medium: `Lygon-Medium.ttf`
+- Medium Italic: `Lygon-MediumItalic.ttf`
+- SemiBold: `Lygon-SemiBold.ttf`
+- SemiBold Italic: `Lygon-SemiBoldItalic.ttf`
+- Bold: `Lygon-Bold.ttf`
+- Bold Italic: `Lygon-BoldItalic.ttf`
+Signs added where the original has none: № (tools/signs.py).
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-25 - signs - Font Shuugch project
 
 Added №, drawn from the font's own shapes by tools/signs.py (corrections in tools/signs.json).

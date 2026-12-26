@@ -6,6 +6,25 @@ No Reserved Font Name; the edition is still named 'Ficus MN' so it never clashes
 
 ## Changelog
 
+### 2026-12-26 - further styles - Font Shuugch project
+
+Added the further styles the original makers drew, each from its official file, with the same recipe and checks as the Regular (tools/styles_real.py, settings in tools/styles_real.json):
+- Light: `Ficus-Light.ttf`
+- Medium: `Ficus-Medium.ttf`
+- SemiBold: `Ficus-SemiBold.ttf`
+- Bold: `Ficus-Bold.ttf`
+- ExtraBold: `Ficus-ExtraBold.ttf`
+- Black: `Ficus-Black.ttf`
+- Light Italic: `Ficus-LightItalic.ttf`
+- Medium Italic: `Ficus-MediumItalic.ttf`
+- SemiBold Italic: `Ficus-SemiBoldItalic.ttf`
+- Bold Italic: `Ficus-BoldItalic.ttf`
+- ExtraBold Italic: `Ficus-ExtraBoldItalic.ttf`
+- Black Italic: `Ficus-BlackItalic.ttf`
+- Italic: `Ficus-Italic.ttf`
+Line height is that of the Regular in every style. The embedding flag is 0.
+The Regular file is unchanged.
+
 ### 2026-12-22 - MN 0.1 - Font Shuugch project
 
 Added the letters Mongolian Cyrillic needs that the original lacks. No existing glyph was altered.
