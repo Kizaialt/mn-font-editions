@@ -1,0 +1,14 @@
+source: sources/runemono/RuneMono.ttf (v1.000, 644 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): set on the font's pixel grid (170.66666666666666 units), 5 rows from y=853.3333333333333
+uni04E9 (U+04E9): set on the font's pixel grid (170.66666666666666 units), 5 rows from y=853.3333333333333
+uni04AE (U+04AE): set on the font's pixel grid (170.66666666666666 units), 5 rows from y=853.3333333333333
+uni04AF (U+04AF): set on the font's pixel grid (170.66666666666666 units), 5 rows from y=853.3333333333333
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright SpicyGame Studios 2020' -> 'Copyright SpicyGame Studios 2020. Mongolian additions (Ө ө Ү ү) 2026, Font Shuugch project.'
+name 1: 'Rune Mono' -> 'Rune Mono MN'
+name 3: 'Rune Mono' -> 'Rune Mono;MN0.1'
+name 4: 'Rune Mono' -> 'Rune Mono MN'
+name 5: '5' -> 'Version 1.000;MN 0.1'
+name 6: 'RuneMono-Regular' -> 'RuneMonoMN-Regular'
+saved build\RuneMonoMN\RuneMonoMN-Regular.ttf

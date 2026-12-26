@@ -1,0 +1,17 @@
+source: sources/linjaenki/linjaEnki.ttf (v0.100, 806 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0572; using 0.0572
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2023, p' -> 'Copyright (c) 2023, p. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'linjaEnki' -> 'Linja Enki MN'
+name 3: 'FontForge : linja Enki : 21-4-2024' -> 'FontForge : linja Enki : 21-4-2024;MN0.1'
+name 4: 'linjaEnki' -> 'Linja Enki MN'
+name 5: 'Version 0.1' -> 'Version 0.1;MN 0.1'
+name 6: 'linjaEnki-Regular' -> 'LinjaEnkiMN-Regular'
+OS/2 ulUnicodeRange bits added: [33]
+saved build\LinjaEnkiMN\LinjaEnkiMN-Regular.ttf

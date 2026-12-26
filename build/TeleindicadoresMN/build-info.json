@@ -1,0 +1,83 @@
+{
+ "family": "Teleindicadores MN",
+ "fonts": [
+  {
+   "file": "TeleindicadoresMN-Regular.ttf",
+   "source": "sources/teleindicadores/Teleindicadores1.ttf",
+   "variable": false,
+   "slant": 0.0,
+   "masters": [
+    {}
+   ],
+   "added": "Ө ө Ү ү ₮",
+   "glyphs": {
+    "uni04E8": {
+     "kind": "simple",
+     "metrics_base": "NameMe.415",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04E9": {
+     "kind": "simple",
+     "metrics_base": "NameMe.447",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AE": {
+     "kind": "simple",
+     "metrics_base": "Y",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni04AF": {
+     "kind": "simple",
+     "metrics_base": "v",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    },
+    "uni20AE": {
+     "kind": "simple",
+     "metrics_base": "NameMe.419",
+     "components": [],
+     "tracks": null,
+     "measurements": {}
+    }
+   },
+   "alts": {},
+   "kern": {
+    "uni04E8": {
+     "mode": "clone",
+     "base": "NameMe.415",
+     "lookalike": null
+    },
+    "uni04E9": {
+     "mode": "clone",
+     "base": "NameMe.447",
+     "lookalike": null
+    },
+    "uni04AE": {
+     "mode": "clone",
+     "base": "NameMe.420",
+     "lookalike": null
+    },
+    "uni04AF": {
+     "mode": "clone",
+     "base": "NameMe.452",
+     "lookalike": null
+    }
+   },
+   "kern_like": {},
+   "anchors": {
+    "uni04E8": "NameMe.415",
+    "uni04E9": "NameMe.447",
+    "uni04AE": "Y",
+    "uni04AF": "v"
+   },
+   "statics": []
+  }
+ ]
+}

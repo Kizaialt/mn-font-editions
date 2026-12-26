@@ -1,0 +1,25 @@
+source: sources/strong/Strong-Regular.ttf (v1.001, 320 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): 'uni041E' + bar from uni041D crossbar: thickness 64.0, centre y=350.0, x 106..454 (default)
+    uni04E8 @ default: {'bar_thickness': 64.0, 'bar_center': 350.0, 'bar_x': (106, 454)}
+uni04E9 (U+04E9): 'uni043E' + bar from uni043D crossbar: thickness 64.0, centre y=250.0, x 96..376 (default)
+    uni04E9 @ default: {'bar_thickness': 64.0, 'bar_center': 250.0, 'bar_x': (96, 376)}
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): 'v' merged with a straight stem (union) from uni0440: width 70, x=208, down to y=-230
+    uni04AF @ default: {'stem_width': 70.0, 'stem_x': 208.0, 'descender': -230}
+uni20AE (U+20AE): 'T' outline + two parallel strokes (vertical end cuts) centred on the stem: perpendicular thickness 50.7 (= 0.78 x crossbar 65), angle 20 deg, x 97..345 (62% of the crossbar), centre lines cross the stem axis at y=181.3 and y=410.0; white gaps baseline/between/crossbar = (109.2, 174.7, 152.9) (default)
+    uni20AE @ default: {'mode': 'solver', 'T_stem': (186, 256), 'T_crossbar': (635, 700), 'stroke_thickness': 50.7, 'thickness_ratio': 0.78, 'stroke_vertical': 54.0, 'rise': 90.3, 'angle': 20, 'stroke_x': (97, 345), 'protrusion': 89.0, 'lower_centre_y': 181.3, 'upper_centre_y': 410.0, 'gaps': (109.2, 174.7, 152.9)}
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name "Strong".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL' -> 'Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name "Strong".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Strong' -> 'Khuchtei MN'
+name 3: 'Cyreal(www.cyreal.org): Strong: 2011' -> 'Cyreal(www.cyreal.org): Strong: 2011;MN0.1'
+name 4: 'Strong' -> 'Khuchtei MN'
+name 5: 'Version 1.001' -> 'Version 1.001;MN 0.1'
+name 6: 'Strong-Regular' -> 'KhuchteiMN-Regular'
+name 7: 'Strong is a trademark of Cyreal (www.cyreal.org).' -> 'Khuchtei MN is a modified version of an SIL Open Font License typeface; it is released under a different name because the original name is reserved. The original authors are credited in the copyright notice.'
+name 10: 'Strong is designed by Roman Shchyukin (Gaslight Type Foundry).\r\rThis Font Software is licensed under the SIL Open Font License, Version 1.1. ' -> 'Khuchtei MN is designed by Roman Shchyukin (Gaslight Type Foundry).\r\rThis Font Software is licensed under the SIL Open Font License, Version 1.1. '
+name 13: 'Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name "Strong".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+name 18: 'Strong' -> 'Khuchtei MN'
+removed hdmx (per-glyph device metrics without entries for the new glyphs; optional table)
+removed LTSH (per-glyph device metrics without entries for the new glyphs; optional table)
+saved build\KhuchteiMN\KhuchteiMN-Regular.ttf

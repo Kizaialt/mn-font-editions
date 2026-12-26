@@ -1,0 +1,16 @@
+source: sources/chanceryinline/ChanceryCursiveInline-Regular.ttf (v1.700, 422 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'Theta' (offset 0,0)
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 2 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright (c) 2026 vonglurt' -> 'Copyright (c) 2026 vonglurt. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Chancery Cursive Inline' -> 'Chancery Cursive Inline MN'
+name 3: 'vonglurt: Chancery Cursive Inline Regular: 1.700' -> 'vonglurt: Chancery Cursive Inline Regular: 1.700;MN0.1'
+name 4: 'Chancery Cursive Inline' -> 'Chancery Cursive Inline MN'
+name 5: 'Version 1.700' -> 'Version 1.700;MN 0.1'
+name 6: 'ChanceryCursiveInline-Regular' -> 'ChanceryCursiveInlineMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\ChanceryCursiveInlineMN\ChanceryCursiveInlineMN-Regular.ttf

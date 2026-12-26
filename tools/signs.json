@@ -73,5 +73,9 @@
 "tokeelyschatten": {"№": {"scale": true}},
 "vertograd": {"skip": {"–": "the font has only decorated initials: no digits, no hyphen, no comma", "—": "see –", "“": "see –", "”": "see –"}, "replace": {"№": "only the missing-letter box"}, "№": {"n": "~И", "o": "О", "scale": true, "size": 0.5, "add": 4, "bar": "box", "bar_t": 60, "bar_line": 7}, "«": {"h": 0.5, "w": 0.42, "t": 70, "line": 7, "join": "miter"}},
 "voskresensky": {"«": {"t": 58}},
-"zschusch": {"№": {"scale": true, "size": 0.55}}
+"zschusch": {"№": {"scale": true, "size": 0.55}},
+"runemono": {"№": {"px": 170.667, "left": 1, "adv": 2048, "rows": ["###.#.###", "#.#.#.#.#", "#.#.#.###", "#.#.#....", "#.###.###"]}},
+"teleindicadores": {"№": {"px": 80, "u": 1, "left": 0, "bottom": 0, "cell": ".0", "adv": 800, "rows": ["#...#..#.", "##..#.#.#", "#.#.#..#.", "#..##....", "#...#.###", "#...#....", "#...#...."]}},
+"chanceryinline": {"№": {"bar": "-", "bar_t": 44}},
+"mourier": {"№": {"rows": ["###.#.#.###", "#.#.#.#.#.#", "#.#.#.#.###", "#.#.#.#....", "#.#.#.#.###", "#.#.#.#....", "#.#.###...."], "px": 100, "left": 50, "bottom": 0}}
 }

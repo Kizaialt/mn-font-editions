@@ -1,0 +1,12 @@
+source: sources/royaltymono/RoyaltyMono.ttf (v1.000, 1103 glyphs, static)
+masters (normalized): default
+uni04AE (U+04AE): set on the font's pixel grid (146.28571428571428 units), 6 rows from y=877.7142857142857
+uni04AF (U+04AF): set on the font's pixel grid (146.28571428571428 units), 7 rows from y=731.4285714285713
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright SpicyGame Studios 2020' -> 'Copyright SpicyGame Studios 2020. Mongolian additions (Ү ү) 2026, Font Shuugch project.'
+name 1: 'Royalty Mono' -> 'Royalty Mono MN'
+name 3: 'Royalty Mono' -> 'Royalty Mono;MN0.1'
+name 4: 'Royalty Mono' -> 'Royalty Mono MN'
+name 5: '5' -> 'Version 1.000;MN 0.1'
+name 6: 'RoyaltyMono-Regular' -> 'RoyaltyMonoMN-Regular'
+saved build\RoyaltyMonoMN\RoyaltyMonoMN-Regular.ttf

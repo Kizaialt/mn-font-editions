@@ -1,0 +1,15 @@
+source: sources/teleindicadores/Teleindicadores1.ttf (v0.950, 464 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 19 parts
+uni04E9 (U+04E9): put together from 15 parts
+uni04AE (U+04AE): put together from 10 parts
+uni04AF (U+04AF): put together from 7 parts
+uni20AE (U+20AE): put together from 19 parts
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Public domain. If you modify this font, please, keep the posistion of the dots matrix. Si modificas esta fuente, por favor, manten la posicion de la matriz de puntos.' -> 'Public domain. If you modify this font, please, keep the posistion of the dots matrix. Si modificas esta fuente, por favor, manten la posicion de la matriz de puntos. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Teleindicadores 1' -> 'Teleindicadores MN'
+name 3: 'FontForge 2.0 : Teleindicadores 1 : 9-7-2019' -> 'FontForge 2.0 : Teleindicadores 1 : 9-7-2019;MN0.1'
+name 4: 'Teleindicadores 1' -> 'Teleindicadores MN'
+name 5: 'Version 0.95 ' -> 'Version 0.95;MN 0.1'
+name 6: 'Teleindicadores1-Regular' -> 'TeleindicadoresMN-Regular'
+saved build\TeleindicadoresMN\TeleindicadoresMN-Regular.ttf
