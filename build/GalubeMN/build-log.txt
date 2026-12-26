@@ -1,0 +1,16 @@
+source: sources/galube/galube.ttf (v1.000, 529 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): composite of 'mn.O' (offset 0,0)
+uni04E9 (U+04E9): composite of 'mn.O' (offset 0,0)
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): composite of 'y' (offset 0,0)
+uni20AE (U+20AE): composite of 'mn.tug' (offset 0,0)
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+name 0: 'Copyright galoreporter 2018' -> 'Copyright galoreporter 2018. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Galube' -> 'Galube MN'
+name 3: 'FontStruct Galube' -> 'FontStruct Galube;MN0.1'
+name 4: 'Galube' -> 'Galube MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'Galube-Regular' -> 'GalubeMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\GalubeMN\GalubeMN-Regular.ttf

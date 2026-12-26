@@ -1,0 +1,30 @@
+source: sources/nubistria/nubistria.ttf (v0.900, 1100 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 1 parts
+uni04E9 (U+04E9): put together from 1 parts
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 1 parts
+kern: uni04AE: Latin/Cyrillic kerning shared = False (2/25 look-alike pairs kern alike (Y+A -21 vs Y+uni0410 0; Y+O -21 vs Y+uni041E 0; Y+C -21 vs Y+uni0421 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (24 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (16 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (46 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (22 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (10 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (14 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (12 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (26 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 40 explicit pairs in a new first subtable of lookup 4
+kern: uni20AE digit/punctuation pairs from T: 29 explicit pairs in a new first subtable of lookup 4
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: "Copyright (c) 2026-2027, Takushun Wu (https://github.com/takushun-wu/), with Reserved Font Name 'Nubistria Sans', '云朦黑体'. This font set contains glyphs from other fonts, the original authors of which own the copyright of the corresponding glyphs. For details, please refer to the license file attached to this font set." -> "Copyright (c) 2026-2027, Takushun Wu (https://github.com/takushun-wu/), with Reserved Font Name 'Nubistria Sans', '云朦黑体'. This font set contains glyphs from other fonts, the original authors of which own the copyright of the corresponding glyphs. For details, please refer to the license file attached to this font set. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Nubistria Sans' -> 'Zuraas MN'
+name 3: '0.900;TKSW;NubistriaSans-Heavy' -> '0.900;MN0.1;TKSW;ZuraasMN-Heavy'
+name 4: 'Nubistria Sans' -> 'Zuraas MN'
+name 5: 'Version 0.900' -> 'Version 0.900;MN 0.1'
+name 6: 'NubistriaSans-Regular' -> 'ZuraasMN-Regular'
+name 13: 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.' -> 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+saved build\ZuraasMN\ZuraasMN-Regular.ttf

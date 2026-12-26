@@ -1,0 +1,26 @@
+source: sources/cadens/cadens.ttf (v1.000, 328 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'uni0422'
+no GPOS table in the source: GPOS kerning and mark anchors are not copied
+kern: the font kerns with its legacy 'kern' table (GPOS has no kern feature)
+kern table: uni04E8 as 2nd glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 2nd glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 2nd glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 2nd glyph cloned from uni0443 (0 pairs)
+kern table: uni04E8 as 1st glyph cloned from uni041E (0 pairs)
+kern table: uni04E9 as 1st glyph cloned from uni043E (0 pairs)
+kern table: uni04AE as 1st glyph cloned from uni0423 (0 pairs)
+kern table: uni04AF as 1st glyph cloned from uni0443 (0 pairs)
+kern table: uni20AE digit/punctuation pairs from T: 0 pairs
+name 0: 'Copyright Alexander Sperl 2017' -> 'Copyright Alexander Sperl 2017. Mongolian additions (U+04E8 U+04E9 U+04AE U+04AF U+20AE) 2026, Font Shuugch project.'
+name 1: 'Cadens Light' -> 'Cadens Light MN'
+name 3: 'FontStruct Cadens\xa0Light' -> 'FontStruct Cadens\xa0Light;MN0.1'
+name 4: 'Cadens Light' -> 'Cadens Light MN'
+name 5: 'Version 1.0' -> 'Version 1.0;MN 0.1'
+name 6: 'CadensLight-Regular' -> 'CadensLightMN-Regular'
+OS/2 ulUnicodeRange bits added: [9]
+saved build\CadensLightMN\CadensLightMN-Regular.ttf

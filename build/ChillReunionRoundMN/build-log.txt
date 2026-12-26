@@ -1,0 +1,30 @@
+source: sources/chillreunion/chillreunion.ttf (v2.700, 877 glyphs, static)
+italic: post.italicAngle 0.0 deg -> tan 0.0000; measured on I 0.0511; using 0.0511
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'cid00285'
+uni04E9 (U+04E9): put together from 2 parts on 'cid00317'
+uni04AE (U+04AE): composite of 'cid00058' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'cid00053'
+kern: uni04AE: Latin/Cyrillic kerning shared = True (22/25 look-alike pairs kern alike (cid00083+cid00058 -10 vs cid00306+cid00058 0; cid00058+cid00086 -20 vs cid00058+cid00312 0; cid00086+cid00058 -40 vs cid00312+cid00058 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from cid00285 (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from cid00317 (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from cid00058 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from cid00322 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from cid00285 (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from cid00317 (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from cid00058 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from cid00322 (1 pair records/classes)
+kern: uni20AE digit/punctuation pairs from cid00053: 2 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from cid00285 (0 subtables)
+mark: uni04E9 base anchors cloned from cid00317 (0 subtables)
+mark: uni04AE base anchors cloned from cid00058 (0 subtables)
+mark: uni04AF base anchors cloned from cid00087 (0 subtables)
+name 0: 'Copyright © 2023 ChillType. All rights reserved.' -> 'Copyright © 2023 ChillType. All rights reserved. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project.'
+name 1: 'Chill Reunion Round' -> 'Chill Reunion Round MN'
+name 3: '2.700;CTCR;ChillReunion_Round' -> '2.700;MN0.1;CTCR;ChillReunion_Round'
+name 4: 'Chill Reunion Round' -> 'Chill Reunion Round MN'
+name 5: 'Version 2.700;Glyphs 3.1.1 (3135)' -> 'Version 2.700;MN 0.1'
+name 6: 'ChillReunionRound-Regular' -> 'ChillReunionRoundMN-Regular'
+OS/2 ulUnicodeRange bits added: [9, 33]
+saved build\ChillReunionRoundMN\ChillReunionRoundMN-Regular.ttf

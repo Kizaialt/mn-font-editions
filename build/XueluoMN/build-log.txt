@@ -1,0 +1,29 @@
+source: sources/xueluo/xueluo.ttf (v1.000, 962 glyphs, static)
+masters (normalized): default
+uni04E8 (U+04E8): put together from 2 parts on 'uni041E'
+uni04E9 (U+04E9): put together from 2 parts on 'uni043E'
+uni04AE (U+04AE): composite of 'Y' (offset 0,0)
+uni04AF (U+04AF): put together from 1 parts
+uni20AE (U+20AE): put together from 3 parts on 'T'
+kern: uni04AE: Latin/Cyrillic kerning shared = False (2/25 look-alike pairs kern alike (Y+A -21 vs Y+uni0410 0; Y+O -21 vs Y+uni041E 0; Y+C -21 vs Y+uni0421 0)); mode auto
+kern: uni04E8 as 1st glyph cloned from uni041E (1 pair records/class rows)
+kern: uni04E9 as 1st glyph cloned from uni043E (1 pair records/class rows)
+kern: uni04AE as 1st glyph cloned from uni0423 (1 pair records/class rows)
+kern: uni04AF as 1st glyph cloned from uni0443 (1 pair records/class rows)
+kern: uni04E8 as 2nd glyph cloned from uni041E (1 pair records/classes)
+kern: uni04E9 as 2nd glyph cloned from uni043E (1 pair records/classes)
+kern: uni04AE as 2nd glyph cloned from uni0423 (1 pair records/classes)
+kern: uni04AF as 2nd glyph cloned from uni0443 (1 pair records/classes)
+kern: uni04AE look-alike pairs from Y: 40 explicit pairs in a new first subtable of lookup 1
+kern: uni20AE digit/punctuation pairs from T: 27 explicit pairs in a new first subtable of lookup 1
+mark: uni04E8 base anchors cloned from uni041E (0 subtables)
+mark: uni04E9 base anchors cloned from uni043E (0 subtables)
+mark: uni04AE base anchors cloned from Y (0 subtables)
+mark: uni04AF base anchors cloned from v (0 subtables)
+name 0: "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'\nCopyright 2026 The Xueluo Project Authors." -> "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'\nCopyright 2026 The Xueluo Project Authors. Mongolian additions (Ө ө Ү ү ₮) 2026, Font Shuugch project."
+name 1: 'Xueluo' -> 'Xueluo MN'
+name 3: '1.000;NONE;Xueluo-Regular' -> '1.000;MN0.1;NONE;XueluoMN-Regular'
+name 4: 'Xueluo' -> 'Xueluo MN'
+name 5: 'Version 1.000' -> 'Version 1.000;MN 0.1'
+name 6: 'Xueluo-Regular' -> 'XueluoMN-Regular'
+saved build\XueluoMN\XueluoMN-Regular.ttf
